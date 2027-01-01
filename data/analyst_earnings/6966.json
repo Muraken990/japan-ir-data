@@ -1,24 +1,24 @@
 {
   "success": true,
-  "fetched_at": "2026-10-01T06:25:35.511963",
+  "fetched_at": "2027-01-01T07:19:36.967592",
   "ticker": "6966",
   "ticker_full": "6966.T",
   "company_name": "MITSUI HIGH TEC INC",
   "analyst_recommendations": {
     "has_data": true,
-    "period": "2",
+    "period": "0",
     "strong_buy": 1,
     "buy": 1,
     "hold": 0,
     "sell": 1,
     "strong_sell": 0,
     "total_analysts": 3,
-    "recommendation_key": "hold",
-    "recommendation_mean": 2.66667
+    "recommendation_key": "none",
+    "recommendation_mean": null
   },
   "target_prices": {
     "has_data": true,
-    "current": 924.0,
+    "current": 870.0,
     "high": 1200.0,
     "low": 820.0,
     "mean": 1040.0,
@@ -27,13 +27,19 @@
   "earnings_dates": {
     "has_data": true,
     "next_earnings": {
-      "date": "2026-12-10",
-      "eps_estimate": 17.63,
+      "date": "2027-03-11",
+      "eps_estimate": 10.88,
       "eps_actual": null,
       "surprise_pct": null
     },
     "future_count": 1,
     "past_earnings": [
+      {
+        "date": "2026-12-10",
+        "eps_estimate": 16.96,
+        "eps_actual": 23.53,
+        "surprise_pct": 38.74
+      },
       {
         "date": "2026-09-09",
         "eps_estimate": 14.23,
@@ -57,19 +63,13 @@
         "eps_estimate": 17.63,
         "eps_actual": 17.63,
         "surprise_pct": null
-      },
-      {
-        "date": "2025-09-09",
-        "eps_estimate": 5.3,
-        "eps_actual": 17.63,
-        "surprise_pct": 232.64
       }
     ]
   },
   "shareholders": {
     "has_data": true,
     "insider_pct": 42.37,
-    "institution_pct": 19.87,
+    "institution_pct": 20.5,
     "major_holders": [
       {
         "label": "",
@@ -77,98 +77,98 @@
       },
       {
         "label": "",
-        "value": 19.87
+        "value": 20.5
       },
       {
         "label": "",
-        "value": 34.48
+        "value": 35.56
       },
       {
         "label": "",
-        "value": 77.0
+        "value": 84.0
       }
     ],
     "institutional_holders": [],
     "mutualfund_holders": [
       {
         "holder": "American Century ETF Trust-Avantis International Small Cap Value ETF",
-        "shares": 2823600,
-        "date_reported": "2026-08-31",
-        "pct_held": 1.43,
-        "pct_change": 1.71,
-        "value": 2609006400
+        "shares": 3072100,
+        "date_reported": "2026-11-30",
+        "pct_held": 1.56,
+        "pct_change": 0.83,
+        "value": 2672727000
       },
       {
         "holder": "VANGUARD STAR FUNDS-Vanguard Total International Stock Index Fund",
         "shares": 1452005,
-        "date_reported": "2026-04-30",
+        "date_reported": "2026-07-31",
         "pct_held": 0.74,
         "pct_change": 0.0,
-        "value": 1341652620
+        "value": 1263244350
+      },
+      {
+        "holder": "Goldman Sachs TRT-Goldman Sachs Intl Small Cap Insights Fd.",
+        "shares": 1450500,
+        "date_reported": "2026-10-31",
+        "pct_held": 0.74,
+        "pct_change": 5.98,
+        "value": 1261935000
       },
       {
         "holder": "VANGUARD TAX-MANAGED FUNDS-Vanguard Developed Markets Index Fund",
-        "shares": 950175,
-        "date_reported": "2026-06-30",
-        "pct_held": 0.48,
-        "pct_change": 5.58,
-        "value": 877961700
+        "shares": 981975,
+        "date_reported": "2026-09-30",
+        "pct_held": 0.5,
+        "pct_change": 3.35,
+        "value": 854318250
       },
       {
         "holder": "iShares Trust-iShares Core MSCI EAFE ETF",
-        "shares": 773500,
-        "date_reported": "2026-07-31",
-        "pct_held": 0.39,
-        "pct_change": 0.43,
-        "value": 714714000
+        "shares": 789200,
+        "date_reported": "2026-10-31",
+        "pct_held": 0.4,
+        "pct_change": 0.0,
+        "value": 686604000
       },
       {
         "holder": "Dimensional ETF Trust-Dimensional International Small Cap ETF",
-        "shares": 551800,
-        "date_reported": "2026-04-30",
-        "pct_held": 0.28,
-        "pct_change": 12.09,
-        "value": 509863200
+        "shares": 588100,
+        "date_reported": "2026-10-31",
+        "pct_held": 0.3,
+        "pct_change": 2.96,
+        "value": 511647000
+      },
+      {
+        "holder": "DFA INVESTMENT TRUST CO-The Japanese Small Company Series",
+        "shares": 432801,
+        "date_reported": "2026-10-31",
+        "pct_held": 0.22,
+        "pct_change": 7.96,
+        "value": 376536870
       },
       {
         "holder": "VANGUARD Intl Eqy. INDEX Fd.S-Vanguard FTSE All-World ex-US Small-Cap ",
         "shares": 394900,
-        "date_reported": "2026-04-30",
-        "pct_held": 0.2,
-        "pct_change": 7.87,
-        "value": 364887600
-      },
-      {
-        "holder": "DFA INVESTMENT TRUST CO-The Japanese Small Company Series",
-        "shares": 400901,
         "date_reported": "2026-07-31",
         "pct_held": 0.2,
-        "pct_change": 2.36,
-        "value": 370432524
-      },
-      {
-        "holder": "WisdomTree Trust-WisdomTree Japan Hedged Equity Fund",
-        "shares": 375100,
-        "date_reported": "2026-08-31",
-        "pct_held": 0.19,
-        "pct_change": 18.48,
-        "value": 346592400
+        "pct_change": 0.0,
+        "value": 343563000
       },
       {
         "holder": "DFA INVESTMENT DIMENSIONS GROUP INC-Intl Core Eqy. 2 PORT.",
         "shares": 378000,
-        "date_reported": "2026-07-31",
+        "date_reported": "2026-10-31",
         "pct_held": 0.19,
         "pct_change": 0.0,
-        "value": 349272000
+        "value": 328860000
       },
       {
-        "holder": "iShares Trust-iShares MSCI EAFE Small-Cap ETF",
-        "shares": 321000,
-        "date_reported": "2026-07-31",
-        "pct_held": 0.16,
-        "pct_change": -11.08,
-        "value": 296604000
+        "holder": "Bernstein Fund Inc-International Small Cap Portfolio",
+        "shares": 338900,
+        "date_reported": "2026-09-30",
+        "pct_held": 0.17,
+        "pct_change": 1.0,
+        "value": 294843000
       }
     ]
   }

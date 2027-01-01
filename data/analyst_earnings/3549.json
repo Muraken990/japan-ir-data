@@ -1,39 +1,50 @@
 {
   "success": true,
-  "fetched_at": "2026-10-01T06:33:21.713797",
+  "fetched_at": "2027-01-01T07:27:14.339666",
   "ticker": "3549",
   "ticker_full": "3549.T",
   "company_name": "KUSURI NO AOKI HOLDINGS CO LTD",
   "analyst_recommendations": {
     "has_data": true,
-    "period": "3",
+    "period": "1",
     "strong_buy": 0,
     "buy": 0,
     "hold": 5,
     "sell": 0,
     "strong_sell": 0,
     "total_analysts": 5,
-    "recommendation_key": "none",
-    "recommendation_mean": null
+    "recommendation_key": "hold",
+    "recommendation_mean": 3.0
   },
   "target_prices": {
     "has_data": true,
-    "current": 3737.0,
-    "high": 4200.0,
+    "current": 5366.0,
+    "high": 5000.0,
     "low": 3750.0,
-    "mean": 3980.0,
-    "median": 4000.0
+    "mean": 4425.0,
+    "median": 4475.0
   },
   "earnings_dates": {
     "has_data": true,
-    "next_earnings": null,
-    "future_count": 0,
+    "next_earnings": {
+      "date": "2027-04-01",
+      "eps_estimate": 68.6,
+      "eps_actual": null,
+      "surprise_pct": null
+    },
+    "future_count": 1,
     "past_earnings": [
+      {
+        "date": "2026-12-28",
+        "eps_estimate": 54.75,
+        "eps_actual": 53.28,
+        "surprise_pct": -2.69
+      },
       {
         "date": "2026-10-01",
         "eps_estimate": 46.47,
-        "eps_actual": null,
-        "surprise_pct": null
+        "eps_actual": 72.3,
+        "surprise_pct": 55.57
       },
       {
         "date": "2026-07-02",
@@ -52,35 +63,29 @@
         "eps_estimate": 36.08,
         "eps_actual": 47.46,
         "surprise_pct": 31.54
-      },
-      {
-        "date": "2025-10-01",
-        "eps_estimate": 51.29,
-        "eps_actual": 50.25,
-        "surprise_pct": -2.02
       }
     ]
   },
   "shareholders": {
     "has_data": true,
-    "insider_pct": 55.01,
-    "institution_pct": 30.41,
+    "insider_pct": 49.0,
+    "institution_pct": 28.08,
     "major_holders": [
       {
         "label": "",
-        "value": 55.01
+        "value": 49.0
       },
       {
         "label": "",
-        "value": 30.41
+        "value": 28.08
       },
       {
         "label": "",
-        "value": 67.58
+        "value": 55.06
       },
       {
         "label": "",
-        "value": 79.0
+        "value": 84.0
       }
     ],
     "institutional_holders": [],

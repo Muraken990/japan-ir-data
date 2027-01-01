@@ -1,39 +1,45 @@
 {
   "success": true,
-  "fetched_at": "2026-10-01T06:41:27.059320",
+  "fetched_at": "2027-01-01T07:35:14.189197",
   "ticker": "6902",
   "ticker_full": "6902.T",
   "company_name": "DENSO CORP",
   "analyst_recommendations": {
     "has_data": true,
-    "period": "3",
+    "period": "2",
     "strong_buy": 3,
     "buy": 4,
-    "hold": 10,
-    "sell": 0,
-    "strong_sell": 0,
-    "total_analysts": 17,
-    "recommendation_key": "buy",
-    "recommendation_mean": 2.5
+    "hold": 8,
+    "sell": 1,
+    "strong_sell": 2,
+    "total_analysts": 18,
+    "recommendation_key": "hold",
+    "recommendation_mean": 2.58824
   },
   "target_prices": {
     "has_data": true,
-    "current": 1841.5,
-    "high": 2700.0,
+    "current": 2115.5,
+    "high": 2500.0,
     "low": 1670.0,
-    "mean": 2118.889,
-    "median": 2075.0
+    "mean": 2077.647,
+    "median": 2000.0
   },
   "earnings_dates": {
     "has_data": true,
     "next_earnings": {
-      "date": "2026-10-29",
-      "eps_estimate": 29.02,
+      "date": "2027-02-02",
+      "eps_estimate": 49.64,
       "eps_actual": null,
       "surprise_pct": null
     },
     "future_count": 1,
     "past_earnings": [
+      {
+        "date": "2026-10-28",
+        "eps_estimate": 29.02,
+        "eps_actual": 20.85,
+        "surprise_pct": -28.15
+      },
       {
         "date": "2026-07-30",
         "eps_estimate": 31.4,
@@ -57,35 +63,29 @@
         "eps_estimate": 32.86,
         "eps_actual": 19.2,
         "surprise_pct": -41.56
-      },
-      {
-        "date": "2025-07-30",
-        "eps_estimate": 31.3,
-        "eps_actual": 28.5,
-        "surprise_pct": -8.96
       }
     ]
   },
   "shareholders": {
     "has_data": true,
-    "insider_pct": 27.34,
-    "institution_pct": 31.77,
+    "insider_pct": 31.53,
+    "institution_pct": 37.84,
     "major_holders": [
       {
         "label": "",
-        "value": 27.34
+        "value": 31.53
       },
       {
         "label": "",
-        "value": 31.77
+        "value": 37.84
       },
       {
         "label": "",
-        "value": 43.73
+        "value": 55.27
       },
       {
         "label": "",
-        "value": 385.0
+        "value": 375.0
       }
     ],
     "institutional_holders": [
@@ -93,91 +93,91 @@
         "holder": "Pacer Advisors, Inc.",
         "shares": 1956511,
         "date_reported": "2026-06-30",
-        "pct_held": 0.07,
+        "pct_held": 0.08,
         "pct_change": 45.77,
-        "value": 3602915006
+        "value": 4138999020
       }
     ],
     "mutualfund_holders": [
       {
         "holder": "VANGUARD STAR FUNDS-Vanguard Total International Stock Index Fund",
-        "shares": 26055564,
-        "date_reported": "2026-04-30",
-        "pct_held": 0.9,
-        "pct_change": -0.12,
-        "value": 47981321106
+        "shares": 25352964,
+        "date_reported": "2026-07-31",
+        "pct_held": 1.01,
+        "pct_change": -2.7,
+        "value": 53634195342
       },
       {
         "holder": "MFS Series Trust XVII-MFS International Equity Fund",
-        "shares": 21023600,
-        "date_reported": "2026-06-30",
-        "pct_held": 0.72,
-        "pct_change": -4.63,
-        "value": 38714959400
+        "shares": 18669300,
+        "date_reported": "2026-09-30",
+        "pct_held": 0.74,
+        "pct_change": -11.2,
+        "value": 39494904150
       },
       {
         "holder": "VANGUARD TAX-MANAGED FUNDS-Vanguard Developed Markets Index Fund",
-        "shares": 16794660,
-        "date_reported": "2026-06-30",
-        "pct_held": 0.58,
-        "pct_change": -2.57,
-        "value": 30927366390
+        "shares": 16726760,
+        "date_reported": "2026-09-30",
+        "pct_held": 0.67,
+        "pct_change": -0.4,
+        "value": 35385460780
       },
       {
         "holder": "iShares Trust-iShares Core MSCI EAFE ETF",
-        "shares": 12350900,
-        "date_reported": "2026-07-31",
-        "pct_held": 0.42,
-        "pct_change": 0.4,
-        "value": 22744182350
+        "shares": 12427700,
+        "date_reported": "2026-10-31",
+        "pct_held": 0.49,
+        "pct_change": 0.0,
+        "value": 26290799350
       },
       {
         "holder": "iShares, Inc.-iShares MSCI Japan ETF",
-        "shares": 6893200,
-        "date_reported": "2026-08-31",
-        "pct_held": 0.24,
-        "pct_change": 0.39,
-        "value": 12693827800
+        "shares": 7357100,
+        "date_reported": "2026-10-31",
+        "pct_held": 0.29,
+        "pct_change": 3.16,
+        "value": 15563945050
       },
       {
         "holder": "Fidelity Concord Street Trust-Fidelity International Index Fund",
-        "shares": 6221650,
-        "date_reported": "2026-07-31",
-        "pct_held": 0.21,
-        "pct_change": 0.91,
-        "value": 11457168475
-      },
-      {
-        "holder": "J.P. Morgan Exchange-Traded Fund Trust-JPMorgan BetaBuilders Japan ETF",
-        "shares": 5994200,
-        "date_reported": "2026-07-31",
-        "pct_held": 0.21,
-        "pct_change": 3.53,
-        "value": 11038319300
-      },
-      {
-        "holder": "Fidelity Salem Street TRT-Fidelity SAI Intl Value Index Fd.",
-        "shares": 5564400,
-        "date_reported": "2026-07-31",
-        "pct_held": 0.19,
-        "pct_change": -0.95,
-        "value": 10246842600
+        "shares": 6366050,
+        "date_reported": "2026-10-31",
+        "pct_held": 0.25,
+        "pct_change": 0.38,
+        "value": 13467378775
       },
       {
         "holder": "iShares Trust-iShares MSCI EAFE ETF",
-        "shares": 5633300,
-        "date_reported": "2026-08-31",
-        "pct_held": 0.19,
-        "pct_change": 0.0,
-        "value": 10373721950
+        "shares": 5659300,
+        "date_reported": "2026-10-31",
+        "pct_held": 0.23,
+        "pct_change": 0.46,
+        "value": 11972249150
       },
       {
-        "holder": "iShares Trust-iShares MSCI EAFE Value ETF",
-        "shares": 4558600,
-        "date_reported": "2026-08-31",
-        "pct_held": 0.16,
-        "pct_change": 3.18,
-        "value": 8394661900
+        "holder": "Fidelity Salem Street TRT-Fidelity SAI Intl Value Index Fd.",
+        "shares": 5513400,
+        "date_reported": "2026-10-31",
+        "pct_held": 0.22,
+        "pct_change": -5.65,
+        "value": 11663597700
+      },
+      {
+        "holder": "WisdomTree Trust-WisdomTree Japan Hedged Equity Fund",
+        "shares": 5610300,
+        "date_reported": "2026-11-30",
+        "pct_held": 0.22,
+        "pct_change": -0.12,
+        "value": 11868589650
+      },
+      {
+        "holder": "J.P. Morgan Exchange-Traded Fund Trust-JPMorgan BetaBuilders Japan ETF",
+        "shares": 5587100,
+        "date_reported": "2026-10-31",
+        "pct_held": 0.22,
+        "pct_change": -6.79,
+        "value": 11819510050
       }
     ]
   }

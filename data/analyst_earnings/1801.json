@@ -1,39 +1,45 @@
 {
   "success": true,
-  "fetched_at": "2026-10-01T06:40:22.078208",
+  "fetched_at": "2027-01-01T07:34:10.733895",
   "ticker": "1801",
   "ticker_full": "1801.T",
   "company_name": "TAISEI CORP",
   "analyst_recommendations": {
     "has_data": true,
-    "period": "2",
+    "period": "3",
     "strong_buy": 2,
     "buy": 4,
-    "hold": 0,
+    "hold": 1,
     "sell": 0,
-    "strong_sell": 1,
+    "strong_sell": 0,
     "total_analysts": 7,
-    "recommendation_key": "none",
-    "recommendation_mean": null
+    "recommendation_key": "buy",
+    "recommendation_mean": 1.625
   },
   "target_prices": {
     "has_data": true,
-    "current": 12220.0,
-    "high": 22100.0,
+    "current": 12770.0,
+    "high": 20700.0,
     "low": 11400.0,
-    "mean": 16228.571,
-    "median": 15900.0
+    "mean": 15600.0,
+    "median": 15150.0
   },
   "earnings_dates": {
     "has_data": true,
     "next_earnings": {
-      "date": "2026-11-11",
-      "eps_estimate": 93.9,
+      "date": "2027-02-04",
+      "eps_estimate": 218.41,
       "eps_actual": null,
       "surprise_pct": null
     },
     "future_count": 1,
     "past_earnings": [
+      {
+        "date": "2026-11-10",
+        "eps_estimate": 246.34,
+        "eps_actual": 312.23,
+        "surprise_pct": 26.75
+      },
       {
         "date": "2026-08-05",
         "eps_estimate": 170.83,
@@ -57,35 +63,29 @@
         "eps_estimate": 93.9,
         "eps_actual": 204.88,
         "surprise_pct": 118.19
-      },
-      {
-        "date": "2025-08-07",
-        "eps_estimate": 96.2,
-        "eps_actual": 173.42,
-        "surprise_pct": 80.27
       }
     ]
   },
   "shareholders": {
     "has_data": true,
-    "insider_pct": 9.96,
-    "institution_pct": 53.86,
+    "insider_pct": 8.43,
+    "institution_pct": 50.15,
     "major_holders": [
       {
         "label": "",
-        "value": 9.96
+        "value": 8.43
       },
       {
         "label": "",
-        "value": 53.86
+        "value": 50.15
       },
       {
         "label": "",
-        "value": 59.82
+        "value": 54.76
       },
       {
         "label": "",
-        "value": 322.0
+        "value": 324.0
       }
     ],
     "institutional_holders": [],

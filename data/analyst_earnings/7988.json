@@ -1,39 +1,45 @@
 {
   "success": true,
-  "fetched_at": "2026-10-01T06:35:26.391822",
+  "fetched_at": "2027-01-01T07:29:14.633649",
   "ticker": "7988",
   "ticker_full": "7988.T",
   "company_name": "NIFCO INC",
   "analyst_recommendations": {
     "has_data": true,
-    "period": "3",
+    "period": "2",
     "strong_buy": 3,
-    "buy": 2,
-    "hold": 2,
+    "buy": 3,
+    "hold": 1,
     "sell": 0,
     "strong_sell": 0,
     "total_analysts": 7,
     "recommendation_key": "buy",
-    "recommendation_mean": 1.71429
+    "recommendation_mean": 2.0
   },
   "target_prices": {
     "has_data": true,
-    "current": 2415.5,
+    "current": 2700.0,
     "high": 3100.0,
-    "low": 2400.0,
-    "mean": 2810.7144,
-    "median": 2825.0
+    "low": 2600.0,
+    "mean": 2912.5,
+    "median": 2950.0
   },
   "earnings_dates": {
     "has_data": true,
     "next_earnings": {
-      "date": "2026-10-30",
-      "eps_estimate": 45.85,
+      "date": "2027-02-04",
+      "eps_estimate": 44.89,
       "eps_actual": null,
       "surprise_pct": null
     },
     "future_count": 1,
     "past_earnings": [
+      {
+        "date": "2026-10-29",
+        "eps_estimate": 45.79,
+        "eps_actual": 69.61,
+        "surprise_pct": 52.03
+      },
       {
         "date": "2026-07-30",
         "eps_estimate": 51.02,
@@ -57,35 +63,29 @@
         "eps_estimate": 45.85,
         "eps_actual": 45.62,
         "surprise_pct": -0.49
-      },
-      {
-        "date": "2025-05-12",
-        "eps_estimate": 27.79,
-        "eps_actual": 87.65,
-        "surprise_pct": 215.44
       }
     ]
   },
   "shareholders": {
     "has_data": true,
-    "insider_pct": 10.83,
-    "institution_pct": 32.81,
+    "insider_pct": 12.01,
+    "institution_pct": 43.0,
     "major_holders": [
       {
         "label": "",
-        "value": 10.83
+        "value": 12.01
       },
       {
         "label": "",
-        "value": 32.81
+        "value": 43.0
       },
       {
         "label": "",
-        "value": 36.8
+        "value": 48.87
       },
       {
         "label": "",
-        "value": 142.0
+        "value": 139.0
       }
     ],
     "institutional_holders": [],

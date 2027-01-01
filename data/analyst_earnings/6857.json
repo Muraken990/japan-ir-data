@@ -1,39 +1,45 @@
 {
   "success": true,
-  "fetched_at": "2026-10-01T06:42:21.588794",
+  "fetched_at": "2027-01-01T07:36:08.996101",
   "ticker": "6857",
   "ticker_full": "6857.T",
   "company_name": "ADVANTEST CORP",
   "analyst_recommendations": {
     "has_data": true,
-    "period": "3",
+    "period": "2",
     "strong_buy": 7,
-    "buy": 9,
-    "hold": 4,
+    "buy": 12,
+    "hold": 2,
     "sell": 0,
     "strong_sell": 0,
-    "total_analysts": 20,
-    "recommendation_key": "buy",
-    "recommendation_mean": 1.52381
+    "total_analysts": 21,
+    "recommendation_key": "strong_buy",
+    "recommendation_mean": 1.42105
   },
   "target_prices": {
     "has_data": true,
-    "current": 37430.0,
-    "high": 55000.0,
+    "current": 27210.0,
+    "high": 55700.0,
     "low": 23000.0,
-    "mean": 42685.715,
-    "median": 42900.0
+    "mean": 43484.21,
+    "median": 45100.0
   },
   "earnings_dates": {
     "has_data": true,
     "next_earnings": {
-      "date": "2026-10-28",
-      "eps_estimate": 107.21,
+      "date": "2027-01-27",
+      "eps_estimate": 76.73,
       "eps_actual": null,
       "surprise_pct": null
     },
     "future_count": 1,
     "past_earnings": [
+      {
+        "date": "2026-10-27",
+        "eps_estimate": 214.92,
+        "eps_actual": 267.72,
+        "surprise_pct": 24.57
+      },
       {
         "date": "2026-07-29",
         "eps_estimate": 168.82,
@@ -57,151 +63,137 @@
         "eps_estimate": 107.21,
         "eps_actual": 109.03,
         "surprise_pct": 1.7
-      },
-      {
-        "date": "2025-07-29",
-        "eps_estimate": 94.31,
-        "eps_actual": 123.14,
-        "surprise_pct": 30.56
       }
     ]
   },
   "shareholders": {
     "has_data": true,
-    "insider_pct": 0.28,
-    "institution_pct": 64.69,
+    "insider_pct": 0.0,
+    "institution_pct": 65.53,
     "major_holders": [
       {
         "label": "",
-        "value": 0.28
+        "value": 0.0
       },
       {
         "label": "",
-        "value": 64.69
+        "value": 65.53
       },
       {
         "label": "",
-        "value": 64.87
+        "value": 65.53
       },
       {
         "label": "",
-        "value": 615.0
+        "value": 650.0
       }
     ],
     "institutional_holders": [
       {
         "holder": "Stanley-Laman Group, Ltd.",
-        "shares": 3900,
-        "date_reported": "2026-06-30",
+        "shares": 5000,
+        "date_reported": "2026-09-30",
         "pct_held": 0.0,
-        "pct_change": 85.71,
-        "value": 145977000
+        "pct_change": 28.21,
+        "value": 136050000
       },
       {
         "holder": "Meyer Handelman Co",
         "shares": 1927,
-        "date_reported": "2026-06-30",
+        "date_reported": "2026-09-30",
         "pct_held": 0.0,
-        "pct_change": 1.0,
-        "value": 72127610
+        "pct_change": 0.0,
+        "value": 52433670
       },
       {
         "holder": "Paradigm Asset Management Company, LLC",
         "shares": 9000,
-        "date_reported": "2026-06-30",
+        "date_reported": "2026-09-30",
         "pct_held": 0.0,
         "pct_change": 0.0,
-        "value": 336870000
-      },
-      {
-        "holder": "Pacer Advisors, Inc.",
-        "shares": 6878,
-        "date_reported": "2026-06-30",
-        "pct_held": 0.0,
-        "pct_change": -1.73,
-        "value": 257443540
+        "value": 244890000
       }
     ],
     "mutualfund_holders": [
       {
         "holder": "VANGUARD STAR FUNDS-Vanguard Total International Stock Index Fund",
-        "shares": 10608804,
-        "date_reported": "2026-04-30",
-        "pct_held": 1.45,
-        "pct_change": -1.08,
-        "value": 397087533720
+        "shares": 10667404,
+        "date_reported": "2026-07-31",
+        "pct_held": 1.46,
+        "pct_change": 0.55,
+        "value": 290260062840
       },
       {
         "holder": "VANGUARD TAX-MANAGED FUNDS-Vanguard Developed Markets Index Fund",
-        "shares": 7083184,
-        "date_reported": "2026-06-30",
+        "shares": 7075484,
+        "date_reported": "2026-09-30",
         "pct_held": 0.97,
-        "pct_change": 0.99,
-        "value": 265123577120
+        "pct_change": -0.11,
+        "value": 192523919640
       },
       {
         "holder": "iShares Trust-iShares Core MSCI EAFE ETF",
-        "shares": 5429500,
-        "date_reported": "2026-07-31",
-        "pct_held": 0.74,
-        "pct_change": 0.45,
-        "value": 203226185000
-      },
-      {
-        "holder": "VANGUARD WORLD FUND-Vanguard International Growth Fund",
-        "shares": 3336800,
-        "date_reported": "2026-05-31",
-        "pct_held": 0.46,
-        "pct_change": -51.85,
-        "value": 124896424000
+        "shares": 5573500,
+        "date_reported": "2026-10-31",
+        "pct_held": 0.76,
+        "pct_change": 0.2,
+        "value": 151654935000
       },
       {
         "holder": "iShares, Inc.-iShares MSCI Japan ETF",
-        "shares": 3146600,
-        "date_reported": "2026-08-31",
-        "pct_held": 0.43,
-        "pct_change": 0.2,
-        "value": 117777238000
+        "shares": 3348600,
+        "date_reported": "2026-10-31",
+        "pct_held": 0.46,
+        "pct_change": 3.01,
+        "value": 91115406000
       },
       {
-        "holder": "Fidelity Rutland Square TRT II-Strategic Advisers Fidelity Intl Fd.",
-        "shares": 3091180,
-        "date_reported": "2026-07-31",
-        "pct_held": 0.42,
-        "pct_change": 70.56,
-        "value": 115702867400
+        "holder": "VANGUARD WORLD FUND-Vanguard International Growth Fund",
+        "shares": 3160500,
+        "date_reported": "2026-08-31",
+        "pct_held": 0.43,
+        "pct_change": -5.28,
+        "value": 85997205000
       },
       {
         "holder": "College Retirement Equities Fd.-College Retirement Equities Fd. - Tota",
-        "shares": 2877000,
-        "date_reported": "2026-06-30",
-        "pct_held": 0.39,
-        "pct_change": 6.85,
-        "value": 107686110000
-      },
-      {
-        "holder": "Fidelity Investment Trust-Fidelity Series International Growth Fund",
-        "shares": 2846000,
-        "date_reported": "2026-07-31",
-        "pct_held": 0.39,
-        "pct_change": 4.89,
-        "value": 106525780000
+        "shares": 2914253,
+        "date_reported": "2026-09-30",
+        "pct_held": 0.4,
+        "pct_change": 1.29,
+        "value": 79296824130
       },
       {
         "holder": "Fidelity Concord Street Trust-Fidelity International Index Fund",
-        "shares": 2845817,
-        "date_reported": "2026-07-31",
-        "pct_held": 0.39,
-        "pct_change": 0.97,
-        "value": 106518930310
+        "shares": 2911117,
+        "date_reported": "2026-10-31",
+        "pct_held": 0.4,
+        "pct_change": 0.4,
+        "value": 79211493570
       },
       {
         "holder": "iShares Trust-iShares MSCI EAFE ETF",
-        "shares": 2608600,
-        "date_reported": "2026-08-31",
+        "shares": 2625800,
+        "date_reported": "2026-10-31",
         "pct_held": 0.36,
-        "pct_change": 0.88,
-        "value": 97639898000
+        "pct_change": 0.56,
+        "value": 71448018000
+      },
+      {
+        "holder": "Goldman Sachs TRT II-Goldman Sachs GQG Part. Intl Opportunities Fd.",
+        "shares": 2603762,
+        "date_reported": "2026-10-31",
+        "pct_held": 0.36,
+        "pct_change": 1.0,
+        "value": 70848364020
+      },
+      {
+        "holder": "J.P. Morgan Exchange-Traded Fund Trust-JPMorgan BetaBuilders Japan ETF",
+        "shares": 2495400,
+        "date_reported": "2026-10-31",
+        "pct_held": 0.34,
+        "pct_change": 3.75,
+        "value": 67899834000
       }
     ]
   }

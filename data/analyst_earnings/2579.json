@@ -1,39 +1,45 @@
 {
   "success": true,
-  "fetched_at": "2026-10-01T06:36:15.764479",
+  "fetched_at": "2027-01-01T07:30:04.050902",
   "ticker": "2579",
   "ticker_full": "2579.T",
   "company_name": "COCA-COLA BOTTLERS JAPAN HLDGS ",
   "analyst_recommendations": {
     "has_data": true,
-    "period": "2",
+    "period": "3",
     "strong_buy": 2,
     "buy": 4,
     "hold": 2,
     "sell": 1,
     "strong_sell": 1,
     "total_analysts": 10,
-    "recommendation_key": "buy",
-    "recommendation_mean": 2.3
+    "recommendation_key": "none",
+    "recommendation_mean": null
   },
   "target_prices": {
     "has_data": true,
-    "current": 3891.0,
+    "current": 4234.0,
     "high": 5150.0,
-    "low": 2800.0,
-    "mean": 4165.0,
-    "median": 4450.0
+    "low": 3200.0,
+    "mean": 4350.0,
+    "median": 4550.0
   },
   "earnings_dates": {
     "has_data": true,
     "next_earnings": {
-      "date": "2026-10-30",
-      "eps_estimate": 103.61,
+      "date": "2027-02-12",
+      "eps_estimate": 26.67,
       "eps_actual": null,
       "surprise_pct": null
     },
     "future_count": 1,
     "past_earnings": [
+      {
+        "date": "2026-10-29",
+        "eps_estimate": 97.03,
+        "eps_actual": 91.13,
+        "surprise_pct": -6.08
+      },
       {
         "date": "2026-07-29",
         "eps_estimate": 21.64,
@@ -57,35 +63,29 @@
         "eps_estimate": 78.71,
         "eps_actual": 95.67,
         "surprise_pct": 21.55
-      },
-      {
-        "date": "2025-08-01",
-        "eps_estimate": 23.45,
-        "eps_actual": -341.35,
-        "surprise_pct": -1555.82
       }
     ]
   },
   "shareholders": {
     "has_data": true,
-    "insider_pct": 36.72,
-    "institution_pct": 20.2,
+    "insider_pct": 38.29,
+    "institution_pct": 20.82,
     "major_holders": [
       {
         "label": "",
-        "value": 36.72
+        "value": 38.29
       },
       {
         "label": "",
-        "value": 20.2
+        "value": 20.82
       },
       {
         "label": "",
-        "value": 31.92
+        "value": 33.73
       },
       {
         "label": "",
-        "value": 140.0
+        "value": 149.0
       }
     ],
     "institutional_holders": [],

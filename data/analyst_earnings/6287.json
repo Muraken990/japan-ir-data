@@ -1,15 +1,15 @@
 {
   "success": true,
-  "fetched_at": "2026-10-01T06:19:14.724011",
+  "fetched_at": "2027-01-01T07:13:23.062442",
   "ticker": "6287",
   "ticker_full": "6287.T",
   "company_name": "SATO CORPORATION (JAPAN)",
   "analyst_recommendations": {
     "has_data": true,
-    "period": "3",
+    "period": "2",
     "strong_buy": 0,
-    "buy": 1,
-    "hold": 1,
+    "buy": 0,
+    "hold": 2,
     "sell": 0,
     "strong_sell": 0,
     "total_analysts": 2,
@@ -18,7 +18,7 @@
   },
   "target_prices": {
     "has_data": true,
-    "current": 2708.0,
+    "current": 2623.0,
     "high": 2800.0,
     "low": 2800.0,
     "mean": 2800.0,
@@ -29,6 +29,12 @@
     "next_earnings": null,
     "future_count": 0,
     "past_earnings": [
+      {
+        "date": "2026-11-12",
+        "eps_estimate": 51.4,
+        "eps_actual": 55.68,
+        "surprise_pct": 8.33
+      },
       {
         "date": "2026-08-11",
         "eps_estimate": 42.8,
@@ -52,35 +58,29 @@
         "eps_estimate": 39.5,
         "eps_actual": 56.71,
         "surprise_pct": 43.57
-      },
-      {
-        "date": "2025-08-11",
-        "eps_estimate": 35.0,
-        "eps_actual": 37.31,
-        "surprise_pct": 6.6
       }
     ]
   },
   "shareholders": {
     "has_data": true,
-    "insider_pct": 24.59,
-    "institution_pct": 27.32,
+    "insider_pct": 22.22,
+    "institution_pct": 25.76,
     "major_holders": [
       {
         "label": "",
-        "value": 24.59
+        "value": 22.22
       },
       {
         "label": "",
-        "value": 27.32
+        "value": 25.76
       },
       {
         "label": "",
-        "value": 36.23
+        "value": 33.12
       },
       {
         "label": "",
-        "value": 57.0
+        "value": 60.0
       }
     ],
     "institutional_holders": [],
@@ -91,7 +91,7 @@
         "date_reported": "2025-06-30",
         "pct_held": 1.84,
         "pct_change": -4.79,
-        "value": 1680392532
+        "value": 1627647567
       },
       {
         "holder": "American Century ETF Trust-Avantis International Small Cap Value ETF",
@@ -99,7 +99,7 @@
         "date_reported": "2025-08-31",
         "pct_held": 1.21,
         "pct_change": 5.06,
-        "value": 1102156000
+        "value": 1067561000
       },
       {
         "holder": "VANGUARD STAR FUNDS-Vanguard Total International Stock Index Fund",
@@ -107,7 +107,7 @@
         "date_reported": "2025-07-31",
         "pct_held": 1.01,
         "pct_change": 0.0,
-        "value": 916982960
+        "value": 888200260
       },
       {
         "holder": "Clearwater Investment Trust-CLEARWATER INTERNATIONAL FUND",
@@ -115,7 +115,7 @@
         "date_reported": "2025-06-30",
         "pct_held": 0.96,
         "pct_change": -14.08,
-        "value": 872517600
+        "value": 845130600
       },
       {
         "holder": "VANGUARD TAX-MANAGED FUNDS-Vanguard Developed Markets Index Fund",
@@ -123,7 +123,7 @@
         "date_reported": "2025-06-30",
         "pct_held": 0.59,
         "pct_change": 0.0,
-        "value": 534987064
+        "value": 518194634
       },
       {
         "holder": "Old Westbury Funds Inc-Old Westbury Small & Mid Cap Strategies Fund",
@@ -131,7 +131,7 @@
         "date_reported": "2025-07-31",
         "pct_held": 0.34,
         "pct_change": 0.0,
-        "value": 308170400
+        "value": 298497400
       },
       {
         "holder": "DFA INVESTMENT DIMENSIONS GROUP INC-Intl Core Eqy. 2 PORT.",
@@ -139,7 +139,7 @@
         "date_reported": "2025-07-31",
         "pct_held": 0.26,
         "pct_change": -24.85,
-        "value": 235818056
+        "value": 228416086
       },
       {
         "holder": "VANGUARD Intl Eqy. INDEX Fd.S-Vanguard FTSE All-World ex-US Small-Cap ",
@@ -147,7 +147,7 @@
         "date_reported": "2025-07-31",
         "pct_held": 0.23,
         "pct_change": 0.0,
-        "value": 210682400
+        "value": 204069400
       },
       {
         "holder": "DFA INVESTMENT TRUST CO-The Japanese Small Company Series",
@@ -155,7 +155,7 @@
         "date_reported": "2025-07-31",
         "pct_held": 0.22,
         "pct_change": -20.43,
-        "value": 199308800
+        "value": 193052800
       },
       {
         "holder": "WisdomTree Trust-WisdomTree Japan Hedged Equity Fund",
@@ -163,7 +163,7 @@
         "date_reported": "2025-06-30",
         "pct_held": 0.2,
         "pct_change": -15.63,
-        "value": 179811200
+        "value": 174167200
       }
     ]
   }

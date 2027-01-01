@@ -1,39 +1,45 @@
 {
   "success": true,
-  "fetched_at": "2026-10-01T06:33:22.566289",
+  "fetched_at": "2027-01-01T07:27:15.017119",
   "ticker": "6323",
   "ticker_full": "6323.T",
   "company_name": "RORZE CORP",
   "analyst_recommendations": {
     "has_data": true,
-    "period": "3",
+    "period": "2",
     "strong_buy": 0,
     "buy": 4,
     "hold": 0,
     "sell": 0,
     "strong_sell": 0,
     "total_analysts": 4,
-    "recommendation_key": "strong_buy",
-    "recommendation_mean": 1.0
+    "recommendation_key": "none",
+    "recommendation_mean": null
   },
   "target_prices": {
     "has_data": true,
-    "current": 4203.0,
-    "high": 7700.0,
-    "low": 5100.0,
-    "mean": 6250.0,
-    "median": 6100.0
+    "current": 2922.0,
+    "high": 6800.0,
+    "low": 4400.0,
+    "mean": 5633.3335,
+    "median": 5700.0
   },
   "earnings_dates": {
     "has_data": true,
     "next_earnings": {
-      "date": "2026-10-08",
-      "eps_estimate": 30.28,
+      "date": "2027-01-07",
+      "eps_estimate": 33.55,
       "eps_actual": null,
       "surprise_pct": null
     },
     "future_count": 1,
     "past_earnings": [
+      {
+        "date": "2026-10-08",
+        "eps_estimate": 37.3,
+        "eps_actual": 43.99,
+        "surprise_pct": 17.94
+      },
       {
         "date": "2026-07-09",
         "eps_estimate": 34.4,
@@ -57,19 +63,13 @@
         "eps_estimate": 28.85,
         "eps_actual": 21.86,
         "surprise_pct": -24.23
-      },
-      {
-        "date": "2024-07-10",
-        "eps_estimate": 22.31,
-        "eps_actual": 49.82,
-        "surprise_pct": 123.3
       }
     ]
   },
   "shareholders": {
     "has_data": true,
     "insider_pct": 44.04,
-    "institution_pct": 24.14,
+    "institution_pct": 22.52,
     "major_holders": [
       {
         "label": "",
@@ -77,15 +77,15 @@
       },
       {
         "label": "",
-        "value": 24.14
+        "value": 22.52
       },
       {
         "label": "",
-        "value": 43.13
+        "value": 40.24
       },
       {
         "label": "",
-        "value": 120.0
+        "value": 134.0
       }
     ],
     "institutional_holders": [],

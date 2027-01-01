@@ -1,12 +1,12 @@
 {
   "success": true,
-  "fetched_at": "2026-10-01T06:31:06.894823",
+  "fetched_at": "2027-01-01T07:25:03.544908",
   "ticker": "2593",
   "ticker_full": "2593.T",
   "company_name": "ITO EN LTD",
   "analyst_recommendations": {
     "has_data": true,
-    "period": "0",
+    "period": "2",
     "strong_buy": 0,
     "buy": 0,
     "hold": 3,
@@ -18,17 +18,28 @@
   },
   "target_prices": {
     "has_data": true,
-    "current": 3118.0,
-    "high": 3300.0,
+    "current": 3421.0,
+    "high": 3700.0,
     "low": 2550.0,
-    "mean": 2883.3333,
-    "median": 2800.0
+    "mean": 3216.6667,
+    "median": 3400.0
   },
   "earnings_dates": {
     "has_data": true,
-    "next_earnings": null,
-    "future_count": 0,
+    "next_earnings": {
+      "date": "2027-03-01",
+      "eps_estimate": 22.07,
+      "eps_actual": null,
+      "surprise_pct": null
+    },
+    "future_count": 1,
     "past_earnings": [
+      {
+        "date": "2026-11-30",
+        "eps_estimate": 28.74,
+        "eps_actual": 29.24,
+        "surprise_pct": 1.73
+      },
       {
         "date": "2026-08-31",
         "eps_estimate": 26.86,
@@ -52,19 +63,13 @@
         "eps_estimate": 47.02,
         "eps_actual": 31.64,
         "surprise_pct": -32.71
-      },
-      {
-        "date": "2025-09-01",
-        "eps_estimate": 43.94,
-        "eps_actual": 49.6,
-        "surprise_pct": 12.87
       }
     ]
   },
   "shareholders": {
     "has_data": true,
     "insider_pct": 35.94,
-    "institution_pct": 19.01,
+    "institution_pct": 18.89,
     "major_holders": [
       {
         "label": "",
@@ -72,98 +77,98 @@
       },
       {
         "label": "",
-        "value": 19.01
+        "value": 18.89
       },
       {
         "label": "",
-        "value": 29.68
+        "value": 29.5
       },
       {
         "label": "",
-        "value": 86.0
+        "value": 84.0
       }
     ],
     "institutional_holders": [],
     "mutualfund_holders": [
       {
         "holder": "American Century ETF Trust-Avantis International Small Cap Value ETF",
-        "shares": 1591700,
-        "date_reported": "2026-08-31",
+        "shares": 1593700,
+        "date_reported": "2026-11-30",
         "pct_held": 1.87,
-        "pct_change": 15.15,
-        "value": 4962920600
+        "pct_change": 0.0,
+        "value": 5452047700
       },
       {
         "holder": "VANGUARD STAR FUNDS-Vanguard Total International Stock Index Fund",
-        "shares": 773282,
-        "date_reported": "2026-04-30",
-        "pct_held": 0.91,
-        "pct_change": 0.0,
-        "value": 2411093276
+        "shares": 732582,
+        "date_reported": "2026-07-31",
+        "pct_held": 0.86,
+        "pct_change": -5.26,
+        "value": 2506163022
       },
       {
         "holder": "iShares Trust-iShares Core MSCI EAFE ETF",
-        "shares": 519700,
-        "date_reported": "2026-07-31",
-        "pct_held": 0.61,
-        "pct_change": 0.64,
-        "value": 1620424600
+        "shares": 535400,
+        "date_reported": "2026-10-31",
+        "pct_held": 0.63,
+        "pct_change": 0.0,
+        "value": 1831603400
       },
       {
         "holder": "VANGUARD TAX-MANAGED FUNDS-Vanguard Developed Markets Index Fund",
         "shares": 471512,
-        "date_reported": "2026-06-30",
+        "date_reported": "2026-09-30",
         "pct_held": 0.55,
-        "pct_change": -6.85,
-        "value": 1470174416
+        "pct_change": 0.0,
+        "value": 1613042552
       },
       {
         "holder": "DFA INVESTMENT DIMENSIONS GROUP INC-Intl Core Eqy. 2 PORT.",
         "shares": 300595,
-        "date_reported": "2026-07-31",
+        "date_reported": "2026-10-31",
         "pct_held": 0.35,
-        "pct_change": -10.05,
-        "value": 937255210
+        "pct_change": 0.0,
+        "value": 1028335495
       },
       {
         "holder": "Gabelli Dividend & Income Trust",
         "shares": 260000,
-        "date_reported": "2026-06-30",
+        "date_reported": "2026-09-30",
         "pct_held": 0.31,
         "pct_change": 0.0,
-        "value": 810680000
+        "value": 889460000
       },
       {
         "holder": "iShares Trust-iShares MSCI EAFE Small-Cap ETF",
-        "shares": 219200,
-        "date_reported": "2026-07-31",
-        "pct_held": 0.26,
-        "pct_change": -9.87,
-        "value": 683465600
+        "shares": 202000,
+        "date_reported": "2026-10-31",
+        "pct_held": 0.24,
+        "pct_change": 1.97,
+        "value": 691042000
       },
       {
         "holder": "American Century ETF Trust-Avantis International Equity ETF",
         "shares": 202300,
-        "date_reported": "2026-08-31",
+        "date_reported": "2026-11-30",
         "pct_held": 0.24,
         "pct_change": 0.0,
-        "value": 630771400
+        "value": 692068300
       },
       {
         "holder": "DFA INVESTMENT TRUST CO-The Japanese Small Company Series",
-        "shares": 177699,
-        "date_reported": "2026-07-31",
-        "pct_held": 0.21,
-        "pct_change": 593.31,
-        "value": 554065482
+        "shares": 198099,
+        "date_reported": "2026-10-31",
+        "pct_held": 0.23,
+        "pct_change": 11.48,
+        "value": 677696679
       },
       {
         "holder": "Dimensional ETF Trust-Dimensional International Small Cap ETF",
         "shares": 159900,
-        "date_reported": "2026-04-30",
+        "date_reported": "2026-10-31",
         "pct_held": 0.19,
-        "pct_change": 1.72,
-        "value": 498568200
+        "pct_change": 0.0,
+        "value": 547017900
       }
     ]
   }

@@ -1,39 +1,45 @@
 {
   "success": true,
-  "fetched_at": "2026-10-01T06:35:24.173512",
+  "fetched_at": "2027-01-01T07:29:12.628608",
   "ticker": "3405",
   "ticker_full": "3405.T",
   "company_name": "KURARAY CO",
   "analyst_recommendations": {
     "has_data": true,
-    "period": "1",
+    "period": "3",
     "strong_buy": 0,
     "buy": 1,
-    "hold": 6,
+    "hold": 5,
     "sell": 1,
     "strong_sell": 1,
-    "total_analysts": 9,
+    "total_analysts": 8,
     "recommendation_key": "hold",
     "recommendation_mean": 3.125
   },
   "target_prices": {
     "has_data": true,
-    "current": 1796.5,
+    "current": 1774.0,
     "high": 2800.0,
-    "low": 1380.0,
-    "mean": 1775.0,
-    "median": 1675.0
+    "low": 1500.0,
+    "mean": 1860.0,
+    "median": 1745.0
   },
   "earnings_dates": {
     "has_data": true,
     "next_earnings": {
-      "date": "2026-11-11",
-      "eps_estimate": 26.24,
+      "date": "2027-02-09",
+      "eps_estimate": -0.11,
       "eps_actual": null,
       "surprise_pct": null
     },
     "future_count": 1,
     "past_earnings": [
+      {
+        "date": "2026-11-10",
+        "eps_estimate": 26.24,
+        "eps_actual": 87.37,
+        "surprise_pct": 232.95
+      },
       {
         "date": "2026-08-06",
         "eps_estimate": 21.25,
@@ -57,19 +63,13 @@
         "eps_estimate": 43.08,
         "eps_actual": 27.85,
         "surprise_pct": -35.35
-      },
-      {
-        "date": "2025-08-07",
-        "eps_estimate": 37.53,
-        "eps_actual": 6.43,
-        "surprise_pct": -82.87
       }
     ]
   },
   "shareholders": {
     "has_data": true,
     "insider_pct": 4.62,
-    "institution_pct": 60.73,
+    "institution_pct": 59.99,
     "major_holders": [
       {
         "label": "",
@@ -77,15 +77,15 @@
       },
       {
         "label": "",
-        "value": 60.73
+        "value": 59.99
       },
       {
         "label": "",
-        "value": 63.67
+        "value": 62.89
       },
       {
         "label": "",
-        "value": 171.0
+        "value": 168.0
       }
     ],
     "institutional_holders": [
@@ -95,89 +95,89 @@
         "date_reported": "2025-03-31",
         "pct_held": 0.04,
         "pct_change": -9.38,
-        "value": 253270570
+        "value": 250098520
       }
     ],
     "mutualfund_holders": [
       {
         "holder": "American Century ETF Trust-Avantis International Small Cap Value ETF",
-        "shares": 6181300,
-        "date_reported": "2026-08-31",
-        "pct_held": 2.05,
-        "pct_change": 15.03,
-        "value": 11104705450
+        "shares": 7451300,
+        "date_reported": "2026-11-30",
+        "pct_held": 2.47,
+        "pct_change": 3.88,
+        "value": 13218606200
       },
       {
         "holder": "VANGUARD STAR FUNDS-Vanguard Total International Stock Index Fund",
-        "shares": 4275585,
-        "date_reported": "2026-04-30",
-        "pct_held": 1.42,
-        "pct_change": -0.89,
-        "value": 7681088452
+        "shares": 4348585,
+        "date_reported": "2026-07-31",
+        "pct_held": 1.44,
+        "pct_change": 1.71,
+        "value": 7714389790
       },
       {
         "holder": "HARTFORD MUTUAL FUNDS INC/CT-The Hartford International Value Fund",
-        "shares": 4305200,
-        "date_reported": "2026-07-31",
-        "pct_held": 1.42,
-        "pct_change": 18.74,
-        "value": 7734291800
+        "shares": 4362090,
+        "date_reported": "2026-10-31",
+        "pct_held": 1.44,
+        "pct_change": 1.32,
+        "value": 7738347660
       },
       {
         "holder": "Fidelity Rutland Square TRT II-Strategic Advisers Fidelity Intl Fd.",
-        "shares": 3192380,
-        "date_reported": "2026-07-31",
-        "pct_held": 1.06,
+        "shares": 3260380,
+        "date_reported": "2026-10-31",
+        "pct_held": 1.08,
         "pct_change": 0.0,
-        "value": 5735110670
+        "value": 5783914120
+      },
+      {
+        "holder": "Goldman Sachs TRT-Goldman Sachs Intl Small Cap Insights Fd.",
+        "shares": 2863900,
+        "date_reported": "2026-10-31",
+        "pct_held": 0.95,
+        "pct_change": 5.26,
+        "value": 5080558600
       },
       {
         "holder": "VANGUARD TAX-MANAGED FUNDS-Vanguard Developed Markets Index Fund",
-        "shares": 2802070,
-        "date_reported": "2026-06-30",
+        "shares": 2808770,
+        "date_reported": "2026-09-30",
         "pct_held": 0.93,
-        "pct_change": -1.22,
-        "value": 5033918755
+        "pct_change": 0.24,
+        "value": 4982757980
       },
       {
         "holder": "iShares Trust-iShares Core MSCI EAFE ETF",
-        "shares": 2004200,
-        "date_reported": "2026-07-31",
-        "pct_held": 0.66,
-        "pct_change": 0.33,
-        "value": 3600545300
-      },
-      {
-        "holder": "Fidelity Salem Street TRT-Fidelity SAI Intl Low Volatility Index Fd.",
-        "shares": 1530500,
-        "date_reported": "2026-07-31",
-        "pct_held": 0.51,
+        "shares": 2035600,
+        "date_reported": "2026-10-31",
+        "pct_held": 0.67,
         "pct_change": 0.0,
-        "value": 2749543250
-      },
-      {
-        "holder": "Tweedy, Browne Fund Inc.-TWEEDY, BROWNE INTERNATIONAL VALUE FUND",
-        "shares": 1427630,
-        "date_reported": "2026-06-30",
-        "pct_held": 0.47,
-        "pct_change": -29.64,
-        "value": 2564737295
+        "value": 3611154400
       },
       {
         "holder": "DFA INVESTMENT TRUST CO-The Japanese Small Company Series",
-        "shares": 1229585,
-        "date_reported": "2026-07-31",
-        "pct_held": 0.41,
-        "pct_change": 1.7,
-        "value": 2208949452
+        "shares": 1547286,
+        "date_reported": "2026-10-31",
+        "pct_held": 0.51,
+        "pct_change": 25.84,
+        "value": 2744885364
       },
       {
-        "holder": "Dimensional ETF Trust-Dimensional International Value ETF",
-        "shares": 1163332,
-        "date_reported": "2026-07-31",
-        "pct_held": 0.39,
-        "pct_change": 0.0,
-        "value": 2089925938
+        "holder": "Fidelity Salem Street TRT-Fidelity SAI Intl Low Volatility Index Fd.",
+        "shares": 1482000,
+        "date_reported": "2026-10-31",
+        "pct_held": 0.49,
+        "pct_change": -2.35,
+        "value": 2629068000
+      },
+      {
+        "holder": "DFA INVESTMENT DIMENSIONS GROUP INC-Intl Core Eqy. 2 PORT.",
+        "shares": 1193715,
+        "date_reported": "2026-10-31",
+        "pct_held": 0.4,
+        "pct_change": 3.32,
+        "value": 2117650410
       }
     ]
   }

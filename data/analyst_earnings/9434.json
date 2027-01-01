@@ -1,39 +1,45 @@
 {
   "success": true,
-  "fetched_at": "2026-10-01T06:42:24.042053",
+  "fetched_at": "2027-01-01T07:36:11.306696",
   "ticker": "9434",
   "ticker_full": "9434.T",
   "company_name": "SOFTBANK CORP.",
   "analyst_recommendations": {
     "has_data": true,
-    "period": "2",
+    "period": "3",
     "strong_buy": 4,
-    "buy": 7,
-    "hold": 4,
+    "buy": 9,
+    "hold": 2,
     "sell": 0,
     "strong_sell": 0,
     "total_analysts": 15,
     "recommendation_key": "buy",
-    "recommendation_mean": 1.53333
+    "recommendation_mean": 1.66667
   },
   "target_prices": {
     "has_data": true,
-    "current": 239.6,
-    "high": 340.0,
-    "low": 230.0,
-    "mean": 270.8,
+    "current": 258.1,
+    "high": 375.0,
+    "low": 240.0,
+    "mean": 276.92307,
     "median": 271.0
   },
   "earnings_dates": {
     "has_data": true,
     "next_earnings": {
-      "date": "2026-11-05",
-      "eps_estimate": 3.49,
+      "date": "2027-02-09",
+      "eps_estimate": 2.7,
       "eps_actual": null,
       "surprise_pct": null
     },
     "future_count": 1,
     "past_earnings": [
+      {
+        "date": "2026-11-09",
+        "eps_estimate": 3.89,
+        "eps_actual": 4.43,
+        "surprise_pct": 13.78
+      },
       {
         "date": "2026-08-04",
         "eps_estimate": 2.82,
@@ -57,35 +63,29 @@
         "eps_estimate": 3.49,
         "eps_actual": 4.22,
         "surprise_pct": 20.92
-      },
-      {
-        "date": "2025-08-05",
-        "eps_estimate": 3.14,
-        "eps_actual": 3.0,
-        "surprise_pct": -4.46
       }
     ]
   },
   "shareholders": {
     "has_data": true,
-    "insider_pct": 39.85,
-    "institution_pct": 22.65,
+    "insider_pct": 39.82,
+    "institution_pct": 22.96,
     "major_holders": [
       {
         "label": "",
-        "value": 39.85
+        "value": 39.82
       },
       {
         "label": "",
-        "value": 22.65
+        "value": 22.96
       },
       {
         "label": "",
-        "value": 37.66
+        "value": 38.16
       },
       {
         "label": "",
-        "value": 393.0
+        "value": 412.0
       }
     ],
     "institutional_holders": [],

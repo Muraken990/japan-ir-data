@@ -1,39 +1,45 @@
 {
   "success": true,
-  "fetched_at": "2026-10-01T06:41:23.011692",
+  "fetched_at": "2027-01-01T07:35:10.637846",
   "ticker": "4578",
   "ticker_full": "4578.T",
   "company_name": "OTSUKA HLDGS CO LTD",
   "analyst_recommendations": {
     "has_data": true,
     "period": "2",
-    "strong_buy": 3,
-    "buy": 7,
+    "strong_buy": 2,
+    "buy": 8,
     "hold": 2,
-    "sell": 0,
+    "sell": 1,
     "strong_sell": 0,
-    "total_analysts": 12,
-    "recommendation_key": "strong_buy",
-    "recommendation_mean": 1.5
+    "total_analysts": 13,
+    "recommendation_key": "buy",
+    "recommendation_mean": 1.90909
   },
   "target_prices": {
     "has_data": true,
-    "current": 11470.0,
-    "high": 18600.0,
-    "low": 11500.0,
-    "mean": 14933.333,
-    "median": 15050.0
+    "current": 12185.0,
+    "high": 19100.0,
+    "low": 10200.0,
+    "mean": 14909.091,
+    "median": 15200.0
   },
   "earnings_dates": {
     "has_data": true,
     "next_earnings": {
-      "date": "2026-10-30",
-      "eps_estimate": 178.1,
+      "date": "2027-02-12",
+      "eps_estimate": 106.58,
       "eps_actual": null,
       "surprise_pct": null
     },
     "future_count": 1,
     "past_earnings": [
+      {
+        "date": "2026-10-30",
+        "eps_estimate": 180.81,
+        "eps_actual": 202.96,
+        "surprise_pct": 12.25
+      },
       {
         "date": "2026-07-31",
         "eps_estimate": 162.71,
@@ -57,143 +63,129 @@
         "eps_estimate": 148.55,
         "eps_actual": 234.69,
         "surprise_pct": 57.99
-      },
-      {
-        "date": "2025-07-31",
-        "eps_estimate": 142.83,
-        "eps_actual": 167.55,
-        "surprise_pct": 17.3
       }
     ]
   },
   "shareholders": {
     "has_data": true,
-    "insider_pct": 4.89,
-    "institution_pct": 44.04,
+    "insider_pct": 4.77,
+    "institution_pct": 45.24,
     "major_holders": [
       {
         "label": "",
-        "value": 4.89
+        "value": 4.77
       },
       {
         "label": "",
-        "value": 44.04
+        "value": 45.24
       },
       {
         "label": "",
-        "value": 46.31
+        "value": 47.51
       },
       {
         "label": "",
-        "value": 394.0
+        "value": 399.0
       }
     ],
     "institutional_holders": [
       {
         "holder": "Aristotle Capital Management, LLC",
-        "shares": 1143700,
-        "date_reported": "2026-06-30",
-        "pct_held": 0.21,
-        "pct_change": -7.8,
-        "value": 13118239000
+        "shares": 1066300,
+        "date_reported": "2026-09-30",
+        "pct_held": 0.2,
+        "pct_change": -6.77,
+        "value": 12992865500
       },
       {
         "holder": "Paradigm Asset Management Company, LLC",
-        "shares": 20000,
-        "date_reported": "2026-06-30",
+        "shares": 19000,
+        "date_reported": "2026-09-30",
         "pct_held": 0.0,
-        "pct_change": 0.0,
-        "value": 229400000
-      },
-      {
-        "holder": "Pacer Advisors, Inc.",
-        "shares": 3965,
-        "date_reported": "2026-06-30",
-        "pct_held": 0.0,
-        "pct_change": -98.03,
-        "value": 45478550
+        "pct_change": -5.0,
+        "value": 231515000
       }
     ],
     "mutualfund_holders": [
       {
         "holder": "VANGUARD STAR FUNDS-Vanguard Total International Stock Index Fund",
-        "shares": 6437705,
-        "date_reported": "2026-04-30",
-        "pct_held": 1.19,
-        "pct_change": -0.09,
-        "value": 73840476350
-      },
-      {
-        "holder": "VANGUARD SPECIALIZED FUNDS-Vanguard Health Care Fund",
-        "shares": 5423000,
+        "shares": 6522505,
         "date_reported": "2026-07-31",
-        "pct_held": 1.0,
-        "pct_change": -12.63,
-        "value": 62201810000
+        "pct_held": 1.21,
+        "pct_change": 1.32,
+        "value": 79476723425
       },
       {
         "holder": "VANGUARD TAX-MANAGED FUNDS-Vanguard Developed Markets Index Fund",
-        "shares": 4328901,
-        "date_reported": "2026-06-30",
+        "shares": 4326201,
+        "date_reported": "2026-09-30",
         "pct_held": 0.8,
-        "pct_change": 1.65,
-        "value": 49652494470
+        "pct_change": -0.06,
+        "value": 52714759185
+      },
+      {
+        "holder": "VANGUARD SPECIALIZED FUNDS-Vanguard Health Care Fund",
+        "shares": 4189375,
+        "date_reported": "2026-10-31",
+        "pct_held": 0.78,
+        "pct_change": -22.75,
+        "value": 51047534375
       },
       {
         "holder": "iShares Trust-iShares Core MSCI EAFE ETF",
-        "shares": 3123700,
-        "date_reported": "2026-07-31",
-        "pct_held": 0.58,
-        "pct_change": 0.32,
-        "value": 35828839000
+        "shares": 3184800,
+        "date_reported": "2026-10-31",
+        "pct_held": 0.59,
+        "pct_change": 0.21,
+        "value": 38806788000
       },
       {
         "holder": "iShares, Inc.-iShares MSCI Japan ETF",
-        "shares": 1808200,
-        "date_reported": "2026-08-31",
-        "pct_held": 0.33,
-        "pct_change": 0.37,
-        "value": 20740054000
+        "shares": 1919300,
+        "date_reported": "2026-10-31",
+        "pct_held": 0.36,
+        "pct_change": 2.89,
+        "value": 23386670500
       },
       {
         "holder": "Fidelity Concord Street Trust-Fidelity International Index Fund",
-        "shares": 1636106,
-        "date_reported": "2026-07-31",
-        "pct_held": 0.3,
-        "pct_change": 0.98,
-        "value": 18766135820
+        "shares": 1673506,
+        "date_reported": "2026-10-31",
+        "pct_held": 0.31,
+        "pct_change": 0.4,
+        "value": 20391670610
       },
       {
         "holder": "J.P. Morgan Exchange-Traded Fund Trust-JPMorgan BetaBuilders Japan ETF",
-        "shares": 1570300,
-        "date_reported": "2026-07-31",
-        "pct_held": 0.29,
-        "pct_change": 3.12,
-        "value": 18011341000
+        "shares": 1641900,
+        "date_reported": "2026-10-31",
+        "pct_held": 0.3,
+        "pct_change": 4.56,
+        "value": 20006551500
       },
       {
         "holder": "iShares Trust-iShares MSCI EAFE ETF",
-        "shares": 1499100,
-        "date_reported": "2026-08-31",
+        "shares": 1505600,
+        "date_reported": "2026-10-31",
         "pct_held": 0.28,
-        "pct_change": 0.0,
-        "value": 17194677000
+        "pct_change": 0.43,
+        "value": 18345736000
       },
       {
         "holder": "VANGUARD Intl Eqy. INDEX Fd.S-Vanguard FTSE All-World ex-US Index Fd.",
-        "shares": 1015500,
-        "date_reported": "2026-04-30",
-        "pct_held": 0.19,
-        "pct_change": 4.0,
-        "value": 11647785000
+        "shares": 1062900,
+        "date_reported": "2026-10-31",
+        "pct_held": 0.2,
+        "pct_change": 0.57,
+        "value": 12951436500
       },
       {
         "holder": "SCHWAB STRATEGIC TRUST-Schwab International Equity ETF",
-        "shares": 975719,
-        "date_reported": "2026-05-31",
-        "pct_held": 0.18,
-        "pct_change": 2.89,
-        "value": 11191496930
+        "shares": 1019316,
+        "date_reported": "2026-08-31",
+        "pct_held": 0.19,
+        "pct_change": 4.47,
+        "value": 12420365460
       }
     ]
   }

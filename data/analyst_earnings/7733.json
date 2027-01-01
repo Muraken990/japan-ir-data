@@ -1,39 +1,45 @@
 {
   "success": true,
-  "fetched_at": "2026-10-01T06:40:25.834139",
+  "fetched_at": "2027-01-01T07:34:14.122910",
   "ticker": "7733",
   "ticker_full": "7733.T",
   "company_name": "OLYMPUS CORPORATION",
   "analyst_recommendations": {
     "has_data": true,
-    "period": "3",
-    "strong_buy": 3,
+    "period": "2",
+    "strong_buy": 2,
     "buy": 2,
-    "hold": 8,
+    "hold": 9,
     "sell": 0,
     "strong_sell": 1,
     "total_analysts": 14,
     "recommendation_key": "hold",
-    "recommendation_mean": 2.57143
+    "recommendation_mean": 2.72727
   },
   "target_prices": {
     "has_data": true,
-    "current": 2017.5,
-    "high": 3300.0,
+    "current": 2000.0,
+    "high": 2500.0,
     "low": 1800.0,
-    "mean": 2184.6155,
+    "mean": 1992.7273,
     "median": 2000.0
   },
   "earnings_dates": {
     "has_data": true,
     "next_earnings": {
-      "date": "2026-11-10",
-      "eps_estimate": 21.39,
+      "date": "2027-02-12",
+      "eps_estimate": 26.2,
       "eps_actual": null,
       "surprise_pct": null
     },
     "future_count": 1,
     "past_earnings": [
+      {
+        "date": "2026-11-10",
+        "eps_estimate": 24.12,
+        "eps_actual": 31.02,
+        "surprise_pct": 28.63
+      },
       {
         "date": "2026-08-06",
         "eps_estimate": 9.62,
@@ -57,35 +63,29 @@
         "eps_estimate": 16.21,
         "eps_actual": 18.03,
         "surprise_pct": 11.23
-      },
-      {
-        "date": "2025-08-07",
-        "eps_estimate": 15.82,
-        "eps_actual": 7.97,
-        "surprise_pct": -49.63
       }
     ]
   },
   "shareholders": {
     "has_data": true,
-    "insider_pct": 4.22,
-    "institution_pct": 65.3,
+    "insider_pct": 0.67,
+    "institution_pct": 61.73,
     "major_holders": [
       {
         "label": "",
-        "value": 4.22
+        "value": 0.67
       },
       {
         "label": "",
-        "value": 65.3
+        "value": 61.73
       },
       {
         "label": "",
-        "value": 68.18
+        "value": 62.15
       },
       {
         "label": "",
-        "value": 311.0
+        "value": 315.0
       }
     ],
     "institutional_holders": [
@@ -95,89 +95,89 @@
         "date_reported": "2026-06-30",
         "pct_held": 0.0,
         "pct_change": 1.06,
-        "value": 82374525
+        "value": 81660000
       }
     ],
     "mutualfund_holders": [
       {
         "holder": "Artisan Partners Funds Inc.-Artisan International Value Fund",
-        "shares": 49383700,
-        "date_reported": "2026-06-30",
-        "pct_held": 4.43,
-        "pct_change": 20.49,
-        "value": 99631614750
+        "shares": 50292400,
+        "date_reported": "2026-09-30",
+        "pct_held": 4.51,
+        "pct_change": 1.84,
+        "value": 100584800000
       },
       {
         "holder": "Dodge & Cox Funds-Dodge & Cox International Stock Fund",
         "shares": 21423000,
-        "date_reported": "2026-06-30",
+        "date_reported": "2026-09-30",
         "pct_held": 1.92,
         "pct_change": 0.0,
-        "value": 43220902500
+        "value": 42846000000
       },
       {
         "holder": "VANGUARD STAR FUNDS-Vanguard Total International Stock Index Fund",
-        "shares": 15504101,
-        "date_reported": "2026-04-30",
-        "pct_held": 1.39,
-        "pct_change": -0.04,
-        "value": 31279523767
+        "shares": 15552501,
+        "date_reported": "2026-07-31",
+        "pct_held": 1.4,
+        "pct_change": 0.31,
+        "value": 31105002000
       },
       {
         "holder": "VANGUARD TAX-MANAGED FUNDS-Vanguard Developed Markets Index Fund",
-        "shares": 10309777,
-        "date_reported": "2026-06-30",
-        "pct_held": 0.93,
-        "pct_change": 0.34,
-        "value": 20799975097
+        "shares": 9938477,
+        "date_reported": "2026-09-30",
+        "pct_held": 0.89,
+        "pct_change": -3.6,
+        "value": 19876954000
       },
       {
-        "holder": "Bridge Builder Trust-Bridge Builder International Equity Fund",
-        "shares": 8776100,
-        "date_reported": "2026-06-30",
-        "pct_held": 0.79,
-        "pct_change": -0.23,
-        "value": 17705781750
+        "holder": "TR PRICE-Price (T.Rowe) International Growth Equity Trust",
+        "shares": 8067200,
+        "date_reported": "2026-09-30",
+        "pct_held": 0.72,
+        "pct_change": 28.56,
+        "value": 16134400000
       },
       {
         "holder": "iShares Trust-iShares Core MSCI EAFE ETF",
-        "shares": 7835900,
-        "date_reported": "2026-07-31",
-        "pct_held": 0.7,
-        "pct_change": 0.38,
-        "value": 15808928250
-      },
-      {
-        "holder": "MFS SERIES TRUST X-MFS International Intrinsic Value Fund",
-        "shares": 7487200,
-        "date_reported": "2026-05-31",
-        "pct_held": 0.67,
+        "shares": 7977200,
+        "date_reported": "2026-10-31",
+        "pct_held": 0.72,
         "pct_change": 0.0,
-        "value": 15105426000
+        "value": 15954400000
       },
       {
-        "holder": "MFS Series Trust XVII-MFS International Equity Fund",
-        "shares": 7265100,
-        "date_reported": "2026-06-30",
+        "holder": "MFS SERIES TRUST X-MFS International Intrinsic Equity Fund",
+        "shares": 7212300,
+        "date_reported": "2026-08-31",
         "pct_held": 0.65,
-        "pct_change": -46.09,
-        "value": 14657339250
-      },
-      {
-        "holder": "-Price (T.Rowe) International Growth Equity Trust",
-        "shares": 6275000,
-        "date_reported": "2026-06-30",
-        "pct_held": 0.56,
-        "pct_change": -2.35,
-        "value": 12659812500
+        "pct_change": -3.67,
+        "value": 14424600000
       },
       {
         "holder": "T. ROWE PRICE Intl Fd.S, INC.-T. Rowe Price Intl Stock Fd.",
-        "shares": 4828000,
-        "date_reported": "2026-07-31",
-        "pct_held": 0.43,
-        "pct_change": -2.85,
-        "value": 9740490000
+        "shares": 6751900,
+        "date_reported": "2026-10-31",
+        "pct_held": 0.61,
+        "pct_change": 5.64,
+        "value": 13503800000
+      },
+      {
+        "holder": "Bridge Builder Trust-Bridge Builder International Equity Fund",
+        "shares": 6347400,
+        "date_reported": "2026-09-30",
+        "pct_held": 0.57,
+        "pct_change": -27.67,
+        "value": 12694800000
+      },
+      {
+        "holder": "VANGUARD TRUSTEES' EQUITY FUND-Vanguard International Value Fund",
+        "shares": 5896600,
+        "date_reported": "2026-10-31",
+        "pct_held": 0.53,
+        "pct_change": 51.33,
+        "value": 11793200000
       }
     ]
   }

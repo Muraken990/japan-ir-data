@@ -1,39 +1,45 @@
 {
   "success": true,
-  "fetched_at": "2026-10-01T06:39:25.680510",
+  "fetched_at": "2027-01-01T07:33:15.848320",
   "ticker": "9602",
   "ticker_full": "9602.T",
   "company_name": "TOHO CO LTD",
   "analyst_recommendations": {
     "has_data": true,
-    "period": "3",
-    "strong_buy": 1,
+    "period": "2",
+    "strong_buy": 2,
     "buy": 5,
     "hold": 4,
     "sell": 0,
     "strong_sell": 0,
-    "total_analysts": 10,
+    "total_analysts": 11,
     "recommendation_key": "buy",
-    "recommendation_mean": 1.81818
+    "recommendation_mean": 2.0
   },
   "target_prices": {
     "has_data": true,
-    "current": 1566.0,
-    "high": 2300.0,
-    "low": 1400.0,
-    "mean": 1724.5454,
-    "median": 1800.0
+    "current": 1889.5,
+    "high": 2160.0,
+    "low": 1500.0,
+    "mean": 1858.0,
+    "median": 1900.0
   },
   "earnings_dates": {
     "has_data": true,
     "next_earnings": {
-      "date": "2026-10-15",
+      "date": "2027-01-14",
       "eps_estimate": null,
       "eps_actual": null,
       "surprise_pct": null
     },
     "future_count": 1,
     "past_earnings": [
+      {
+        "date": "2026-10-15",
+        "eps_estimate": 16.06,
+        "eps_actual": 14.19,
+        "surprise_pct": -11.64
+      },
       {
         "date": "2026-07-15",
         "eps_estimate": 17.98,
@@ -57,35 +63,29 @@
         "eps_estimate": 8.96,
         "eps_actual": 6.4,
         "surprise_pct": -28.53
-      },
-      {
-        "date": "2022-10-11",
-        "eps_estimate": 10.54,
-        "eps_actual": 11.4,
-        "surprise_pct": 8.2
       }
     ]
   },
   "shareholders": {
     "has_data": true,
-    "insider_pct": 37.48,
-    "institution_pct": 19.11,
+    "insider_pct": 37.02,
+    "institution_pct": 20.76,
     "major_holders": [
       {
         "label": "",
-        "value": 37.48
+        "value": 37.02
       },
       {
         "label": "",
-        "value": 19.11
+        "value": 20.76
       },
       {
         "label": "",
-        "value": 30.57
+        "value": 32.96
       },
       {
         "label": "",
-        "value": 241.0
+        "value": 246.0
       }
     ],
     "institutional_holders": [
@@ -95,89 +95,89 @@
         "date_reported": "2024-06-30",
         "pct_held": 0.0,
         "pct_change": -4.38,
-        "value": 1710072
+        "value": 2063334
       }
     ],
     "mutualfund_holders": [
       {
         "holder": "VANGUARD STAR FUNDS-Vanguard Total International Stock Index Fund",
-        "shares": 7599800,
-        "date_reported": "2026-04-30",
-        "pct_held": 0.89,
-        "pct_change": -0.06,
-        "value": 11901286800
+        "shares": 7511100,
+        "date_reported": "2026-07-31",
+        "pct_held": 0.88,
+        "pct_change": -1.17,
+        "value": 14192223450
       },
       {
         "holder": "VANGUARD TAX-MANAGED FUNDS-Vanguard Developed Markets Index Fund",
-        "shares": 4924055,
-        "date_reported": "2026-06-30",
+        "shares": 4928955,
+        "date_reported": "2026-09-30",
         "pct_held": 0.58,
-        "pct_change": -2.79,
-        "value": 7711070130
+        "pct_change": 0.1,
+        "value": 9313260472
       },
       {
         "holder": "iShares Trust-iShares Core MSCI EAFE ETF",
-        "shares": 3793100,
-        "date_reported": "2026-07-31",
+        "shares": 3855900,
+        "date_reported": "2026-10-31",
         "pct_held": 0.45,
-        "pct_change": 0.35,
-        "value": 5939994600
+        "pct_change": 0.0,
+        "value": 7285723050
       },
       {
         "holder": "iShares, Inc.-iShares MSCI Japan ETF",
-        "shares": 2191500,
-        "date_reported": "2026-08-31",
-        "pct_held": 0.26,
-        "pct_change": -2.14,
-        "value": 3431889000
+        "shares": 2353100,
+        "date_reported": "2026-10-31",
+        "pct_held": 0.28,
+        "pct_change": 3.45,
+        "value": 4446182450
       },
       {
         "holder": "Fidelity Concord Street Trust-Fidelity International Index Fund",
-        "shares": 2053945,
-        "date_reported": "2026-07-31",
+        "shares": 2028645,
+        "date_reported": "2026-10-31",
         "pct_held": 0.24,
-        "pct_change": 1.01,
-        "value": 3216477870
+        "pct_change": 0.42,
+        "value": 3833124727
       },
       {
         "holder": "J.P. Morgan Exchange-Traded Fund Trust-JPMorgan BetaBuilders Japan ETF",
-        "shares": 1896300,
-        "date_reported": "2026-07-31",
-        "pct_held": 0.22,
-        "pct_change": 4.15,
-        "value": 2969605800
-      },
-      {
-        "holder": "MFS Series Trust V-MFS International New Discovery Fund",
-        "shares": 1765900,
-        "date_reported": "2026-06-30",
-        "pct_held": 0.21,
-        "pct_change": -2.17,
-        "value": 2765399400
+        "shares": 1980100,
+        "date_reported": "2026-10-31",
+        "pct_held": 0.23,
+        "pct_change": 4.42,
+        "value": 3741398950
       },
       {
         "holder": "iShares Trust-iShares MSCI EAFE ETF",
-        "shares": 1790700,
-        "date_reported": "2026-08-31",
+        "shares": 1799700,
+        "date_reported": "2026-10-31",
         "pct_held": 0.21,
-        "pct_change": 0.0,
-        "value": 2804236200
-      },
-      {
-        "holder": "VANGUARD Intl Eqy. INDEX Fd.S-Vanguard FTSE All-World ex-US Index Fd.",
-        "shares": 1208435,
-        "date_reported": "2026-04-30",
-        "pct_held": 0.14,
-        "pct_change": 3.59,
-        "value": 1892409210
+        "pct_change": 0.5,
+        "value": 3400533150
       },
       {
         "holder": "SCHWAB STRATEGIC TRUST-Schwab International Equity ETF",
-        "shares": 1156973,
-        "date_reported": "2026-05-31",
+        "shares": 1185677,
+        "date_reported": "2026-08-31",
         "pct_held": 0.14,
-        "pct_change": 2.89,
-        "value": 1811819718
+        "pct_change": 2.48,
+        "value": 2240336691
+      },
+      {
+        "holder": "VANGUARD Intl Eqy. INDEX Fd.S-Vanguard FTSE All-World ex-US Index Fd.",
+        "shares": 1205435,
+        "date_reported": "2026-10-31",
+        "pct_held": 0.14,
+        "pct_change": -1.23,
+        "value": 2277669432
+      },
+      {
+        "holder": "SPDR INDEX SHARES Fd.S-State Street SPDR PORT. Developed World ex-US E",
+        "shares": 1056400,
+        "date_reported": "2026-10-31",
+        "pct_held": 0.12,
+        "pct_change": 1.18,
+        "value": 1996067800
       }
     ]
   }

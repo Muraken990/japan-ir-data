@@ -1,34 +1,40 @@
 {
   "success": true,
-  "fetched_at": "2026-10-01T06:23:22.037376",
+  "fetched_at": "2027-01-01T07:17:25.615946",
   "ticker": "6996",
   "ticker_full": "6996.T",
   "company_name": "NICHICON CORP",
   "analyst_recommendations": {
     "has_data": true,
-    "period": "3",
+    "period": "2",
     "strong_buy": 1,
-    "buy": 2,
-    "hold": 3,
+    "buy": 5,
+    "hold": 2,
     "sell": 0,
     "strong_sell": 0,
-    "total_analysts": 6,
-    "recommendation_key": "buy",
-    "recommendation_mean": 1.875
+    "total_analysts": 8,
+    "recommendation_key": "none",
+    "recommendation_mean": null
   },
   "target_prices": {
     "has_data": true,
-    "current": 2672.0,
-    "high": 4700.0,
-    "low": 3000.0,
-    "mean": 3994.2856,
-    "median": 4100.0
+    "current": 2284.0,
+    "high": 4500.0,
+    "low": 2290.0,
+    "mean": 3584.2856,
+    "median": 3500.0
   },
   "earnings_dates": {
     "has_data": true,
     "next_earnings": null,
     "future_count": 0,
     "past_earnings": [
+      {
+        "date": "2026-11-05",
+        "eps_estimate": 32.28,
+        "eps_actual": 37.85,
+        "surprise_pct": 17.24
+      },
       {
         "date": "2026-08-04",
         "eps_estimate": 16.38,
@@ -52,35 +58,29 @@
         "eps_estimate": 13.34,
         "eps_actual": 6.44,
         "surprise_pct": -51.72
-      },
-      {
-        "date": "2025-08-05",
-        "eps_estimate": 11.69,
-        "eps_actual": 17.68,
-        "surprise_pct": 51.24
       }
     ]
   },
   "shareholders": {
     "has_data": true,
-    "insider_pct": 15.12,
-    "institution_pct": 45.31,
+    "insider_pct": 14.3,
+    "institution_pct": 42.85,
     "major_holders": [
       {
         "label": "",
-        "value": 15.12
+        "value": 14.3
       },
       {
         "label": "",
-        "value": 45.31
+        "value": 42.85
       },
       {
         "label": "",
-        "value": 53.38
+        "value": 50.0
       },
       {
         "label": "",
-        "value": 86.0
+        "value": 95.0
       }
     ],
     "institutional_holders": [],
@@ -88,82 +88,82 @@
       {
         "holder": "VANGUARD STAR FUNDS-Vanguard Total International Stock Index Fund",
         "shares": 836848,
-        "date_reported": "2026-04-30",
+        "date_reported": "2026-07-31",
         "pct_held": 1.2,
         "pct_change": 0.0,
-        "value": 2236057856
+        "value": 1911360832
       },
       {
         "holder": "Goldman Sachs TRT-Goldman Sachs Intl Small Cap Insights Fd.",
-        "shares": 636500,
-        "date_reported": "2026-07-31",
-        "pct_held": 0.91,
-        "pct_change": 6.11,
-        "value": 1700728000
+        "shares": 657400,
+        "date_reported": "2026-10-31",
+        "pct_held": 0.94,
+        "pct_change": 3.28,
+        "value": 1501501600
       },
       {
         "holder": "VANGUARD TAX-MANAGED FUNDS-Vanguard Developed Markets Index Fund",
-        "shares": 548315,
-        "date_reported": "2026-06-30",
+        "shares": 547115,
+        "date_reported": "2026-09-30",
         "pct_held": 0.78,
-        "pct_change": 2.09,
-        "value": 1465097680
+        "pct_change": -0.22,
+        "value": 1249610660
       },
       {
         "holder": "iShares Trust-iShares Core MSCI EAFE ETF",
-        "shares": 452800,
-        "date_reported": "2026-07-31",
-        "pct_held": 0.65,
+        "shares": 397400,
+        "date_reported": "2026-10-31",
+        "pct_held": 0.57,
         "pct_change": 0.0,
-        "value": 1209881600
-      },
-      {
-        "holder": "American Century ETF Trust-Avantis International Small Cap Value ETF",
-        "shares": 420800,
-        "date_reported": "2026-08-31",
-        "pct_held": 0.6,
-        "pct_change": -3.18,
-        "value": 1124377600
+        "value": 907661600
       },
       {
         "holder": "VANGUARD Intl Eqy. INDEX Fd.S-Vanguard FTSE All-World ex-US Small-Cap ",
-        "shares": 212283,
-        "date_reported": "2026-04-30",
-        "pct_held": 0.3,
-        "pct_change": 2.96,
-        "value": 567220176
-      },
-      {
-        "holder": "iShares Trust-iShares MSCI EAFE Small-Cap ETF",
-        "shares": 152500,
+        "shares": 213783,
         "date_reported": "2026-07-31",
-        "pct_held": 0.22,
-        "pct_change": -9.5,
-        "value": 407480000
+        "pct_held": 0.31,
+        "pct_change": 0.71,
+        "value": 488280372
       },
       {
         "holder": "DFA INVESTMENT TRUST CO-The Japanese Small Company Series",
-        "shares": 152500,
-        "date_reported": "2026-07-31",
-        "pct_held": 0.22,
-        "pct_change": 0.0,
-        "value": 407480000
+        "shares": 202200,
+        "date_reported": "2026-10-31",
+        "pct_held": 0.29,
+        "pct_change": 32.59,
+        "value": 461824800
       },
       {
-        "holder": "WisdomTree Trust-WisdomTree Japan Hedged Equity Fund",
-        "shares": 149300,
+        "holder": "American Century ETF Trust-Avantis International Small Cap Value ETF",
+        "shares": 197000,
+        "date_reported": "2026-11-30",
+        "pct_held": 0.28,
+        "pct_change": -8.41,
+        "value": 449948000
+      },
+      {
+        "holder": "iShares Trust-iShares MSCI EAFE Small-Cap ETF",
+        "shares": 155400,
+        "date_reported": "2026-10-31",
+        "pct_held": 0.22,
+        "pct_change": 1.7,
+        "value": 354933600
+      },
+      {
+        "holder": "SCHWAB STRATEGIC TRUST-Schwab International Small-Cap Equity ETF",
+        "shares": 123521,
         "date_reported": "2026-08-31",
-        "pct_held": 0.21,
-        "pct_change": -13.95,
-        "value": 398929600
+        "pct_held": 0.18,
+        "pct_change": 1.51,
+        "value": 282121964
       },
       {
         "holder": "Dimensional ETF Trust-Dimensional International Small Cap ETF",
-        "shares": 137600,
-        "date_reported": "2026-04-30",
-        "pct_held": 0.2,
-        "pct_change": 9.21,
-        "value": 367667200
+        "shares": 127900,
+        "date_reported": "2026-10-31",
+        "pct_held": 0.18,
+        "pct_change": -2.07,
+        "value": 292123600
       }
     ]
   }

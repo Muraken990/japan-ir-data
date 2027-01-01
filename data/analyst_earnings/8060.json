@@ -1,39 +1,45 @@
 {
   "success": true,
-  "fetched_at": "2026-10-01T06:37:21.239836",
+  "fetched_at": "2027-01-01T07:31:07.833330",
   "ticker": "8060",
   "ticker_full": "8060.T",
   "company_name": "CANON MARKETING JAPAN INC",
   "analyst_recommendations": {
     "has_data": true,
-    "period": "3",
+    "period": "2",
     "strong_buy": 1,
     "buy": 2,
-    "hold": 1,
+    "hold": 2,
     "sell": 0,
     "strong_sell": 0,
-    "total_analysts": 4,
+    "total_analysts": 5,
     "recommendation_key": "buy",
-    "recommendation_mean": 1.75
+    "recommendation_mean": 2.0
   },
   "target_prices": {
     "has_data": true,
-    "current": 3757.0,
+    "current": 4546.0,
     "high": 5000.0,
     "low": 3700.0,
-    "mean": 4187.5,
-    "median": 4025.0
+    "mean": 4366.6665,
+    "median": 4400.0
   },
   "earnings_dates": {
     "has_data": true,
     "next_earnings": {
-      "date": "2026-10-26",
-      "eps_estimate": 65.5,
+      "date": "2027-01-27",
+      "eps_estimate": 67.5,
       "eps_actual": null,
       "surprise_pct": null
     },
     "future_count": 1,
     "past_earnings": [
+      {
+        "date": "2026-10-26",
+        "eps_estimate": 69.4,
+        "eps_actual": 48.57,
+        "surprise_pct": -30.01
+      },
       {
         "date": "2026-07-24",
         "eps_estimate": 38.6,
@@ -57,19 +63,13 @@
         "eps_estimate": 30.05,
         "eps_actual": 38.69,
         "surprise_pct": 28.75
-      },
-      {
-        "date": "2025-07-22",
-        "eps_estimate": 42.4,
-        "eps_actual": 46.16,
-        "surprise_pct": 8.87
       }
     ]
   },
   "shareholders": {
     "has_data": true,
     "insider_pct": 55.73,
-    "institution_pct": 13.75,
+    "institution_pct": 13.77,
     "major_holders": [
       {
         "label": "",
@@ -77,15 +77,15 @@
       },
       {
         "label": "",
-        "value": 13.75
+        "value": 13.77
       },
       {
         "label": "",
-        "value": 31.07
+        "value": 31.1
       },
       {
         "label": "",
-        "value": 132.0
+        "value": 143.0
       }
     ],
     "institutional_holders": [],

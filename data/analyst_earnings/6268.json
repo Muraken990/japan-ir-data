@@ -1,39 +1,45 @@
 {
   "success": true,
-  "fetched_at": "2026-10-01T06:35:15.347626",
+  "fetched_at": "2027-01-01T07:29:04.968487",
   "ticker": "6268",
   "ticker_full": "6268.T",
   "company_name": "NABTESCO CORP",
   "analyst_recommendations": {
     "has_data": true,
-    "period": "3",
+    "period": "2",
     "strong_buy": 0,
-    "buy": 5,
-    "hold": 4,
-    "sell": 1,
-    "strong_sell": 0,
+    "buy": 3,
+    "hold": 6,
+    "sell": 0,
+    "strong_sell": 1,
     "total_analysts": 10,
-    "recommendation_key": "buy",
-    "recommendation_mean": 2.5
+    "recommendation_key": "hold",
+    "recommendation_mean": 2.55556
   },
   "target_prices": {
     "has_data": true,
-    "current": 4960.0,
-    "high": 6800.0,
+    "current": 4425.0,
+    "high": 6300.0,
     "low": 3540.0,
-    "mean": 5371.8184,
-    "median": 5300.0
+    "mean": 4870.0,
+    "median": 4850.0
   },
   "earnings_dates": {
     "has_data": true,
     "next_earnings": {
-      "date": "2026-10-30",
-      "eps_estimate": 50.27,
+      "date": "2027-02-12",
+      "eps_estimate": 75.51,
       "eps_actual": null,
       "surprise_pct": null
     },
     "future_count": 1,
     "past_earnings": [
+      {
+        "date": "2026-11-12",
+        "eps_estimate": 50.27,
+        "eps_actual": 38.24,
+        "surprise_pct": -23.93
+      },
       {
         "date": "2026-07-30",
         "eps_estimate": 32.05,
@@ -43,8 +49,8 @@
       {
         "date": "2026-04-29",
         "eps_estimate": 40.14,
-        "eps_actual": 46.78,
-        "surprise_pct": 16.54
+        "eps_actual": 58.01,
+        "surprise_pct": 44.52
       },
       {
         "date": "2026-02-12",
@@ -55,120 +61,114 @@
       {
         "date": "2025-10-30",
         "eps_estimate": 28.85,
-        "eps_actual": 41.77,
-        "surprise_pct": 44.78
-      },
-      {
-        "date": "2025-07-30",
-        "eps_estimate": 18.81,
-        "eps_actual": 26.87,
-        "surprise_pct": 42.85
+        "eps_actual": 43.89,
+        "surprise_pct": 52.13
       }
     ]
   },
   "shareholders": {
     "has_data": true,
-    "insider_pct": 8.03,
-    "institution_pct": 44.34,
+    "insider_pct": 8.26,
+    "institution_pct": 49.1,
     "major_holders": [
       {
         "label": "",
-        "value": 8.03
+        "value": 8.26
       },
       {
         "label": "",
-        "value": 44.34
+        "value": 49.1
       },
       {
         "label": "",
-        "value": 48.22
+        "value": 53.52
       },
       {
         "label": "",
-        "value": 153.0
+        "value": 170.0
       }
     ],
     "institutional_holders": [],
     "mutualfund_holders": [
       {
         "holder": "VANGUARD STAR FUNDS-Vanguard Total International Stock Index Fund",
-        "shares": 1545154,
-        "date_reported": "2026-04-30",
-        "pct_held": 1.31,
-        "pct_change": -1.13,
-        "value": 7663963840
+        "shares": 1561154,
+        "date_reported": "2026-07-31",
+        "pct_held": 1.36,
+        "pct_change": 1.04,
+        "value": 6908106450
       },
       {
         "holder": "VANGUARD TAX-MANAGED FUNDS-Vanguard Developed Markets Index Fund",
-        "shares": 1054222,
-        "date_reported": "2026-06-30",
-        "pct_held": 0.89,
-        "pct_change": 3.85,
-        "value": 5228941120
-      },
-      {
-        "holder": "Goldman Sachs TRT-Goldman Sachs Intl Small Cap Insights Fd.",
-        "shares": 990400,
-        "date_reported": "2026-07-31",
-        "pct_held": 0.84,
-        "pct_change": -19.98,
-        "value": 4912384000
+        "shares": 1056722,
+        "date_reported": "2026-09-30",
+        "pct_held": 0.92,
+        "pct_change": 0.24,
+        "value": 4675994850
       },
       {
         "holder": "Exch TRADED CONCEPTS TRT-ROBO Global Robotics and Automation Index ETF",
-        "shares": 862000,
-        "date_reported": "2026-08-31",
-        "pct_held": 0.73,
-        "pct_change": 2.21,
-        "value": 4275520000
+        "shares": 906800,
+        "date_reported": "2026-11-30",
+        "pct_held": 0.79,
+        "pct_change": -0.54,
+        "value": 4012590000
       },
       {
         "holder": "iShares Trust-iShares Core MSCI EAFE ETF",
-        "shares": 778800,
-        "date_reported": "2026-07-31",
-        "pct_held": 0.66,
-        "pct_change": 0.43,
-        "value": 3862848000
+        "shares": 794500,
+        "date_reported": "2026-10-31",
+        "pct_held": 0.69,
+        "pct_change": 0.0,
+        "value": 3515662500
       },
       {
-        "holder": "Principal Funds, Inc-Overseas Fund",
-        "shares": 506358,
-        "date_reported": "2026-07-31",
-        "pct_held": 0.43,
-        "pct_change": -6.93,
-        "value": 2511535680
+        "holder": "Goldman Sachs TRT-Goldman Sachs Intl Small Cap Insights Fd.",
+        "shares": 704200,
+        "date_reported": "2026-10-31",
+        "pct_held": 0.61,
+        "pct_change": -28.9,
+        "value": 3116085000
       },
       {
         "holder": "Victory Portfolios-Victory Trivalent International Small-Cap Fund",
-        "shares": 479100,
-        "date_reported": "2026-06-30",
-        "pct_held": 0.41,
-        "pct_change": 1.0,
-        "value": 2376336000
-      },
-      {
-        "holder": "MFS Series Trust V-MFS International New Discovery Fund",
-        "shares": 458100,
-        "date_reported": "2026-06-30",
-        "pct_held": 0.39,
-        "pct_change": -44.32,
-        "value": 2272176000
+        "shares": 462400,
+        "date_reported": "2026-09-30",
+        "pct_held": 0.4,
+        "pct_change": -3.49,
+        "value": 2046120000
       },
       {
         "holder": "iShares Trust-iShares MSCI EAFE Small-Cap ETF",
-        "shares": 395400,
-        "date_reported": "2026-07-31",
+        "shares": 383800,
+        "date_reported": "2026-10-31",
         "pct_held": 0.33,
-        "pct_change": -9.19,
-        "value": 1961184000
+        "pct_change": 1.72,
+        "value": 1698315000
+      },
+      {
+        "holder": "Principal Funds, Inc-Overseas Fund",
+        "shares": 369858,
+        "date_reported": "2026-10-31",
+        "pct_held": 0.32,
+        "pct_change": -26.96,
+        "value": 1636621650
       },
       {
         "holder": "Goldman Sachs Trust-Goldman Sachs International Equity Insights Fund",
         "shares": 322800,
-        "date_reported": "2026-07-31",
-        "pct_held": 0.27,
+        "date_reported": "2026-10-31",
+        "pct_held": 0.28,
         "pct_change": 0.0,
-        "value": 1601088000
+        "value": 1428390000
+      },
+      {
+        "holder": "Brinker Capital Destinations TRT-Destinations Intl Eqy. Fd.",
+        "shares": 295253,
+        "date_reported": "2026-08-31",
+        "pct_held": 0.26,
+        "pct_change": -1.3,
+        "value": 1306494525
       }
     ]
   }

@@ -1,6 +1,6 @@
 {
   "success": true,
-  "fetched_at": "2026-10-01T05:46:20.640441",
+  "fetched_at": "2027-01-01T06:40:25.638673",
   "ticker": "415A",
   "ticker_full": "415A.T",
   "company_name": "GMO TECH HOLDINGS INC",
@@ -17,19 +17,27 @@
   },
   "target_prices": {
     "has_data": true,
-    "current": 5500.0,
+    "current": 5000.0,
     "high": null,
     "low": null,
     "mean": null,
     "median": null
   },
   "earnings_dates": {
-    "has_data": false
+    "has_data": true,
+    "next_earnings": {
+      "date": "2027-02-12",
+      "eps_estimate": null,
+      "eps_actual": null,
+      "surprise_pct": null
+    },
+    "future_count": 1,
+    "past_earnings": []
   },
   "shareholders": {
     "has_data": true,
     "insider_pct": 73.25,
-    "institution_pct": 0.0,
+    "institution_pct": 0.04,
     "major_holders": [
       {
         "label": "",
@@ -37,15 +45,15 @@
       },
       {
         "label": "",
-        "value": 0.0
+        "value": 0.04
       },
       {
         "label": "",
-        "value": 0.0
+        "value": 0.16
       },
       {
         "label": "",
-        "value": 0.0
+        "value": 1.0
       }
     ],
     "institutional_holders": [],

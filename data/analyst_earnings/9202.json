@@ -1,39 +1,45 @@
 {
   "success": true,
-  "fetched_at": "2026-10-01T06:39:24.953993",
+  "fetched_at": "2027-01-01T07:33:15.140600",
   "ticker": "9202",
   "ticker_full": "9202.T",
   "company_name": "ANA HOLDINGS INC",
   "analyst_recommendations": {
     "has_data": true,
-    "period": "3",
-    "strong_buy": 1,
+    "period": "2",
+    "strong_buy": 2,
     "buy": 4,
-    "hold": 7,
+    "hold": 6,
     "sell": 0,
     "strong_sell": 0,
     "total_analysts": 12,
     "recommendation_key": "buy",
-    "recommendation_mean": 2.16667
+    "recommendation_mean": 1.90909
   },
   "target_prices": {
     "has_data": true,
-    "current": 2977.0,
+    "current": 3621.0,
     "high": 4200.0,
-    "low": 2700.0,
-    "mean": 3457.5,
-    "median": 3400.0
+    "low": 3200.0,
+    "mean": 3790.0,
+    "median": 3800.0
   },
   "earnings_dates": {
     "has_data": true,
     "next_earnings": {
-      "date": "2026-10-29",
-      "eps_estimate": 96.32,
+      "date": "2027-02-02",
+      "eps_estimate": 110.18,
       "eps_actual": null,
       "surprise_pct": null
     },
     "future_count": 1,
     "past_earnings": [
+      {
+        "date": "2026-10-28",
+        "eps_estimate": 83.11,
+        "eps_actual": 105.92,
+        "surprise_pct": 27.45
+      },
       {
         "date": "2026-07-29",
         "eps_estimate": 12.35,
@@ -57,35 +63,29 @@
         "eps_estimate": 96.32,
         "eps_actual": 113.35,
         "surprise_pct": 17.68
-      },
-      {
-        "date": "2025-07-29",
-        "eps_estimate": 65.09,
-        "eps_actual": 48.84,
-        "surprise_pct": -24.96
       }
     ]
   },
   "shareholders": {
     "has_data": true,
-    "insider_pct": 7.12,
-    "institution_pct": 21.37,
+    "insider_pct": 7.08,
+    "institution_pct": 20.69,
     "major_holders": [
       {
         "label": "",
-        "value": 7.12
+        "value": 7.08
       },
       {
         "label": "",
-        "value": 21.37
+        "value": 20.69
       },
       {
         "label": "",
-        "value": 23.01
+        "value": 22.26
       },
       {
         "label": "",
-        "value": 258.0
+        "value": 256.0
       }
     ],
     "institutional_holders": [],

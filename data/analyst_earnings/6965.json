@@ -1,39 +1,45 @@
 {
   "success": true,
-  "fetched_at": "2026-10-01T06:35:29.835237",
+  "fetched_at": "2027-01-01T07:29:18.075036",
   "ticker": "6965",
   "ticker_full": "6965.T",
   "company_name": "HAMAMATSU PHOTONICS",
   "analyst_recommendations": {
     "has_data": true,
-    "period": "2",
+    "period": "3",
     "strong_buy": 0,
-    "buy": 3,
+    "buy": 2,
     "hold": 4,
     "sell": 0,
     "strong_sell": 1,
-    "total_analysts": 8,
-    "recommendation_key": "hold",
-    "recommendation_mean": 2.57143
+    "total_analysts": 7,
+    "recommendation_key": "buy",
+    "recommendation_mean": 2.2
   },
   "target_prices": {
     "has_data": true,
-    "current": 2393.5,
+    "current": 2266.5,
     "high": 3300.0,
-    "low": 2100.0,
-    "mean": 2666.6667,
-    "median": 2650.0
+    "low": 1900.0,
+    "mean": 2725.0,
+    "median": 2850.0
   },
   "earnings_dates": {
     "has_data": true,
     "next_earnings": {
-      "date": "2026-11-10",
-      "eps_estimate": 40.1,
+      "date": "2027-02-04",
+      "eps_estimate": null,
       "eps_actual": null,
       "surprise_pct": null
     },
     "future_count": 1,
     "past_earnings": [
+      {
+        "date": "2026-11-10",
+        "eps_estimate": 40.1,
+        "eps_actual": 24.89,
+        "surprise_pct": -37.93
+      },
       {
         "date": "2026-08-05",
         "eps_estimate": 9.7,
@@ -57,19 +63,13 @@
         "eps_estimate": 42.0,
         "eps_actual": -0.99,
         "surprise_pct": -102.36
-      },
-      {
-        "date": "2025-02-06",
-        "eps_estimate": 42.0,
-        "eps_actual": 13.76,
-        "surprise_pct": -67.24
       }
     ]
   },
   "shareholders": {
     "has_data": true,
     "insider_pct": 2.83,
-    "institution_pct": 43.36,
+    "institution_pct": 38.46,
     "major_holders": [
       {
         "label": "",
@@ -77,15 +77,15 @@
       },
       {
         "label": "",
-        "value": 43.36
+        "value": 38.46
       },
       {
         "label": "",
-        "value": 44.63
+        "value": 39.58
       },
       {
         "label": "",
-        "value": 174.0
+        "value": 173.0
       }
     ],
     "institutional_holders": [
@@ -95,89 +95,89 @@
         "date_reported": "2024-09-30",
         "pct_held": 0.0,
         "pct_change": -98.13,
-        "value": 114888
+        "value": 108792
       }
     ],
     "mutualfund_holders": [
       {
         "holder": "VANGUARD STAR FUNDS-Vanguard Total International Stock Index Fund",
-        "shares": 4090032,
-        "date_reported": "2026-04-30",
-        "pct_held": 1.28,
-        "pct_change": -2.01,
-        "value": 9789491592
+        "shares": 4122432,
+        "date_reported": "2026-07-31",
+        "pct_held": 1.29,
+        "pct_change": 0.79,
+        "value": 9343492128
       },
       {
         "holder": "VANGUARD TAX-MANAGED FUNDS-Vanguard Developed Markets Index Fund",
-        "shares": 2675094,
-        "date_reported": "2026-06-30",
+        "shares": 2692294,
+        "date_reported": "2026-09-30",
         "pct_held": 0.84,
-        "pct_change": -0.36,
-        "value": 6402837489
-      },
-      {
-        "holder": "iShares Trust-iShares Core MSCI EAFE ETF",
-        "shares": 2101400,
-        "date_reported": "2026-07-31",
-        "pct_held": 0.66,
-        "pct_change": 1.89,
-        "value": 5029700900
-      },
-      {
-        "holder": "HARRIS ASSOCIATES INVESTMENT TRT-Oakmark Intl Small Cap Fd.",
-        "shares": 1261700,
-        "date_reported": "2026-06-30",
-        "pct_held": 0.4,
-        "pct_change": -36.19,
-        "value": 3019878950
+        "pct_change": 0.64,
+        "value": 6102084351
       },
       {
         "holder": "Goldman Sachs TRT-Goldman Sachs Intl Small Cap Insights Fd.",
-        "shares": 1241500,
-        "date_reported": "2026-07-31",
-        "pct_held": 0.39,
-        "pct_change": 1.0,
-        "value": 2971530250
+        "shares": 2452600,
+        "date_reported": "2026-10-31",
+        "pct_held": 0.77,
+        "pct_change": 97.55,
+        "value": 5558817900
+      },
+      {
+        "holder": "iShares Trust-iShares Core MSCI EAFE ETF",
+        "shares": 2167200,
+        "date_reported": "2026-10-31",
+        "pct_held": 0.68,
+        "pct_change": 0.0,
+        "value": 4911958800
+      },
+      {
+        "holder": "HARRIS ASSOCIATES INVESTMENT TRT-Oakmark Intl Small Cap Fd.",
+        "shares": 1223500,
+        "date_reported": "2026-09-30",
+        "pct_held": 0.38,
+        "pct_change": -3.03,
+        "value": 2773062750
       },
       {
         "holder": "HARRIS ASSOCIATES INVESTMENT TRUST-Oakmark Global Fund",
         "shares": 1130000,
-        "date_reported": "2026-06-30",
+        "date_reported": "2026-09-30",
         "pct_held": 0.35,
-        "pct_change": -13.66,
-        "value": 2704655000
+        "pct_change": 0.0,
+        "value": 2561145000
       },
       {
         "holder": "iShares Trust-iShares MSCI EAFE Small-Cap ETF",
-        "shares": 1055300,
-        "date_reported": "2026-07-31",
+        "shares": 1040800,
+        "date_reported": "2026-10-31",
         "pct_held": 0.33,
-        "pct_change": -9.46,
-        "value": 2525860550
+        "pct_change": 2.39,
+        "value": 2358973200
       },
       {
-        "holder": "VANGUARD Intl Eqy. INDEX Fd.S-Vanguard FTSE All-World ex-US Index Fd.",
-        "shares": 633024,
-        "date_reported": "2026-04-30",
-        "pct_held": 0.2,
-        "pct_change": 1.54,
-        "value": 1515142944
+        "holder": "BlackRock Funds-BlackRock Advantage International Fund",
+        "shares": 677500,
+        "date_reported": "2026-08-31",
+        "pct_held": 0.21,
+        "pct_change": 15.52,
+        "value": 1535553750
       },
       {
         "holder": "SCHWAB STRATEGIC TRUST-Schwab International Equity ETF",
-        "shares": 649559,
-        "date_reported": "2026-05-31",
-        "pct_held": 0.2,
-        "pct_change": 2.89,
-        "value": 1554719466
+        "shares": 665705,
+        "date_reported": "2026-08-31",
+        "pct_held": 0.21,
+        "pct_change": 2.49,
+        "value": 1508820382
       },
       {
-        "holder": "SPDR INDEX SHARES Fd.S-State Street SPDR PORT. Developed World ex-US E",
-        "shares": 626900,
-        "date_reported": "2026-08-31",
-        "pct_held": 0.2,
-        "pct_change": 1.7,
-        "value": 1500485150
+        "holder": "VANGUARD Intl Eqy. INDEX Fd.S-Vanguard FTSE All-World ex-US Index Fd.",
+        "shares": 658324,
+        "date_reported": "2026-10-31",
+        "pct_held": 0.21,
+        "pct_change": 0.55,
+        "value": 1492091346
       }
     ]
   }

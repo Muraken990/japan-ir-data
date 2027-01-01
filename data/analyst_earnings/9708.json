@@ -1,34 +1,40 @@
 {
   "success": true,
-  "fetched_at": "2026-10-01T06:26:22.505852",
+  "fetched_at": "2027-01-01T07:20:28.764198",
   "ticker": "9708",
   "ticker_full": "9708.T",
   "company_name": "IMPERIAL HOTEL LIMITED",
   "analyst_recommendations": {
     "has_data": true,
-    "period": "1",
+    "period": "0",
     "strong_buy": 0,
     "buy": 0,
     "hold": 1,
     "sell": 0,
     "strong_sell": 0,
     "total_analysts": 1,
-    "recommendation_key": "hold",
-    "recommendation_mean": 3.0
+    "recommendation_key": "none",
+    "recommendation_mean": null
   },
   "target_prices": {
     "has_data": true,
-    "current": 945.0,
-    "high": 1140.0,
-    "low": 1140.0,
-    "mean": 1140.0,
-    "median": 1140.0
+    "current": 944.0,
+    "high": 1050.0,
+    "low": 1050.0,
+    "mean": 1050.0,
+    "median": 1050.0
   },
   "earnings_dates": {
     "has_data": true,
     "next_earnings": null,
     "future_count": 0,
     "past_earnings": [
+      {
+        "date": "2026-10-28",
+        "eps_estimate": -1.6,
+        "eps_actual": -0.59,
+        "surprise_pct": 63.13
+      },
       {
         "date": "2026-07-29",
         "eps_estimate": 2.1,
@@ -52,19 +58,13 @@
         "eps_estimate": -3.2,
         "eps_actual": -2.5,
         "surprise_pct": 21.88
-      },
-      {
-        "date": "2025-07-28",
-        "eps_estimate": 5.9,
-        "eps_actual": 6.98,
-        "surprise_pct": 18.31
       }
     ]
   },
   "shareholders": {
     "has_data": true,
     "insider_pct": 55.81,
-    "institution_pct": 14.82,
+    "institution_pct": 14.9,
     "major_holders": [
       {
         "label": "",
@@ -72,15 +72,15 @@
       },
       {
         "label": "",
-        "value": 14.82
+        "value": 14.9
       },
       {
         "label": "",
-        "value": 33.54
+        "value": 33.73
       },
       {
         "label": "",
-        "value": 28.0
+        "value": 32.0
       }
     ],
     "institutional_holders": [],

@@ -1,39 +1,45 @@
 {
   "success": true,
-  "fetched_at": "2026-10-01T06:19:09.323008",
+  "fetched_at": "2027-01-01T07:13:18.426171",
   "ticker": "4480",
   "ticker_full": "4480.T",
   "company_name": "MEDLEY INC",
   "analyst_recommendations": {
     "has_data": true,
-    "period": "2",
+    "period": "3",
     "strong_buy": 2,
     "buy": 2,
     "hold": 1,
     "sell": 0,
     "strong_sell": 0,
     "total_analysts": 5,
-    "recommendation_key": "none",
-    "recommendation_mean": null
+    "recommendation_key": "buy",
+    "recommendation_mean": 2.0
   },
   "target_prices": {
     "has_data": true,
-    "current": 2330.0,
-    "high": 4430.0,
-    "low": 2890.0,
-    "mean": 3430.0,
-    "median": 3200.0
+    "current": 2183.0,
+    "high": 4170.0,
+    "low": 2180.0,
+    "mean": 3122.5,
+    "median": 3070.0
   },
   "earnings_dates": {
     "has_data": true,
     "next_earnings": {
-      "date": "2026-11-12",
-      "eps_estimate": 7.87,
+      "date": "2027-02-12",
+      "eps_estimate": 16.86,
       "eps_actual": null,
       "surprise_pct": null
     },
     "future_count": 1,
     "past_earnings": [
+      {
+        "date": "2026-11-11",
+        "eps_estimate": 7.87,
+        "eps_actual": 9.36,
+        "surprise_pct": 18.92
+      },
       {
         "date": "2026-08-12",
         "eps_estimate": 46.0,
@@ -57,19 +63,13 @@
         "eps_estimate": 19.19,
         "eps_actual": 14.67,
         "surprise_pct": -23.55
-      },
-      {
-        "date": "2025-08-14",
-        "eps_estimate": 45.15,
-        "eps_actual": 22.39,
-        "surprise_pct": -50.41
       }
     ]
   },
   "shareholders": {
     "has_data": true,
     "insider_pct": 30.31,
-    "institution_pct": 46.43,
+    "institution_pct": 36.98,
     "major_holders": [
       {
         "label": "",
@@ -77,98 +77,98 @@
       },
       {
         "label": "",
-        "value": 46.43
+        "value": 36.98
       },
       {
         "label": "",
-        "value": 66.63
+        "value": 53.07
       },
       {
         "label": "",
-        "value": 54.0
+        "value": 53.0
       }
     ],
     "institutional_holders": [],
     "mutualfund_holders": [
       {
         "holder": "Longleaf Partners Funds Trust-Longleaf Partners Global Fund",
-        "shares": 711800,
-        "date_reported": "2026-06-30",
-        "pct_held": 2.24,
-        "pct_change": 0.0,
-        "value": 1658494000
+        "shares": 474500,
+        "date_reported": "2026-09-30",
+        "pct_held": 1.49,
+        "pct_change": -33.34,
+        "value": 1035833500
       },
       {
         "holder": "VANGUARD STAR FUNDS-Vanguard Total International Stock Index Fund",
         "shares": 312900,
-        "date_reported": "2026-04-30",
+        "date_reported": "2026-07-31",
         "pct_held": 0.98,
         "pct_change": 0.0,
-        "value": 729057000
+        "value": 683060700
       },
       {
         "holder": "VANGUARD TAX-MANAGED FUNDS-Vanguard Developed Markets Index Fund",
-        "shares": 210200,
-        "date_reported": "2026-06-30",
+        "shares": 209100,
+        "date_reported": "2026-09-30",
         "pct_held": 0.66,
-        "pct_change": 0.0,
-        "value": 489766000
+        "pct_change": -0.52,
+        "value": 456465300
       },
       {
-        "holder": "-Polar Capital International Small Company Fund",
-        "shares": 87500,
-        "date_reported": "2026-06-30",
-        "pct_held": 0.28,
-        "pct_change": -1.46,
-        "value": 203875000
+        "holder": "Datum One Series Trust-Polar Capital International Small Company Fund",
+        "shares": 172800,
+        "date_reported": "2026-09-30",
+        "pct_held": 0.54,
+        "pct_change": 97.49,
+        "value": 377222400
+      },
+      {
+        "holder": "VANGUARD Intl Eqy. INDEX Fd.S-Vanguard FTSE All-World ex-US Small-Cap ",
+        "shares": 92700,
+        "date_reported": "2026-07-31",
+        "pct_held": 0.29,
+        "pct_change": 1.0,
+        "value": 202364100
       },
       {
         "holder": "SPDR INDEX SHARES Fd.S-State Street SPDR PORT. Developed World ex-US E",
         "shares": 61500,
-        "date_reported": "2026-08-31",
+        "date_reported": "2026-10-31",
         "pct_held": 0.19,
         "pct_change": 0.0,
-        "value": 143295000
+        "value": 134254500
+      },
+      {
+        "holder": "DFA INVESTMENT TRUST CO-The Japanese Small Company Series",
+        "shares": 52921,
+        "date_reported": "2026-10-31",
+        "pct_held": 0.17,
+        "pct_change": 12.49,
+        "value": 115526543
       },
       {
         "holder": "Dimensional ETF Trust-Dimensional International Small Cap ETF",
-        "shares": 49700,
-        "date_reported": "2026-04-30",
-        "pct_held": 0.16,
-        "pct_change": 1.84,
-        "value": 115801000
+        "shares": 55100,
+        "date_reported": "2026-10-31",
+        "pct_held": 0.17,
+        "pct_change": 10.87,
+        "value": 120283300
       },
       {
         "holder": "SCHWAB STRATEGIC TRUST-Schwab International Small-Cap Equity ETF",
-        "shares": 51247,
-        "date_reported": "2026-05-31",
-        "pct_held": 0.16,
-        "pct_change": 4.71,
-        "value": 119405510
+        "shares": 43631,
+        "date_reported": "2026-08-31",
+        "pct_held": 0.14,
+        "pct_change": -14.86,
+        "value": 95246473
       },
       {
-        "holder": "VANGUARD Intl Eqy. INDEX Fd.S-Vanguard Pacific Stock Index Fd.",
-        "shares": 26400,
-        "date_reported": "2026-04-30",
-        "pct_held": 0.08,
-        "pct_change": 0.0,
-        "value": 61512000
-      },
-      {
-        "holder": "VANGUARD Intl Eqy. INDEX Fd.S-Vanguard Total World Stock ETF",
-        "shares": 11900,
-        "date_reported": "2026-04-30",
-        "pct_held": 0.04,
-        "pct_change": 0.0,
-        "value": 27727000
-      },
-      {
-        "holder": "Dimensional ETF Trust-Dimensional International Core Equity Market ETF",
-        "shares": 14300,
-        "date_reported": "2026-07-31",
-        "pct_held": 0.04,
-        "pct_change": -27.78,
-        "value": 33319000
+        "holder": "DFA INVESTMENT DIMENSIONS GROUP INC-Intl Core Eqy. 2 PORT.",
+        "shares": 46100,
+        "date_reported": "2026-10-31",
+        "pct_held": 0.14,
+        "pct_change": 3.9,
+        "value": 100636300
       }
     ]
   }

@@ -1,34 +1,40 @@
 {
   "success": true,
-  "fetched_at": "2026-10-01T06:24:24.963592",
+  "fetched_at": "2027-01-01T07:18:28.295808",
   "ticker": "8871",
   "ticker_full": "8871.T",
   "company_name": "GOLDCREST CO LTD",
   "analyst_recommendations": {
     "has_data": true,
-    "period": "1",
+    "period": "2",
     "strong_buy": 1,
     "buy": 0,
-    "hold": 0,
-    "sell": 1,
+    "hold": 1,
+    "sell": 0,
     "strong_sell": 0,
     "total_analysts": 2,
-    "recommendation_key": "none",
-    "recommendation_mean": null
+    "recommendation_key": "buy",
+    "recommendation_mean": 2.0
   },
   "target_prices": {
     "has_data": true,
-    "current": 3080.0,
+    "current": 2490.0,
     "high": 4290.0,
-    "low": 3400.0,
-    "mean": 3845.0,
-    "median": 3845.0
+    "low": 4290.0,
+    "mean": 4290.0,
+    "median": 4290.0
   },
   "earnings_dates": {
     "has_data": true,
     "next_earnings": null,
     "future_count": 0,
     "past_earnings": [
+      {
+        "date": "2026-10-27",
+        "eps_estimate": -5.2,
+        "eps_actual": 5.43,
+        "surprise_pct": 204.42
+      },
       {
         "date": "2026-07-30",
         "eps_estimate": 127.1,
@@ -52,19 +58,13 @@
         "eps_estimate": 19.7,
         "eps_actual": 29.54,
         "surprise_pct": 49.95
-      },
-      {
-        "date": "2025-07-27",
-        "eps_estimate": 33.1,
-        "eps_actual": 75.12,
-        "surprise_pct": 126.95
       }
     ]
   },
   "shareholders": {
     "has_data": true,
     "insider_pct": 55.44,
-    "institution_pct": 26.12,
+    "institution_pct": 26.7,
     "major_holders": [
       {
         "label": "",
@@ -72,98 +72,98 @@
       },
       {
         "label": "",
-        "value": 26.12
+        "value": 26.7
       },
       {
         "label": "",
-        "value": 58.6
+        "value": 59.92
       },
       {
         "label": "",
-        "value": 52.0
+        "value": 60.0
       }
     ],
     "institutional_holders": [],
     "mutualfund_holders": [
       {
-        "holder": "Fidelity Investment Trust-Fidelity Series International Small Cap Fund",
-        "shares": 679300,
-        "date_reported": "2026-07-31",
-        "pct_held": 1.9,
-        "pct_change": -25.69,
-        "value": 2092244000
-      },
-      {
-        "holder": "Fidelity Investment TRT-Fidelity Intl Small Cap Opportunities Fd.",
-        "shares": 326830,
-        "date_reported": "2026-07-31",
-        "pct_held": 0.91,
-        "pct_change": -25.74,
-        "value": 1006636400
-      },
-      {
         "holder": "VANGUARD STAR FUNDS-Vanguard Total International Stock Index Fund",
         "shares": 203088,
-        "date_reported": "2026-04-30",
+        "date_reported": "2026-07-31",
         "pct_held": 0.57,
         "pct_change": 0.0,
-        "value": 625511040
+        "value": 505689120
       },
       {
         "holder": "DFA INVESTMENT DIMENSIONS GROUP INC-DFA Intl Small Cap Value PORT.",
         "shares": 157930,
-        "date_reported": "2026-07-31",
+        "date_reported": "2026-10-31",
         "pct_held": 0.44,
         "pct_change": 0.0,
-        "value": 486424400
+        "value": 393245700
       },
       {
         "holder": "VANGUARD TAX-MANAGED FUNDS-Vanguard Developed Markets Index Fund",
         "shares": 131653,
-        "date_reported": "2026-06-30",
+        "date_reported": "2026-09-30",
         "pct_held": 0.37,
         "pct_change": 0.0,
-        "value": 405491240
+        "value": 327815970
       },
       {
-        "holder": "DFA INVESTMENT TRUST CO-The Japanese Small Company Series",
-        "shares": 77870,
-        "date_reported": "2026-07-31",
-        "pct_held": 0.22,
-        "pct_change": 0.0,
-        "value": 239839600
+        "holder": "Fidelity Investment Trust-Fidelity Series International Small Cap Fund",
+        "shares": 133800,
+        "date_reported": "2026-10-31",
+        "pct_held": 0.37,
+        "pct_change": -58.59,
+        "value": 333162000
       },
       {
         "holder": "DFA INVESTMENT DIMENSIONS GROUP INC-Intl Core Eqy. 2 PORT.",
-        "shares": 79030,
-        "date_reported": "2026-07-31",
-        "pct_held": 0.22,
-        "pct_change": 0.0,
-        "value": 243412400
+        "shares": 81730,
+        "date_reported": "2026-10-31",
+        "pct_held": 0.23,
+        "pct_change": 3.42,
+        "value": 203507700
       },
       {
         "holder": "iShares Trust-iShares Core MSCI EAFE ETF",
         "shares": 69500,
-        "date_reported": "2026-07-31",
+        "date_reported": "2026-10-31",
         "pct_held": 0.19,
         "pct_change": 0.0,
-        "value": 214060000
+        "value": 173055000
+      },
+      {
+        "holder": "Fidelity Investment TRT-Fidelity Intl Small Cap Opportunities Fd.",
+        "shares": 64530,
+        "date_reported": "2026-10-31",
+        "pct_held": 0.18,
+        "pct_change": -58.56,
+        "value": 160679700
+      },
+      {
+        "holder": "College Retirement Equities Fd.-College Retirement Equities Fd. - Tota",
+        "shares": 60804,
+        "date_reported": "2026-09-30",
+        "pct_held": 0.17,
+        "pct_change": 5.41,
+        "value": 151401960
+      },
+      {
+        "holder": "DFA INVESTMENT TRUST CO-The Japanese Small Company Series",
+        "shares": 55970,
+        "date_reported": "2026-10-31",
+        "pct_held": 0.16,
+        "pct_change": -28.12,
+        "value": 139365300
       },
       {
         "holder": "iShares Trust-iShares MSCI EAFE Small-Cap ETF",
-        "shares": 55400,
-        "date_reported": "2026-07-31",
+        "shares": 53800,
+        "date_reported": "2026-10-31",
         "pct_held": 0.15,
-        "pct_change": -12.62,
-        "value": 170632000
-      },
-      {
-        "holder": "VANGUARD Intl Eqy. INDEX Fd.S-Vanguard FTSE All-World ex-US Small-Cap ",
-        "shares": 50780,
-        "date_reported": "2026-04-30",
-        "pct_held": 0.14,
-        "pct_change": 0.0,
-        "value": 156402400
+        "pct_change": 2.48,
+        "value": 133962000
       }
     ]
   }

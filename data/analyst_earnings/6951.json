@@ -1,39 +1,45 @@
 {
   "success": true,
-  "fetched_at": "2026-10-01T06:31:01.561916",
+  "fetched_at": "2027-01-01T07:24:58.994054",
   "ticker": "6951",
   "ticker_full": "6951.T",
   "company_name": "JEOL LTD",
   "analyst_recommendations": {
     "has_data": true,
-    "period": "3",
+    "period": "2",
     "strong_buy": 0,
     "buy": 3,
-    "hold": 2,
-    "sell": 0,
+    "hold": 1,
+    "sell": 1,
     "strong_sell": 0,
     "total_analysts": 5,
-    "recommendation_key": "buy",
-    "recommendation_mean": 1.8
+    "recommendation_key": "none",
+    "recommendation_mean": null
   },
   "target_prices": {
     "has_data": true,
-    "current": 7786.0,
-    "high": 11000.0,
-    "low": 7100.0,
-    "mean": 8740.0,
-    "median": 8300.0
+    "current": 7090.0,
+    "high": 9600.0,
+    "low": 6800.0,
+    "mean": 7725.0,
+    "median": 7250.0
   },
   "earnings_dates": {
     "has_data": true,
     "next_earnings": {
-      "date": "2026-11-13",
-      "eps_estimate": 82.62,
+      "date": "2027-02-12",
+      "eps_estimate": 115.47,
       "eps_actual": null,
       "surprise_pct": null
     },
     "future_count": 1,
     "past_earnings": [
+      {
+        "date": "2026-11-12",
+        "eps_estimate": 85.52,
+        "eps_actual": 101.1,
+        "surprise_pct": 18.22
+      },
       {
         "date": "2026-08-14",
         "eps_estimate": 22.83,
@@ -57,31 +63,25 @@
         "eps_estimate": 88.52,
         "eps_actual": 101.23,
         "surprise_pct": 14.36
-      },
-      {
-        "date": "2025-08-13",
-        "eps_estimate": 58.63,
-        "eps_actual": 91.32,
-        "surprise_pct": 55.76
       }
     ]
   },
   "shareholders": {
     "has_data": true,
-    "insider_pct": 5.83,
-    "institution_pct": 57.0,
+    "insider_pct": 4.36,
+    "institution_pct": 59.55,
     "major_holders": [
       {
         "label": "",
-        "value": 5.83
+        "value": 4.36
       },
       {
         "label": "",
-        "value": 57.0
+        "value": 59.55
       },
       {
         "label": "",
-        "value": 60.53
+        "value": 62.27
       },
       {
         "label": "",
@@ -93,82 +93,82 @@
       {
         "holder": "Third Avenue Trust-THIRD AVENUE VALUE FUND",
         "shares": 708900,
-        "date_reported": "2026-07-31",
+        "date_reported": "2026-10-31",
         "pct_held": 1.38,
         "pct_change": 0.0,
-        "value": 5519495400
+        "value": 5026101000
       },
       {
         "holder": "VANGUARD STAR FUNDS-Vanguard Total International Stock Index Fund",
-        "shares": 665042,
-        "date_reported": "2026-04-30",
-        "pct_held": 1.29,
-        "pct_change": 0.73,
-        "value": 5178017012
+        "shares": 646642,
+        "date_reported": "2026-07-31",
+        "pct_held": 1.25,
+        "pct_change": -2.77,
+        "value": 4584691780
       },
       {
         "holder": "VANGUARD TAX-MANAGED FUNDS-Vanguard Developed Markets Index Fund",
-        "shares": 425536,
-        "date_reported": "2026-06-30",
+        "shares": 427236,
+        "date_reported": "2026-09-30",
         "pct_held": 0.83,
-        "pct_change": -4.96,
-        "value": 3313223296
+        "pct_change": 0.4,
+        "value": 3029103240
       },
       {
         "holder": "HARRIS ASSOCIATES INVESTMENT TRT-Oakmark Intl Small Cap Fd.",
-        "shares": 368700,
-        "date_reported": "2026-06-30",
-        "pct_held": 0.72,
-        "pct_change": -5.15,
-        "value": 2870698200
+        "shares": 329800,
+        "date_reported": "2026-09-30",
+        "pct_held": 0.64,
+        "pct_change": -10.55,
+        "value": 2338282000
       },
       {
         "holder": "iShares Trust-iShares Core MSCI EAFE ETF",
         "shares": 320800,
-        "date_reported": "2026-07-31",
+        "date_reported": "2026-10-31",
         "pct_held": 0.62,
         "pct_change": 0.0,
-        "value": 2497748800
+        "value": 2274472000
       },
       {
         "holder": "GMO TRUST-GMO-Usonian Japan Value Creation Fund",
-        "shares": 256100,
-        "date_reported": "2026-05-31",
-        "pct_held": 0.5,
-        "pct_change": 0.0,
-        "value": 1993994600
+        "shares": 265900,
+        "date_reported": "2026-08-31",
+        "pct_held": 0.52,
+        "pct_change": 3.83,
+        "value": 1885231000
       },
       {
         "holder": "DFA INVESTMENT TRUST CO-The Japanese Small Company Series",
         "shares": 184700,
-        "date_reported": "2026-07-31",
+        "date_reported": "2026-10-31",
         "pct_held": 0.36,
-        "pct_change": 2.04,
-        "value": 1438074200
-      },
-      {
-        "holder": "DFA INVESTMENT DIMENSIONS GROUP INC-Intl Core Eqy. 2 PORT.",
-        "shares": 171800,
-        "date_reported": "2026-07-31",
-        "pct_held": 0.33,
         "pct_change": 0.0,
-        "value": 1337634800
+        "value": 1309523000
       },
       {
         "holder": "Brown Advisory Funds-Brown Advisory - WMC Japan Equity Fund",
-        "shares": 166014,
-        "date_reported": "2026-08-31",
+        "shares": 166914,
+        "date_reported": "2026-11-30",
         "pct_held": 0.32,
         "pct_change": 0.0,
-        "value": 1292585004
+        "value": 1183420260
       },
       {
         "holder": "iShares Trust-iShares MSCI EAFE Small-Cap ETF",
-        "shares": 151500,
-        "date_reported": "2026-07-31",
+        "shares": 148300,
+        "date_reported": "2026-10-31",
         "pct_held": 0.29,
-        "pct_change": -9.55,
-        "value": 1179579000
+        "pct_change": 1.78,
+        "value": 1051447000
+      },
+      {
+        "holder": "DFA INVESTMENT DIMENSIONS GROUP INC-Intl Core Eqy. 2 PORT.",
+        "shares": 132400,
+        "date_reported": "2026-10-31",
+        "pct_held": 0.26,
+        "pct_change": -22.93,
+        "value": 938716000
       }
     ]
   }

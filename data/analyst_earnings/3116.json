@@ -1,39 +1,45 @@
 {
   "success": true,
-  "fetched_at": "2026-10-01T06:35:20.317101",
+  "fetched_at": "2027-01-01T07:29:09.485317",
   "ticker": "3116",
   "ticker_full": "3116.T",
   "company_name": "TOYOTA BOSHOKU CORP",
   "analyst_recommendations": {
     "has_data": true,
-    "period": "2",
+    "period": "3",
     "strong_buy": 1,
     "buy": 0,
-    "hold": 6,
-    "sell": 0,
+    "hold": 4,
+    "sell": 2,
     "strong_sell": 1,
     "total_analysts": 8,
-    "recommendation_key": "none",
-    "recommendation_mean": null
+    "recommendation_key": "hold",
+    "recommendation_mean": 3.5
   },
   "target_prices": {
     "has_data": true,
-    "current": 2180.5,
+    "current": 2203.0,
     "high": 2800.0,
-    "low": 2000.0,
-    "mean": 2316.25,
-    "median": 2300.0
+    "low": 1800.0,
+    "mean": 2252.5,
+    "median": 2285.0
   },
   "earnings_dates": {
     "has_data": true,
     "next_earnings": {
-      "date": "2026-10-29",
-      "eps_estimate": 64.29,
+      "date": "2027-02-02",
+      "eps_estimate": 70.52,
       "eps_actual": null,
       "surprise_pct": null
     },
     "future_count": 1,
     "past_earnings": [
+      {
+        "date": "2026-10-28",
+        "eps_estimate": 68.87,
+        "eps_actual": 76.86,
+        "surprise_pct": 11.6
+      },
       {
         "date": "2026-07-30",
         "eps_estimate": 70.55,
@@ -57,118 +63,112 @@
         "eps_estimate": 64.29,
         "eps_actual": 37.08,
         "surprise_pct": -42.32
-      },
-      {
-        "date": "2025-07-31",
-        "eps_estimate": 52.65,
-        "eps_actual": 60.48,
-        "surprise_pct": 14.87
       }
     ]
   },
   "shareholders": {
     "has_data": true,
-    "insider_pct": 50.89,
-    "institution_pct": 15.66,
+    "insider_pct": 51.02,
+    "institution_pct": 15.74,
     "major_holders": [
       {
         "label": "",
-        "value": 50.89
+        "value": 51.02
       },
       {
         "label": "",
-        "value": 15.66
+        "value": 15.74
       },
       {
         "label": "",
-        "value": 31.88
+        "value": 32.13
       },
       {
         "label": "",
-        "value": 115.0
+        "value": 116.0
       }
     ],
     "institutional_holders": [],
     "mutualfund_holders": [
       {
         "holder": "American Century ETF Trust-Avantis International Small Cap Value ETF",
-        "shares": 2188000,
-        "date_reported": "2026-08-31",
-        "pct_held": 1.17,
-        "pct_change": 1.27,
-        "value": 4770934000
+        "shares": 2246600,
+        "date_reported": "2026-11-30",
+        "pct_held": 1.2,
+        "pct_change": 1.57,
+        "value": 4949259800
       },
       {
         "holder": "HARTFORD MUTUAL FUNDS INC/CT-The Hartford International Value Fund",
-        "shares": 1868190,
-        "date_reported": "2026-07-31",
-        "pct_held": 1.0,
-        "pct_change": 0.0,
-        "value": 4073588295
+        "shares": 1860330,
+        "date_reported": "2026-10-31",
+        "pct_held": 0.99,
+        "pct_change": -0.42,
+        "value": 4098306990
       },
       {
         "holder": "VANGUARD STAR FUNDS-Vanguard Total International Stock Index Fund",
-        "shares": 1097936,
-        "date_reported": "2026-04-30",
+        "shares": 1114036,
+        "date_reported": "2026-07-31",
         "pct_held": 0.59,
-        "pct_change": 0.0,
-        "value": 2394049448
+        "pct_change": 1.47,
+        "value": 2454221308
       },
       {
         "holder": "VANGUARD TAX-MANAGED FUNDS-Vanguard Developed Markets Index Fund",
-        "shares": 828595,
-        "date_reported": "2026-06-30",
+        "shares": 827195,
+        "date_reported": "2026-09-30",
         "pct_held": 0.44,
-        "pct_change": 9.95,
-        "value": 1806751397
+        "pct_change": -0.17,
+        "value": 1822310585
       },
       {
         "holder": "iShares Trust-iShares Core MSCI EAFE ETF",
-        "shares": 653700,
-        "date_reported": "2026-07-31",
-        "pct_held": 0.35,
-        "pct_change": 0.51,
-        "value": 1425392850
-      },
-      {
-        "holder": "DFA INVESTMENT TRUST CO-The Japanese Small Company Series",
-        "shares": 454800,
-        "date_reported": "2026-07-31",
-        "pct_held": 0.24,
-        "pct_change": -2.8,
-        "value": 991691400
+        "shares": 669400,
+        "date_reported": "2026-10-31",
+        "pct_held": 0.36,
+        "pct_change": 0.0,
+        "value": 1474688200
       },
       {
         "holder": "Dimensional ETF Trust-Dimensional International Small Cap Value ETF",
-        "shares": 380600,
-        "date_reported": "2026-07-31",
-        "pct_held": 0.2,
-        "pct_change": 20.63,
-        "value": 829898300
-      },
-      {
-        "holder": "DFA INVESTMENT DIMENSIONS GROUP INC-Intl Core Eqy. 2 PORT.",
-        "shares": 361200,
-        "date_reported": "2026-07-31",
-        "pct_held": 0.19,
-        "pct_change": 0.0,
-        "value": 787596600
+        "shares": 495400,
+        "date_reported": "2026-10-31",
+        "pct_held": 0.26,
+        "pct_change": 30.16,
+        "value": 1091366200
       },
       {
         "holder": "SCHWAB STRATEGIC TRUST-Schwab Fundamental International Equity ETF",
-        "shares": 310389,
-        "date_reported": "2026-05-31",
-        "pct_held": 0.17,
-        "pct_change": 4.23,
-        "value": 676803214
+        "shares": 423283,
+        "date_reported": "2026-08-31",
+        "pct_held": 0.23,
+        "pct_change": 36.37,
+        "value": 932492449
+      },
+      {
+        "holder": "WisdomTree Trust-WisdomTree Japan Hedged Equity Fund",
+        "shares": 429936,
+        "date_reported": "2026-11-30",
+        "pct_held": 0.23,
+        "pct_change": 14.21,
+        "value": 947149008
+      },
+      {
+        "holder": "DFA INVESTMENT TRUST CO-The Japanese Small Company Series",
+        "shares": 421200,
+        "date_reported": "2026-10-31",
+        "pct_held": 0.22,
+        "pct_change": -7.39,
+        "value": 927903600
       },
       {
         "holder": "iShares Trust-iShares MSCI EAFE Small-Cap ETF",
-        "shares": 311300,
-        "date_reported": "2026-07-31",
+        "shares": 312100,
+        "date_reported": "2026-10-31",
         "pct_held": 0.17,
-        "pct_change": -9.32,
-        "value": 678789650
+        "pct_change": 4.24,
+        "value": 687556300
       }
     ]
   }

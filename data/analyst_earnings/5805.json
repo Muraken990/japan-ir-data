@@ -1,39 +1,45 @@
 {
   "success": true,
-  "fetched_at": "2026-10-01T06:33:10.891773",
+  "fetched_at": "2027-01-01T07:27:04.965561",
   "ticker": "5805",
   "ticker_full": "5805.T",
   "company_name": "SWCC CORPORATION",
   "analyst_recommendations": {
     "has_data": true,
-    "period": "3",
+    "period": "2",
     "strong_buy": 1,
-    "buy": 4,
+    "buy": 5,
     "hold": 0,
     "sell": 0,
     "strong_sell": 0,
-    "total_analysts": 5,
+    "total_analysts": 6,
     "recommendation_key": "strong_buy",
     "recommendation_mean": 1.2
   },
   "target_prices": {
     "has_data": true,
-    "current": 2756.0,
-    "high": 4000.0,
-    "low": 3260.0,
-    "mean": 3568.0,
-    "median": 3600.0
+    "current": 2106.0,
+    "high": 3600.0,
+    "low": 2400.0,
+    "mean": 2880.0,
+    "median": 2500.0
   },
   "earnings_dates": {
     "has_data": true,
     "next_earnings": {
-      "date": "2026-11-12",
-      "eps_estimate": 25.67,
+      "date": "2027-02-09",
+      "eps_estimate": 30.81,
       "eps_actual": null,
       "surprise_pct": null
     },
     "future_count": 1,
     "past_earnings": [
+      {
+        "date": "2026-11-10",
+        "eps_estimate": 33.99,
+        "eps_actual": 62.15,
+        "surprise_pct": 82.83
+      },
       {
         "date": "2026-08-06",
         "eps_estimate": 26.32,
@@ -57,19 +63,13 @@
         "eps_estimate": 25.67,
         "eps_actual": 28.91,
         "surprise_pct": 12.62
-      },
-      {
-        "date": "2025-08-07",
-        "eps_estimate": 23.71,
-        "eps_actual": 20.46,
-        "surprise_pct": -13.7
       }
     ]
   },
   "shareholders": {
     "has_data": true,
     "insider_pct": 3.77,
-    "institution_pct": 75.72,
+    "institution_pct": 60.03,
     "major_holders": [
       {
         "label": "",
@@ -77,98 +77,107 @@
       },
       {
         "label": "",
-        "value": 75.72
+        "value": 60.03
       },
       {
         "label": "",
-        "value": 78.68
+        "value": 62.38
       },
       {
         "label": "",
-        "value": 130.0
+        "value": 129.0
       }
     ],
-    "institutional_holders": [],
+    "institutional_holders": [
+      {
+        "holder": "Pacer Advisors, Inc.",
+        "shares": 3343,
+        "date_reported": "2026-06-30",
+        "pct_held": 0.01,
+        "pct_change": 1.0,
+        "value": 7040358
+      }
+    ],
     "mutualfund_holders": [
       {
-        "holder": "Vanguard International Stock Index-Total Intl Stock Indx",
-        "shares": 390028,
-        "date_reported": "2024-07-31",
-        "pct_held": 1.27,
-        "pct_change": 1.83,
-        "value": 1074917168
+        "holder": "SmallCap World Fund Inc",
+        "shares": 11647790,
+        "date_reported": "2026-09-30",
+        "pct_held": 37.78,
+        "pct_change": 4.0,
+        "value": 24530245740
       },
       {
-        "holder": "Fidelity Japan Smaller Companies Fund",
-        "shares": 311900,
-        "date_reported": "2024-07-31",
-        "pct_held": 1.01,
+        "holder": "John Hancock Investment Trust-Disciplined Value International Fund",
+        "shares": 2829900,
+        "date_reported": "2026-10-31",
+        "pct_held": 9.18,
+        "pct_change": 1.0,
+        "value": 5959769400
+      },
+      {
+        "holder": "VANGUARD TAX-MANAGED FUNDS-Vanguard Developed Markets Index Fund",
+        "shares": 1381255,
+        "date_reported": "2026-09-30",
+        "pct_held": 4.48,
+        "pct_change": 3.99,
+        "value": 2908923030
+      },
+      {
+        "holder": "Victory Portfolios-Victory Trivalent International Small-Cap Fund",
+        "shares": 1049500,
+        "date_reported": "2026-09-30",
+        "pct_held": 3.4,
+        "pct_change": 2.75,
+        "value": 2210247000
+      },
+      {
+        "holder": "iShares Trust-iShares Core MSCI EAFE ETF",
+        "shares": 1004000,
+        "date_reported": "2026-10-31",
+        "pct_held": 3.26,
         "pct_change": 0.0,
-        "value": 859596400
+        "value": 2114424000
       },
       {
-        "holder": "Vanguard Tax Managed Fund-Vanguard Developed Markets Index Fund",
-        "shares": 236751,
-        "date_reported": "2024-06-30",
-        "pct_held": 0.77,
-        "pct_change": -0.17,
-        "value": 652485756
+        "holder": "DFA INVESTMENT DIMENSIONS GROUP INC-Intl Core Eqy. 2 PORT.",
+        "shares": 924000,
+        "date_reported": "2026-10-31",
+        "pct_held": 3.0,
+        "pct_change": 4.0,
+        "value": 1945944000
       },
       {
-        "holder": "Fidelity Series International Small Cap Fund",
-        "shares": 228500,
-        "date_reported": "2024-07-31",
-        "pct_held": 0.74,
+        "holder": "John Hancock Investment Trust-Disciplined Global Long/Short Fund",
+        "shares": 845400,
+        "date_reported": "2026-10-31",
+        "pct_held": 2.74,
+        "pct_change": -27.21,
+        "value": 1780412400
+      },
+      {
+        "holder": "DFA INVESTMENT TRUST CO-The Japanese Small Company Series",
+        "shares": 819500,
+        "date_reported": "2026-10-31",
+        "pct_held": 2.66,
+        "pct_change": 4.0,
+        "value": 1725867000
+      },
+      {
+        "holder": "Fidelity Investment Trust-Fidelity Japan Fund",
+        "shares": 813500,
+        "date_reported": "2026-10-31",
+        "pct_held": 2.64,
         "pct_change": 0.0,
-        "value": 629746000
+        "value": 1713231000
       },
       {
-        "holder": "DFA International Core Equity Portfolio",
-        "shares": 203200,
-        "date_reported": "2024-07-31",
-        "pct_held": 0.66,
-        "pct_change": -5.71,
-        "value": 560019200
-      },
-      {
-        "holder": "Avantis International Small Cap Value ETF",
-        "shares": 204900,
-        "date_reported": "2024-09-30",
-        "pct_held": 0.66,
-        "pct_change": 0.0,
-        "value": 564704400
-      },
-      {
-        "holder": "DFA Japanese Small Company Series",
-        "shares": 157200,
-        "date_reported": "2024-07-31",
-        "pct_held": 0.51,
-        "pct_change": 0.0,
-        "value": 433243200
-      },
-      {
-        "holder": "Vanguard Intl Equity Index Fds-FTSE All World ex U.S.Small Cap Index",
-        "shares": 93200,
-        "date_reported": "2024-07-31",
-        "pct_held": 0.3,
-        "pct_change": 12.15,
-        "value": 256859200
-      },
-      {
-        "holder": "iShares MSCI EAFE Small Cap ETF",
-        "shares": 91900,
-        "date_reported": "2024-09-30",
-        "pct_held": 0.3,
-        "pct_change": -1.18,
-        "value": 253276400
-      },
-      {
-        "holder": "Schwab Strategic Tr-Schwab Fundamental Intl Small Company Idx ETF",
-        "shares": 68178,
-        "date_reported": "2024-05-31",
-        "pct_held": 0.22,
-        "pct_change": -6.61,
-        "value": 187898568
+        "holder": "Dimensional ETF Trust-Dimensional International Small Cap ETF",
+        "shares": 521000,
+        "date_reported": "2026-10-31",
+        "pct_held": 1.69,
+        "pct_change": 4.19,
+        "value": 1097226000
       }
     ]
   }

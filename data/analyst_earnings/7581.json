@@ -1,39 +1,45 @@
 {
   "success": true,
-  "fetched_at": "2026-10-01T06:32:13.692804",
+  "fetched_at": "2027-01-01T07:26:08.586020",
   "ticker": "7581",
   "ticker_full": "7581.T",
   "company_name": "SAIZERIYA COMPANY",
   "analyst_recommendations": {
     "has_data": true,
     "period": "2",
-    "strong_buy": 2,
-    "buy": 6,
-    "hold": 2,
+    "strong_buy": 1,
+    "buy": 5,
+    "hold": 3,
     "sell": 0,
     "strong_sell": 0,
-    "total_analysts": 10,
-    "recommendation_key": "buy",
-    "recommendation_mean": 1.7
+    "total_analysts": 9,
+    "recommendation_key": "none",
+    "recommendation_mean": null
   },
   "target_prices": {
     "has_data": true,
-    "current": 6500.0,
-    "high": 9300.0,
-    "low": 5400.0,
-    "mean": 7830.0,
-    "median": 7800.0
+    "current": 7860.0,
+    "high": 9500.0,
+    "low": 6800.0,
+    "mean": 8577.777,
+    "median": 9100.0
   },
   "earnings_dates": {
     "has_data": true,
     "next_earnings": {
-      "date": "2026-10-14",
-      "eps_estimate": 67.56,
+      "date": "2027-01-13",
+      "eps_estimate": 54.95,
       "eps_actual": null,
       "surprise_pct": null
     },
     "future_count": 1,
     "past_earnings": [
+      {
+        "date": "2026-10-14",
+        "eps_estimate": 67.56,
+        "eps_actual": 47.64,
+        "surprise_pct": -29.48
+      },
       {
         "date": "2026-07-15",
         "eps_estimate": 61.48,
@@ -57,35 +63,29 @@
         "eps_estimate": 49.51,
         "eps_actual": 68.88,
         "surprise_pct": 39.12
-      },
-      {
-        "date": "2025-07-08",
-        "eps_estimate": 57.38,
-        "eps_actual": 63.51,
-        "surprise_pct": 10.68
       }
     ]
   },
   "shareholders": {
     "has_data": true,
-    "insider_pct": 37.78,
-    "institution_pct": 15.74,
+    "insider_pct": 36.78,
+    "institution_pct": 16.61,
     "major_holders": [
       {
         "label": "",
-        "value": 37.78
+        "value": 36.78
       },
       {
         "label": "",
-        "value": 15.74
+        "value": 16.61
       },
       {
         "label": "",
-        "value": 25.3
+        "value": 26.27
       },
       {
         "label": "",
-        "value": 91.0
+        "value": 98.0
       }
     ],
     "institutional_holders": [],

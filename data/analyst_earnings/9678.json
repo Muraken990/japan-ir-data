@@ -1,6 +1,6 @@
 {
   "success": true,
-  "fetched_at": "2026-10-01T06:26:29.060683",
+  "fetched_at": "2027-01-01T07:20:34.337605",
   "ticker": "9678",
   "ticker_full": "9678.T",
   "company_name": "KANAMOTO CO LTD",
@@ -13,22 +13,28 @@
     "sell": 0,
     "strong_sell": 0,
     "total_analysts": 1,
-    "recommendation_key": "none",
-    "recommendation_mean": null
+    "recommendation_key": "strong_buy",
+    "recommendation_mean": 1.0
   },
   "target_prices": {
     "has_data": true,
-    "current": 5390.0,
-    "high": 6300.0,
-    "low": 6300.0,
-    "mean": 6300.0,
-    "median": 6300.0
+    "current": 5900.0,
+    "high": 6700.0,
+    "low": 6700.0,
+    "mean": 6700.0,
+    "median": 6700.0
   },
   "earnings_dates": {
     "has_data": true,
     "next_earnings": null,
     "future_count": 0,
     "past_earnings": [
+      {
+        "date": "2026-12-04",
+        "eps_estimate": 106.93,
+        "eps_actual": 120.7,
+        "surprise_pct": 12.87
+      },
       {
         "date": "2026-09-04",
         "eps_estimate": 63.42,
@@ -52,19 +58,13 @@
         "eps_estimate": 130.62,
         "eps_actual": 107.3,
         "surprise_pct": -17.86
-      },
-      {
-        "date": "2025-09-05",
-        "eps_estimate": 55.72,
-        "eps_actual": 59.36,
-        "surprise_pct": 6.53
       }
     ]
   },
   "shareholders": {
     "has_data": true,
     "insider_pct": 9.92,
-    "institution_pct": 36.65,
+    "institution_pct": 34.09,
     "major_holders": [
       {
         "label": "",
@@ -72,34 +72,34 @@
       },
       {
         "label": "",
-        "value": 36.65
+        "value": 34.09
       },
       {
         "label": "",
-        "value": 40.68
+        "value": 37.84
       },
       {
         "label": "",
-        "value": 103.0
+        "value": 108.0
       }
     ],
     "institutional_holders": [],
     "mutualfund_holders": [
       {
         "holder": "American Century ETF Trust-Avantis International Small Cap Value ETF",
-        "shares": 1068500,
-        "date_reported": "2026-08-31",
+        "shares": 1070700,
+        "date_reported": "2026-09-30",
         "pct_held": 2.91,
-        "pct_change": 0.98,
-        "value": 5759215000
+        "pct_change": 0.21,
+        "value": 6317130000
       },
       {
         "holder": "VANGUARD STAR FUNDS-Vanguard Total International Stock Index Fund",
-        "shares": 421036,
-        "date_reported": "2026-04-30",
-        "pct_held": 1.15,
-        "pct_change": 0.0,
-        "value": 2269384040
+        "shares": 417136,
+        "date_reported": "2026-07-31",
+        "pct_held": 1.14,
+        "pct_change": -0.93,
+        "value": 2461102400
       },
       {
         "holder": "DFA INVESTMENT DIMENSIONS GROUP INC-DFA Intl Small Cap Value PORT.",
@@ -107,15 +107,15 @@
         "date_reported": "2026-07-31",
         "pct_held": 1.02,
         "pct_change": 0.0,
-        "value": 2020931990
+        "value": 2212151900
       },
       {
         "holder": "American Century ETF Trust-Avantis International Equity ETF",
         "shares": 367700,
-        "date_reported": "2026-08-31",
+        "date_reported": "2026-09-30",
         "pct_held": 1.0,
         "pct_change": 0.0,
-        "value": 1981903000
+        "value": 2169430000
       },
       {
         "holder": "VANGUARD TAX-MANAGED FUNDS-Vanguard Developed Markets Index Fund",
@@ -123,7 +123,7 @@
         "date_reported": "2026-06-30",
         "pct_held": 0.8,
         "pct_change": 2.09,
-        "value": 1579469430
+        "value": 1728918300
       },
       {
         "holder": "JPMorgan Trust I-JPMorgan Developed International Value Fund",
@@ -131,7 +131,7 @@
         "date_reported": "2026-07-31",
         "pct_held": 0.73,
         "pct_change": 1.0,
-        "value": 1441286000
+        "value": 1577660000
       },
       {
         "holder": "College Retirement Equities Fd.-College Retirement Equities Fd. - Tota",
@@ -139,7 +139,7 @@
         "date_reported": "2026-06-30",
         "pct_held": 0.72,
         "pct_change": 6.08,
-        "value": 1429428000
+        "value": 1564680000
       },
       {
         "holder": "Old Westbury Funds Inc-Old Westbury Small & Mid Cap Strategies Fund",
@@ -147,7 +147,7 @@
         "date_reported": "2026-07-31",
         "pct_held": 0.59,
         "pct_change": 0.0,
-        "value": 1164779000
+        "value": 1274990000
       },
       {
         "holder": "Dimensional ETF Trust-Dimensional International Small Cap Value ETF",
@@ -155,15 +155,15 @@
         "date_reported": "2026-07-31",
         "pct_held": 0.54,
         "pct_change": 0.0,
-        "value": 1067220000
+        "value": 1168200000
       },
       {
         "holder": "iShares Trust-iShares Core MSCI EAFE ETF",
         "shares": 156500,
-        "date_reported": "2026-07-31",
+        "date_reported": "2026-08-31",
         "pct_held": 0.43,
         "pct_change": 0.0,
-        "value": 843535000
+        "value": 923350000
       }
     ]
   }

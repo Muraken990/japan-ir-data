@@ -1,24 +1,24 @@
 {
   "success": true,
-  "fetched_at": "2026-10-01T05:51:57.237953",
+  "fetched_at": "2027-01-01T06:46:09.356373",
   "ticker": "4875",
   "ticker_full": "4875.T",
   "company_name": "MEDICINOVA INC",
   "analyst_recommendations": {
     "has_data": true,
-    "period": "3",
+    "period": "1",
     "strong_buy": 1,
-    "buy": 2,
+    "buy": 3,
     "hold": 0,
     "sell": 0,
     "strong_sell": 0,
-    "total_analysts": 3,
-    "recommendation_key": "strong_buy",
-    "recommendation_mean": 1.25
+    "total_analysts": 4,
+    "recommendation_key": "hold",
+    "recommendation_mean": 3.0
   },
   "target_prices": {
     "has_data": true,
-    "current": 251.0,
+    "current": 71.0,
     "high": null,
     "low": null,
     "mean": null,
@@ -27,13 +27,19 @@
   "earnings_dates": {
     "has_data": true,
     "next_earnings": {
-      "date": "2026-11-12",
-      "eps_estimate": -9.4,
+      "date": "2027-02-19",
+      "eps_estimate": -9.72,
       "eps_actual": null,
       "surprise_pct": null
     },
     "future_count": 1,
     "past_earnings": [
+      {
+        "date": "2026-11-12",
+        "eps_estimate": -9.4,
+        "eps_actual": -9.6,
+        "surprise_pct": -2.14
+      },
       {
         "date": "2026-08-13",
         "eps_estimate": -10.43,
@@ -57,199 +63,193 @@
         "eps_estimate": -18.5,
         "eps_actual": -9.29,
         "surprise_pct": 49.8
-      },
-      {
-        "date": "2025-08-14",
-        "eps_estimate": -17.56,
-        "eps_actual": -10.34,
-        "surprise_pct": 41.13
       }
     ]
   },
   "shareholders": {
     "has_data": true,
-    "insider_pct": 2.86,
-    "institution_pct": 10.54,
+    "insider_pct": 2.76,
+    "institution_pct": 26.18,
     "major_holders": [
       {
         "label": "",
-        "value": 2.86
+        "value": 2.76
       },
       {
         "label": "",
-        "value": 10.54
+        "value": 26.18
       },
       {
         "label": "",
-        "value": 10.85
+        "value": 26.93
       },
       {
         "label": "",
-        "value": 37.0
+        "value": 49.0
       }
     ],
     "institutional_holders": [
       {
+        "holder": "Vanguard Capital Management LLC",
+        "shares": 3236928,
+        "date_reported": "2026-09-30",
+        "pct_held": 6.32,
+        "pct_change": 4.31,
+        "value": 229821888
+      },
+      {
         "holder": "Essex Woodlands Management Inc.",
         "shares": 1105941,
-        "date_reported": "2026-06-30",
-        "pct_held": 2.25,
+        "date_reported": "2026-09-30",
+        "pct_held": 2.16,
         "pct_change": 0.0,
-        "value": 277591191
+        "value": 78521811
       },
       {
         "holder": "Blackrock Inc.",
-        "shares": 752091,
-        "date_reported": "2026-06-30",
-        "pct_held": 1.53,
-        "pct_change": 6.54,
-        "value": 188774841
+        "shares": 744685,
+        "date_reported": "2026-09-30",
+        "pct_held": 1.45,
+        "pct_change": -0.98,
+        "value": 52872635
+      },
+      {
+        "holder": "Goldman Sachs Group Inc",
+        "shares": 615863,
+        "date_reported": "2026-09-30",
+        "pct_held": 1.2,
+        "pct_change": 1.0,
+        "value": 43726273
       },
       {
         "holder": "Citigroup Inc.",
-        "shares": 635715,
-        "date_reported": "2026-06-30",
-        "pct_held": 1.29,
-        "pct_change": 0.0,
-        "value": 159564465
-      },
-      {
-        "holder": "Vanguard Capital Management LLC",
-        "shares": 609052,
-        "date_reported": "2026-06-30",
-        "pct_held": 1.24,
-        "pct_change": -0.33,
-        "value": 152872052
+        "shares": 549094,
+        "date_reported": "2026-09-30",
+        "pct_held": 1.07,
+        "pct_change": -13.63,
+        "value": 38985674
       },
       {
         "holder": "Geode Capital Management, LLC",
-        "shares": 539312,
-        "date_reported": "2026-06-30",
-        "pct_held": 1.1,
-        "pct_change": -0.83,
-        "value": 135367312
+        "shares": 522222,
+        "date_reported": "2026-09-30",
+        "pct_held": 1.02,
+        "pct_change": -3.17,
+        "value": 37077762
       },
       {
         "holder": "Vanguard Fiduciary Trust Co",
-        "shares": 282608,
-        "date_reported": "2026-06-30",
-        "pct_held": 0.57,
-        "pct_change": 0.71,
-        "value": 70934608
-      },
-      {
-        "holder": "UBS Group AG",
-        "shares": 222200,
-        "date_reported": "2026-06-30",
-        "pct_held": 0.45,
-        "pct_change": 0.0,
-        "value": 55772200
+        "shares": 296204,
+        "date_reported": "2026-09-30",
+        "pct_held": 0.58,
+        "pct_change": 4.81,
+        "value": 21030484
       },
       {
         "holder": "Renaissance Technologies, LLC",
-        "shares": 205400,
-        "date_reported": "2026-06-30",
-        "pct_held": 0.42,
-        "pct_change": 8.16,
-        "value": 51555400
+        "shares": 224595,
+        "date_reported": "2026-09-30",
+        "pct_held": 0.44,
+        "pct_change": 9.35,
+        "value": 15946245
       },
       {
         "holder": "State Street Corporation",
         "shares": 193698,
-        "date_reported": "2026-06-30",
-        "pct_held": 0.39,
+        "date_reported": "2026-09-30",
+        "pct_held": 0.38,
         "pct_change": 0.0,
-        "value": 48618198
+        "value": 13752558
       },
       {
         "holder": "Northern Trust Corporation",
-        "shares": 143665,
-        "date_reported": "2026-06-30",
-        "pct_held": 0.29,
-        "pct_change": 7.89,
-        "value": 36059915
+        "shares": 143580,
+        "date_reported": "2026-09-30",
+        "pct_held": 0.28,
+        "pct_change": -0.06,
+        "value": 10194180
       }
     ],
     "mutualfund_holders": [
       {
+        "holder": "VANGUARD INDEX FUNDS-Vanguard Total Stock Market Index Fund",
+        "shares": 2645874,
+        "date_reported": "2026-09-30",
+        "pct_held": 5.16,
+        "pct_change": 1.0,
+        "value": 187857054
+      },
+      {
         "holder": "VANGUARD INDEX FUNDS-Vanguard Extended Market Index Fund",
-        "shares": 609052,
-        "date_reported": "2026-06-30",
-        "pct_held": 1.24,
-        "pct_change": -0.33,
-        "value": 152872052
+        "shares": 591954,
+        "date_reported": "2026-09-30",
+        "pct_held": 1.16,
+        "pct_change": -2.81,
+        "value": 42028734
       },
       {
         "holder": "Fidelity Concord Street Trust-Fidelity Extended Market Index Fund",
-        "shares": 251205,
-        "date_reported": "2026-07-31",
-        "pct_held": 0.51,
-        "pct_change": -0.19,
-        "value": 63052455
+        "shares": 222331,
+        "date_reported": "2026-10-31",
+        "pct_held": 0.43,
+        "pct_change": -4.11,
+        "value": 15785501
       },
       {
         "holder": "iShares Trust-iShares Micro-Cap ETF",
-        "shares": 156884,
-        "date_reported": "2026-07-31",
-        "pct_held": 0.32,
-        "pct_change": -1.32,
-        "value": 39377884
+        "shares": 144332,
+        "date_reported": "2026-10-31",
+        "pct_held": 0.28,
+        "pct_change": -5.48,
+        "value": 10247572
       },
       {
         "holder": "Fidelity Concord Street Trust-Fidelity Total Market Index Fund",
         "shares": 87575,
-        "date_reported": "2026-07-31",
-        "pct_held": 0.18,
+        "date_reported": "2026-10-31",
+        "pct_held": 0.17,
         "pct_change": 0.0,
-        "value": 21981325
+        "value": 6217825
+      },
+      {
+        "holder": "Fidelity Concord Street Trust-Fidelity Series Total Market Index Fund",
+        "shares": 69960,
+        "date_reported": "2026-10-31",
+        "pct_held": 0.14,
+        "pct_change": 2.27,
+        "value": 4967160
       },
       {
         "holder": "SCHWAB CAPITAL TRUST-Schwab Total Stock Market Index Fund",
         "shares": 71506,
-        "date_reported": "2026-07-31",
-        "pct_held": 0.15,
-        "pct_change": 0.0,
-        "value": 17948006
-      },
-      {
-        "holder": "Fidelity Concord Street Trust-Fidelity Series Total Market Index Fund",
-        "shares": 68406,
-        "date_reported": "2026-07-31",
+        "date_reported": "2026-10-31",
         "pct_held": 0.14,
         "pct_change": 0.0,
-        "value": 17169906
+        "value": 5076926
       },
       {
-        "holder": "Fidelity Concord Street Trust-Fidelity Nasdaq Composite Index Fund",
-        "shares": 24533,
-        "date_reported": "2026-07-31",
-        "pct_held": 0.05,
-        "pct_change": 0.0,
-        "value": 6157783
+        "holder": "-EA Bridgeway Ultra-Small Company Market ETF",
+        "shares": 49603,
+        "date_reported": "2026-09-30",
+        "pct_held": 0.1,
+        "pct_change": 1.0,
+        "value": 3521813
       },
       {
         "holder": "Northern Funds-SMALL CAP CORE FUND",
         "shares": 13894,
-        "date_reported": "2026-06-30",
+        "date_reported": "2026-09-30",
         "pct_held": 0.03,
         "pct_change": 0.0,
-        "value": 3487394
+        "value": 986474
       },
       {
-        "holder": "EQ Advisors Trust-1290 VT Micro Cap Portfolio",
-        "shares": 10525,
-        "date_reported": "2026-06-30",
-        "pct_held": 0.02,
-        "pct_change": 16.31,
-        "value": 2641775
-      },
-      {
-        "holder": "LINCOLN Varbl INSURANCE Prod. TRT-LVIP Dimensional U.S. Core Eqy. 2 Fd",
-        "shares": 6693,
-        "date_reported": "2026-06-30",
-        "pct_held": 0.01,
-        "pct_change": 0.0,
-        "value": 1679943
+        "holder": "Fidelity Concord Street Trust-Fidelity Nasdaq Composite Index Fund",
+        "shares": 13751,
+        "date_reported": "2026-10-31",
+        "pct_held": 0.03,
+        "pct_change": -43.95,
+        "value": 976321
       }
     ]
   }

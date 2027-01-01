@@ -1,39 +1,45 @@
 {
   "success": true,
-  "fetched_at": "2026-10-01T06:36:18.227926",
+  "fetched_at": "2027-01-01T07:30:06.463538",
   "ticker": "7003",
   "ticker_full": "7003.T",
   "company_name": "MITSUI E&S CO LTD",
   "analyst_recommendations": {
     "has_data": true,
-    "period": "3",
+    "period": "1",
     "strong_buy": 0,
-    "buy": 5,
+    "buy": 4,
     "hold": 0,
     "sell": 0,
     "strong_sell": 0,
-    "total_analysts": 5,
+    "total_analysts": 4,
     "recommendation_key": "none",
     "recommendation_mean": null
   },
   "target_prices": {
     "has_data": true,
-    "current": 4242.0,
-    "high": 8300.0,
-    "low": 6600.0,
-    "mean": 7375.0,
-    "median": 7300.0
+    "current": 4084.0,
+    "high": 7600.0,
+    "low": 4900.0,
+    "mean": 6200.0,
+    "median": 6150.0
   },
   "earnings_dates": {
     "has_data": true,
     "next_earnings": {
-      "date": "2026-11-12",
-      "eps_estimate": null,
+      "date": "2027-02-10",
+      "eps_estimate": 71.45,
       "eps_actual": null,
       "surprise_pct": null
     },
     "future_count": 1,
     "past_earnings": [
+      {
+        "date": "2026-11-10",
+        "eps_estimate": 95.44,
+        "eps_actual": 91.84,
+        "surprise_pct": -3.77
+      },
       {
         "date": "2026-08-03",
         "eps_estimate": 75.05,
@@ -57,19 +63,13 @@
         "eps_estimate": 34.1,
         "eps_actual": 21.7,
         "surprise_pct": -36.36
-      },
-      {
-        "date": "2010-10-28",
-        "eps_estimate": 74.7,
-        "eps_actual": 75.1,
-        "surprise_pct": 0.54
       }
     ]
   },
   "shareholders": {
     "has_data": true,
     "insider_pct": 8.69,
-    "institution_pct": 39.22,
+    "institution_pct": 39.23,
     "major_holders": [
       {
         "label": "",
@@ -77,15 +77,15 @@
       },
       {
         "label": "",
-        "value": 39.22
+        "value": 39.23
       },
       {
         "label": "",
-        "value": 42.95
+        "value": 42.96
       },
       {
         "label": "",
-        "value": 110.0
+        "value": 105.0
       }
     ],
     "institutional_holders": [],

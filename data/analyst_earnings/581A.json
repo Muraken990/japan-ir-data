@@ -1,52 +1,62 @@
 {
   "success": true,
-  "fetched_at": "2026-10-01T05:25:52.813645",
+  "fetched_at": "2027-01-01T06:19:23.314762",
   "ticker": "581A",
   "ticker_full": "581A.T",
   "company_name": "GO INC",
   "analyst_recommendations": {
     "has_data": true,
-    "period": "1",
+    "period": "2",
     "strong_buy": 1,
     "buy": 2,
     "hold": 0,
     "sell": 0,
     "strong_sell": 0,
     "total_analysts": 3,
-    "recommendation_key": "strong_buy",
-    "recommendation_mean": 1.33333
+    "recommendation_key": "none",
+    "recommendation_mean": null
   },
   "target_prices": {
     "has_data": true,
-    "current": 3390.0,
+    "current": 3475.0,
     "high": 4200.0,
     "low": 3400.0,
     "mean": 3833.3333,
     "median": 3900.0
   },
   "earnings_dates": {
-    "has_data": false
+    "has_data": true,
+    "next_earnings": null,
+    "future_count": 0,
+    "past_earnings": [
+      {
+        "date": "2026-10-14",
+        "eps_estimate": 36.35,
+        "eps_actual": 30.98,
+        "surprise_pct": -14.78
+      }
+    ]
   },
   "shareholders": {
     "has_data": true,
-    "insider_pct": 50.34,
-    "institution_pct": 17.29,
+    "insider_pct": 50.76,
+    "institution_pct": 19.4,
     "major_holders": [
       {
         "label": "",
-        "value": 50.34
+        "value": 50.76
       },
       {
         "label": "",
-        "value": 17.29
+        "value": 19.4
       },
       {
         "label": "",
-        "value": 34.82
+        "value": 39.4
       },
       {
         "label": "",
-        "value": 24.0
+        "value": 40.0
       }
     ],
     "institutional_holders": [],
@@ -57,7 +67,7 @@
         "date_reported": "2026-06-30",
         "pct_held": 0.55,
         "pct_change": 1.0,
-        "value": 1512618000
+        "value": 1550545000
       },
       {
         "holder": "MFS Series Trust V-MFS International New Discovery Fund",
@@ -65,7 +75,7 @@
         "date_reported": "2026-06-30",
         "pct_held": 0.4,
         "pct_change": 1.0,
-        "value": 1105479000
+        "value": 1133197500
       },
       {
         "holder": "THORNBURG INVESTMENT TRUST-Thornburg Better World International Fund",
@@ -73,7 +83,7 @@
         "date_reported": "2026-06-30",
         "pct_held": 0.32,
         "pct_change": 1.0,
-        "value": 881400000
+        "value": 903500000
       },
       {
         "holder": "Fidelity Rutland Square Trust II-Strategic Advisers International Fund",
@@ -81,7 +91,7 @@
         "date_reported": "2026-07-31",
         "pct_held": 0.22,
         "pct_change": -2.0,
-        "value": 615624000
+        "value": 631060000
       },
       {
         "holder": "Fidelity Investment Trust-Fidelity Japan Smaller Companies Fund",
@@ -89,7 +99,7 @@
         "date_reported": "2026-06-30",
         "pct_held": 0.1,
         "pct_change": 1.0,
-        "value": 281370000
+        "value": 288425000
       },
       {
         "holder": "BlackRock Funds V-BlackRock Strategic Income Opportunities Portfolio",
@@ -97,7 +107,7 @@
         "date_reported": "2026-06-30",
         "pct_held": 0.05,
         "pct_change": 1.0,
-        "value": 132549000
+        "value": 135872500
       },
       {
         "holder": "Guidestone Funds-INTERNATIONAL EQUITY FUND",
@@ -105,7 +115,7 @@
         "date_reported": "2026-06-30",
         "pct_held": 0.04,
         "pct_change": 1.0,
-        "value": 111870000
+        "value": 114675000
       },
       {
         "holder": "Federated Hermes Income Securities TRT-Federated Hermes Muni and Stock",
@@ -113,7 +123,7 @@
         "date_reported": "2026-06-30",
         "pct_held": 0.02,
         "pct_change": 1.0,
-        "value": 51528000
+        "value": 52820000
       },
       {
         "holder": "-American Century Federated Managed Volatility Fund II",
@@ -121,7 +131,7 @@
         "date_reported": "2026-06-30",
         "pct_held": 0.01,
         "pct_change": 1.0,
-        "value": 32205000
+        "value": 33012500
       },
       {
         "holder": "Federated Hermes Insurance Series-Federated Hermes Mnged Volatility Fd",
@@ -129,7 +139,7 @@
         "date_reported": "2026-06-30",
         "pct_held": 0.01,
         "pct_change": 1.0,
-        "value": 32205000
+        "value": 33012500
       }
     ]
   }

@@ -1,39 +1,45 @@
 {
   "success": true,
-  "fetched_at": "2026-10-01T06:36:16.549668",
+  "fetched_at": "2027-01-01T07:30:04.899404",
   "ticker": "5938",
   "ticker_full": "5938.T",
   "company_name": "LIXIL CORPORATION",
   "analyst_recommendations": {
     "has_data": true,
-    "period": "1",
+    "period": "2",
     "strong_buy": 1,
     "buy": 1,
-    "hold": 7,
+    "hold": 6,
     "sell": 0,
     "strong_sell": 0,
-    "total_analysts": 9,
-    "recommendation_key": "none",
-    "recommendation_mean": null
+    "total_analysts": 8,
+    "recommendation_key": "hold",
+    "recommendation_mean": 2.71429
   },
   "target_prices": {
     "has_data": true,
-    "current": 1688.0,
-    "high": 2200.0,
+    "current": 1694.0,
+    "high": 2100.0,
     "low": 1600.0,
-    "mean": 1881.25,
-    "median": 1825.0
+    "mean": 1815.7142,
+    "median": 1800.0
   },
   "earnings_dates": {
     "has_data": true,
     "next_earnings": {
-      "date": "2026-10-30",
-      "eps_estimate": -2.95,
+      "date": "2027-01-29",
+      "eps_estimate": 27.09,
       "eps_actual": null,
       "surprise_pct": null
     },
     "future_count": 1,
     "past_earnings": [
+      {
+        "date": "2026-10-29",
+        "eps_estimate": -14.8,
+        "eps_actual": -3.76,
+        "surprise_pct": 74.59
+      },
       {
         "date": "2026-07-30",
         "eps_estimate": 7.02,
@@ -57,118 +63,112 @@
         "eps_estimate": 9.84,
         "eps_actual": 14.84,
         "surprise_pct": 50.77
-      },
-      {
-        "date": "2025-07-30",
-        "eps_estimate": -5.39,
-        "eps_actual": -3.17,
-        "surprise_pct": 41.19
       }
     ]
   },
   "shareholders": {
     "has_data": true,
-    "insider_pct": 4.47,
-    "institution_pct": 28.5,
+    "insider_pct": 4.58,
+    "institution_pct": 28.92,
     "major_holders": [
       {
         "label": "",
-        "value": 4.47
+        "value": 4.58
       },
       {
         "label": "",
-        "value": 28.5
+        "value": 28.92
       },
       {
         "label": "",
-        "value": 29.83
+        "value": 30.31
       },
       {
         "label": "",
-        "value": 148.0
+        "value": 135.0
       }
     ],
     "institutional_holders": [],
     "mutualfund_holders": [
       {
         "holder": "VANGUARD STAR FUNDS-Vanguard Total International Stock Index Fund",
-        "shares": 4000726,
-        "date_reported": "2026-04-30",
-        "pct_held": 1.39,
-        "pct_change": 0.77,
-        "value": 6753225488
+        "shares": 4131026,
+        "date_reported": "2026-07-31",
+        "pct_held": 1.44,
+        "pct_change": 3.26,
+        "value": 6997958044
       },
       {
         "holder": "VANGUARD TAX-MANAGED FUNDS-Vanguard Developed Markets Index Fund",
-        "shares": 2747768,
-        "date_reported": "2026-06-30",
-        "pct_held": 0.96,
-        "pct_change": 2.2,
-        "value": 4638232384
+        "shares": 2710068,
+        "date_reported": "2026-09-30",
+        "pct_held": 0.94,
+        "pct_change": -1.37,
+        "value": 4590855192
       },
       {
         "holder": "iShares Trust-iShares Core MSCI EAFE ETF",
-        "shares": 2024800,
-        "date_reported": "2026-07-31",
-        "pct_held": 0.7,
-        "pct_change": 2.57,
-        "value": 3417862400
-      },
-      {
-        "holder": "iShares Trust-iShares MSCI EAFE Small-Cap ETF",
-        "shares": 1008400,
-        "date_reported": "2026-07-31",
-        "pct_held": 0.35,
-        "pct_change": -8.62,
-        "value": 1702179200
+        "shares": 2056200,
+        "date_reported": "2026-10-31",
+        "pct_held": 0.72,
+        "pct_change": 0.0,
+        "value": 3483202800
       },
       {
         "holder": "DFA INVESTMENT TRUST CO-The Japanese Small Company Series",
-        "shares": 990900,
-        "date_reported": "2026-07-31",
-        "pct_held": 0.35,
-        "pct_change": 0.0,
-        "value": 1672639200
-      },
-      {
-        "holder": "SCHWAB STRATEGIC TRUST-Schwab Fundamental International Equity ETF",
-        "shares": 903422,
-        "date_reported": "2026-05-31",
-        "pct_held": 0.31,
-        "pct_change": 3.59,
-        "value": 1524976336
-      },
-      {
-        "holder": "WisdomTree Trust-WisdomTree Japan Hedged Equity Fund",
-        "shares": 832600,
-        "date_reported": "2026-08-31",
-        "pct_held": 0.29,
-        "pct_change": -13.28,
-        "value": 1405428800
+        "shares": 1369400,
+        "date_reported": "2026-10-31",
+        "pct_held": 0.48,
+        "pct_change": 38.2,
+        "value": 2319763600
       },
       {
         "holder": "Dimensional ETF Trust-Dimensional International Small Cap Value ETF",
-        "shares": 713900,
-        "date_reported": "2026-07-31",
-        "pct_held": 0.25,
-        "pct_change": 2.16,
-        "value": 1205063200
+        "shares": 1294900,
+        "date_reported": "2026-10-31",
+        "pct_held": 0.45,
+        "pct_change": 81.38,
+        "value": 2193560600
+      },
+      {
+        "holder": "iShares Trust-iShares MSCI EAFE Small-Cap ETF",
+        "shares": 994100,
+        "date_reported": "2026-10-31",
+        "pct_held": 0.35,
+        "pct_change": 2.72,
+        "value": 1684005400
+      },
+      {
+        "holder": "SCHWAB STRATEGIC TRUST-Schwab Fundamental International Equity ETF",
+        "shares": 888046,
+        "date_reported": "2026-08-31",
+        "pct_held": 0.31,
+        "pct_change": -1.7,
+        "value": 1504349924
+      },
+      {
+        "holder": "WisdomTree Trust-WisdomTree Japan Hedged Equity Fund",
+        "shares": 657400,
+        "date_reported": "2026-11-30",
+        "pct_held": 0.23,
+        "pct_change": -0.14,
+        "value": 1113635600
       },
       {
         "holder": "VANGUARD Intl Eqy. INDEX Fd.S-Vanguard FTSE All-World ex-US Index Fd.",
-        "shares": 627676,
-        "date_reported": "2026-04-30",
-        "pct_held": 0.22,
-        "pct_change": 0.0,
-        "value": 1059517088
+        "shares": 664876,
+        "date_reported": "2026-10-31",
+        "pct_held": 0.23,
+        "pct_change": 2.01,
+        "value": 1126299944
       },
       {
-        "holder": "SPDR INDEX SHARES Fd.S-State Street SPDR S&P Intl Dividend ETF",
-        "shares": 637700,
+        "holder": "SCHWAB STRATEGIC TRUST-Schwab International Equity ETF",
+        "shares": 629921,
         "date_reported": "2026-08-31",
         "pct_held": 0.22,
-        "pct_change": -0.06,
-        "value": 1076437600
+        "pct_change": 2.48,
+        "value": 1067086174
       }
     ]
   }

@@ -1,39 +1,45 @@
 {
   "success": true,
-  "fetched_at": "2026-10-01T06:31:02.590009",
+  "fetched_at": "2027-01-01T07:24:59.872212",
   "ticker": "9616",
   "ticker_full": "9616.T",
   "company_name": "KYORITSU MAINTENANCE",
   "analyst_recommendations": {
     "has_data": true,
-    "period": "3",
+    "period": "2",
     "strong_buy": 3,
     "buy": 2,
-    "hold": 1,
+    "hold": 2,
     "sell": 0,
     "strong_sell": 0,
-    "total_analysts": 6,
-    "recommendation_key": "none",
-    "recommendation_mean": null
+    "total_analysts": 7,
+    "recommendation_key": "buy",
+    "recommendation_mean": 1.83333
   },
   "target_prices": {
     "has_data": true,
-    "current": 3286.0,
-    "high": 4800.0,
-    "low": 3170.0,
-    "mean": 3684.2856,
-    "median": 3500.0
+    "current": 4355.0,
+    "high": 4920.0,
+    "low": 3800.0,
+    "mean": 4331.6665,
+    "median": 4185.0
   },
   "earnings_dates": {
     "has_data": true,
     "next_earnings": {
-      "date": "2026-11-06",
-      "eps_estimate": 57.69,
+      "date": "2027-02-12",
+      "eps_estimate": 76.67,
       "eps_actual": null,
       "surprise_pct": null
     },
     "future_count": 1,
     "past_earnings": [
+      {
+        "date": "2026-11-09",
+        "eps_estimate": 57.69,
+        "eps_actual": 59.44,
+        "surprise_pct": 3.04
+      },
       {
         "date": "2026-08-06",
         "eps_estimate": 36.22,
@@ -57,19 +63,13 @@
         "eps_estimate": 65.94,
         "eps_actual": 63.85,
         "surprise_pct": -3.17
-      },
-      {
-        "date": "2025-08-07",
-        "eps_estimate": 49.88,
-        "eps_actual": 46.08,
-        "surprise_pct": -7.62
       }
     ]
   },
   "shareholders": {
     "has_data": true,
     "insider_pct": 17.05,
-    "institution_pct": 47.8,
+    "institution_pct": 48.74,
     "major_holders": [
       {
         "label": "",
@@ -77,15 +77,15 @@
       },
       {
         "label": "",
-        "value": 47.8
+        "value": 48.74
       },
       {
         "label": "",
-        "value": 57.62
+        "value": 58.76
       },
       {
         "label": "",
-        "value": 107.0
+        "value": 111.0
       }
     ],
     "institutional_holders": [],

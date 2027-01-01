@@ -1,39 +1,45 @@
 {
   "success": true,
-  "fetched_at": "2026-10-01T06:38:27.853128",
+  "fetched_at": "2027-01-01T07:32:19.062639",
   "ticker": "3038",
   "ticker_full": "3038.T",
   "company_name": "KOBE BUSSAN CO LTD",
   "analyst_recommendations": {
     "has_data": true,
-    "period": "2",
+    "period": "3",
     "strong_buy": 0,
     "buy": 2,
-    "hold": 7,
+    "hold": 8,
     "sell": 0,
     "strong_sell": 0,
-    "total_analysts": 9,
-    "recommendation_key": "hold",
-    "recommendation_mean": 2.6
+    "total_analysts": 10,
+    "recommendation_key": "buy",
+    "recommendation_mean": 2.36364
   },
   "target_prices": {
     "has_data": true,
-    "current": 3014.0,
+    "current": 2788.5,
     "high": 4900.0,
-    "low": 2750.0,
-    "mean": 3335.0,
-    "median": 3000.0
+    "low": 2800.0,
+    "mean": 3377.2727,
+    "median": 3100.0
   },
   "earnings_dates": {
     "has_data": true,
     "next_earnings": {
-      "date": "2026-12-11",
-      "eps_estimate": 38.37,
+      "date": "2027-03-12",
+      "eps_estimate": null,
       "eps_actual": null,
       "surprise_pct": null
     },
     "future_count": 1,
     "past_earnings": [
+      {
+        "date": "2026-12-13",
+        "eps_estimate": 20.3,
+        "eps_actual": 31.78,
+        "surprise_pct": 56.57
+      },
       {
         "date": "2026-09-10",
         "eps_estimate": 33.87,
@@ -57,19 +63,13 @@
         "eps_estimate": 5.92,
         "eps_actual": 25.61,
         "surprise_pct": 332.69
-      },
-      {
-        "date": "2025-09-11",
-        "eps_estimate": 32.21,
-        "eps_actual": 53.89,
-        "surprise_pct": 67.3
       }
     ]
   },
   "shareholders": {
     "has_data": true,
     "insider_pct": 32.88,
-    "institution_pct": 15.24,
+    "institution_pct": 17.54,
     "major_holders": [
       {
         "label": "",
@@ -77,11 +77,11 @@
       },
       {
         "label": "",
-        "value": 15.24
+        "value": 17.54
       },
       {
         "label": "",
-        "value": 22.7
+        "value": 26.12
       },
       {
         "label": "",
@@ -95,89 +95,89 @@
         "date_reported": "2024-06-30",
         "pct_held": 0.0,
         "pct_change": -4.54,
-        "value": 3803668
+        "value": 3519087
       }
     ],
     "mutualfund_holders": [
       {
         "holder": "VANGUARD STAR FUNDS-Vanguard Total International Stock Index Fund",
-        "shares": 1915762,
-        "date_reported": "2026-04-30",
-        "pct_held": 0.7,
-        "pct_change": 0.54,
-        "value": 5774106668
+        "shares": 1930862,
+        "date_reported": "2026-07-31",
+        "pct_held": 0.71,
+        "pct_change": 0.79,
+        "value": 5384208687
       },
       {
         "holder": "VANGUARD TAX-MANAGED FUNDS-Vanguard Developed Markets Index Fund",
-        "shares": 1288874,
-        "date_reported": "2026-06-30",
+        "shares": 1290974,
+        "date_reported": "2026-09-30",
         "pct_held": 0.47,
-        "pct_change": 0.41,
-        "value": 3884666236
+        "pct_change": 0.16,
+        "value": 3599880999
       },
       {
         "holder": "iShares Trust-iShares Core MSCI EAFE ETF",
-        "shares": 1105300,
-        "date_reported": "2026-07-31",
-        "pct_held": 0.4,
-        "pct_change": 0.3,
-        "value": 3331374200
+        "shares": 1121000,
+        "date_reported": "2026-10-31",
+        "pct_held": 0.41,
+        "pct_change": 0.0,
+        "value": 3125908500
       },
       {
-        "holder": "Goldman Sachs TRT-Goldman Sachs Intl Small Cap Insights Fd.",
-        "shares": 679000,
-        "date_reported": "2026-07-31",
-        "pct_held": 0.25,
+        "holder": "IVY FUNDS-Nomura International Core Equity Fund",
+        "shares": 1040700,
+        "date_reported": "2026-09-30",
+        "pct_held": 0.38,
         "pct_change": 1.0,
-        "value": 2046506000
+        "value": 2901991950
       },
       {
         "holder": "AIM Fd.s Group -Invesco Intl Small Company Fd.",
-        "shares": 605800,
-        "date_reported": "2026-06-30",
-        "pct_held": 0.22,
-        "pct_change": -11.43,
-        "value": 1825881200
+        "shares": 847000,
+        "date_reported": "2026-09-30",
+        "pct_held": 0.31,
+        "pct_change": 39.82,
+        "value": 2361859500
+      },
+      {
+        "holder": "Ivy Varbl Insurance PORT.s-Nomura VIP Intl Core Eqy. Series",
+        "shares": 577300,
+        "date_reported": "2026-09-30",
+        "pct_held": 0.21,
+        "pct_change": 1.0,
+        "value": 1609801050
+      },
+      {
+        "holder": "IVY FUNDS-Nomura Asset Strategy Fund",
+        "shares": 515100,
+        "date_reported": "2026-09-30",
+        "pct_held": 0.19,
+        "pct_change": 1.0,
+        "value": 1436356350
       },
       {
         "holder": "LAZARD FUNDS INC-Lazard International Strategic Equity Portfolio",
-        "shares": 515000,
-        "date_reported": "2026-06-30",
-        "pct_held": 0.19,
-        "pct_change": -7.81,
-        "value": 1552210000
+        "shares": 480500,
+        "date_reported": "2026-09-30",
+        "pct_held": 0.18,
+        "pct_change": -6.7,
+        "value": 1339874250
       },
       {
         "holder": "iShares Trust-iShares MSCI EAFE Small-Cap ETF",
-        "shares": 508400,
-        "date_reported": "2026-07-31",
-        "pct_held": 0.19,
-        "pct_change": -8.63,
-        "value": 1532317600
+        "shares": 495600,
+        "date_reported": "2026-10-31",
+        "pct_held": 0.18,
+        "pct_change": 2.74,
+        "value": 1381980600
       },
       {
-        "holder": "Domini Investment Trust-Domini Impact International Equity Fund",
-        "shares": 448500,
-        "date_reported": "2026-07-31",
-        "pct_held": 0.16,
-        "pct_change": 0.0,
-        "value": 1351779000
-      },
-      {
-        "holder": "AQR Funds-AQR Long-Short Equity Fund",
-        "shares": 403200,
-        "date_reported": "2026-06-30",
-        "pct_held": 0.15,
-        "pct_change": 1.26,
-        "value": 1215244800
-      },
-      {
-        "holder": "VANGUARD Intl Eqy. INDEX Fd.S-Vanguard FTSE All-World ex-US Index Fd.",
-        "shares": 302988,
-        "date_reported": "2026-04-30",
-        "pct_held": 0.11,
-        "pct_change": 4.34,
-        "value": 913205832
+        "holder": "DFA INVESTMENT TRUST CO-The Japanese Small Company Series",
+        "shares": 469000,
+        "date_reported": "2026-10-31",
+        "pct_held": 0.17,
+        "pct_change": 80.25,
+        "value": 1307806500
       }
     ]
   }

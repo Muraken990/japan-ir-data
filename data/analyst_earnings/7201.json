@@ -1,39 +1,45 @@
 {
   "success": true,
-  "fetched_at": "2026-10-01T06:39:26.595309",
+  "fetched_at": "2027-01-01T07:33:16.790340",
   "ticker": "7201",
   "ticker_full": "7201.T",
   "company_name": "NISSAN MOTOR CO",
   "analyst_recommendations": {
     "has_data": true,
-    "period": "3",
-    "strong_buy": 1,
+    "period": "2",
+    "strong_buy": 2,
     "buy": 1,
-    "hold": 11,
+    "hold": 10,
     "sell": 2,
     "strong_sell": 2,
     "total_analysts": 17,
     "recommendation_key": "hold",
-    "recommendation_mean": 3.11765
+    "recommendation_mean": 3.125
   },
   "target_prices": {
     "has_data": true,
-    "current": 296.1,
+    "current": 271.3,
     "high": 700.0,
-    "low": 280.0,
-    "mean": 384.11765,
-    "median": 360.0
+    "low": 220.0,
+    "mean": 333.625,
+    "median": 290.0
   },
   "earnings_dates": {
     "has_data": true,
     "next_earnings": {
-      "date": "2026-11-05",
-      "eps_estimate": -32.85,
+      "date": "2027-02-11",
+      "eps_estimate": -17.1,
       "eps_actual": null,
       "surprise_pct": null
     },
     "future_count": 1,
     "past_earnings": [
+      {
+        "date": "2026-11-11",
+        "eps_estimate": 2.64,
+        "eps_actual": -12.44,
+        "surprise_pct": -570.98
+      },
       {
         "date": "2026-08-03",
         "eps_estimate": -11.51,
@@ -57,19 +63,13 @@
         "eps_estimate": -32.85,
         "eps_actual": -30.4,
         "surprise_pct": 7.47
-      },
-      {
-        "date": "2025-07-30",
-        "eps_estimate": -44.09,
-        "eps_actual": -33.15,
-        "surprise_pct": 24.81
       }
     ]
   },
   "shareholders": {
     "has_data": true,
     "insider_pct": 35.84,
-    "institution_pct": 23.2,
+    "institution_pct": 25.89,
     "major_holders": [
       {
         "label": "",
@@ -77,115 +77,107 @@
       },
       {
         "label": "",
-        "value": 23.2
+        "value": 25.89
       },
       {
         "label": "",
-        "value": 36.16
+        "value": 40.35
       },
       {
         "label": "",
-        "value": 235.0
+        "value": 238.0
       }
     ],
     "institutional_holders": [
-      {
-        "holder": "Paradigm Asset Management Company, LLC",
-        "shares": 9500,
-        "date_reported": "2026-06-30",
-        "pct_held": 0.0,
-        "pct_change": 0.0,
-        "value": 2812950
-      },
       {
         "holder": "Pacer Advisors, Inc.",
         "shares": 114365,
         "date_reported": "2026-06-30",
         "pct_held": 0.0,
         "pct_change": 2.04,
-        "value": 33863477
+        "value": 31027223
       }
     ],
     "mutualfund_holders": [
       {
         "holder": "SmallCap World Fund Inc",
         "shares": 45873900,
-        "date_reported": "2026-06-30",
+        "date_reported": "2026-09-30",
         "pct_held": 1.24,
-        "pct_change": 1.0,
-        "value": 13583262069
+        "pct_change": 0.0,
+        "value": 12445588510
       },
       {
         "holder": "VANGUARD STAR FUNDS-Vanguard Total International Stock Index Fund",
-        "shares": 31301290,
-        "date_reported": "2026-04-30",
-        "pct_held": 0.84,
-        "pct_change": 0.04,
-        "value": 9268312160
+        "shares": 31924790,
+        "date_reported": "2026-07-31",
+        "pct_held": 0.86,
+        "pct_change": 1.99,
+        "value": 8661195137
       },
       {
         "holder": "VANGUARD TAX-MANAGED FUNDS-Vanguard Developed Markets Index Fund",
-        "shares": 21218638,
-        "date_reported": "2026-06-30",
+        "shares": 21243438,
+        "date_reported": "2026-09-30",
         "pct_held": 0.57,
-        "pct_change": 2.19,
-        "value": 6282838841
+        "pct_change": 0.12,
+        "value": 5763344470
+      },
+      {
+        "holder": "Goldman Sachs TRT-Goldman Sachs Intl Small Cap Insights Fd.",
+        "shares": 19144600,
+        "date_reported": "2026-10-31",
+        "pct_held": 0.52,
+        "pct_change": 1.0,
+        "value": 5193929746
       },
       {
         "holder": "HARTFORD MUTUAL FUNDS INC/CT-The Hartford International Value Fund",
-        "shares": 17370979,
-        "date_reported": "2026-07-31",
+        "shares": 17600529,
+        "date_reported": "2026-10-31",
         "pct_held": 0.47,
-        "pct_change": 6.59,
-        "value": 5143546987
-      },
-      {
-        "holder": "SCHWAB STRATEGIC TRUST-Schwab Fundamental International Equity ETF",
-        "shares": 15887611,
-        "date_reported": "2026-05-31",
-        "pct_held": 0.43,
-        "pct_change": 6.55,
-        "value": 4704321714
+        "pct_change": 1.32,
+        "value": 4775023302
       },
       {
         "holder": "iShares Trust-iShares Core MSCI EAFE ETF",
-        "shares": 16057500,
-        "date_reported": "2026-07-31",
-        "pct_held": 0.43,
-        "pct_change": 0.41,
-        "value": 4754625848
+        "shares": 16689700,
+        "date_reported": "2026-10-31",
+        "pct_held": 0.45,
+        "pct_change": 0.0,
+        "value": 4527915406
+      },
+      {
+        "holder": "SCHWAB STRATEGIC TRUST-Schwab Fundamental International Equity ETF",
+        "shares": 15432339,
+        "date_reported": "2026-08-31",
+        "pct_held": 0.42,
+        "pct_change": -2.87,
+        "value": 4186793382
       },
       {
         "holder": "iShares, Inc.-iShares MSCI Japan ETF",
-        "shares": 9982700,
-        "date_reported": "2026-08-31",
-        "pct_held": 0.27,
-        "pct_change": 0.44,
-        "value": 2955877530
-      },
-      {
-        "holder": "Fidelity Concord Street Trust-Fidelity International Index Fund",
-        "shares": 8994518,
-        "date_reported": "2026-07-31",
-        "pct_held": 0.24,
-        "pct_change": 0.57,
-        "value": 2663276834
-      },
-      {
-        "holder": "iShares Trust-iShares MSCI EAFE ETF",
-        "shares": 7785500,
-        "date_reported": "2026-08-31",
-        "pct_held": 0.21,
-        "pct_change": 0.0,
-        "value": 2305286597
+        "shares": 10745100,
+        "date_reported": "2026-10-31",
+        "pct_held": 0.29,
+        "pct_change": 3.59,
+        "value": 2915145498
       },
       {
         "holder": "Dimensional ETF Trust-Dimensional International Value ETF",
-        "shares": 7612800,
-        "date_reported": "2026-07-31",
-        "pct_held": 0.2,
-        "pct_change": 6.17,
-        "value": 2254150126
+        "shares": 10192300,
+        "date_reported": "2026-10-31",
+        "pct_held": 0.27,
+        "pct_change": 33.88,
+        "value": 2765170865
+      },
+      {
+        "holder": "Fidelity Concord Street Trust-Fidelity International Index Fund",
+        "shares": 9229418,
+        "date_reported": "2026-10-31",
+        "pct_held": 0.25,
+        "pct_change": 0.37,
+        "value": 2503940990
       }
     ]
   }

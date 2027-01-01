@@ -1,39 +1,45 @@
 {
   "success": true,
-  "fetched_at": "2026-10-01T06:38:16.806419",
+  "fetched_at": "2027-01-01T07:32:09.344574",
   "ticker": "3563",
   "ticker_full": "3563.T",
   "company_name": "FOOD & LIFE COMPANIES LTD",
   "analyst_recommendations": {
     "has_data": true,
-    "period": "2",
+    "period": "3",
     "strong_buy": 5,
-    "buy": 7,
+    "buy": 8,
     "hold": 1,
     "sell": 0,
     "strong_sell": 0,
-    "total_analysts": 13,
-    "recommendation_key": "strong_buy",
-    "recommendation_mean": 1.5
+    "total_analysts": 14,
+    "recommendation_key": "none",
+    "recommendation_mean": null
   },
   "target_prices": {
     "has_data": true,
-    "current": 5089.0,
-    "high": 7500.0,
-    "low": 6100.0,
-    "mean": 6777.143,
-    "median": 6715.0
+    "current": 4923.0,
+    "high": 7900.0,
+    "low": 6300.0,
+    "mean": 7008.4614,
+    "median": 7000.0
   },
   "earnings_dates": {
     "has_data": true,
     "next_earnings": {
-      "date": "2026-11-06",
-      "eps_estimate": 26.37,
+      "date": "2027-02-05",
+      "eps_estimate": 43.38,
       "eps_actual": null,
       "surprise_pct": null
     },
     "future_count": 1,
     "past_earnings": [
+      {
+        "date": "2026-11-05",
+        "eps_estimate": 25.71,
+        "eps_actual": 38.73,
+        "surprise_pct": 50.64
+      },
       {
         "date": "2026-08-06",
         "eps_estimate": 34.21,
@@ -57,19 +63,13 @@
         "eps_estimate": 21.56,
         "eps_actual": 21.49,
         "surprise_pct": -0.35
-      },
-      {
-        "date": "2025-08-05",
-        "eps_estimate": 28.0,
-        "eps_actual": 27.42,
-        "surprise_pct": -2.1
       }
     ]
   },
   "shareholders": {
     "has_data": true,
     "insider_pct": 7.28,
-    "institution_pct": 37.58,
+    "institution_pct": 39.82,
     "major_holders": [
       {
         "label": "",
@@ -77,15 +77,15 @@
       },
       {
         "label": "",
-        "value": 37.58
+        "value": 39.82
       },
       {
         "label": "",
-        "value": 40.53
+        "value": 42.95
       },
       {
         "label": "",
-        "value": 169.0
+        "value": 190.0
       }
     ],
     "institutional_holders": [],

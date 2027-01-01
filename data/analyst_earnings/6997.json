@@ -1,34 +1,40 @@
 {
   "success": true,
-  "fetched_at": "2026-10-01T06:08:03.836591",
+  "fetched_at": "2027-01-01T07:02:16.290450",
   "ticker": "6997",
   "ticker_full": "6997.T",
   "company_name": "NIPPON CHEMI-CON CORP",
   "analyst_recommendations": {
     "has_data": true,
-    "period": "3",
-    "strong_buy": 0,
+    "period": "2",
+    "strong_buy": 1,
     "buy": 0,
-    "hold": 1,
+    "hold": 2,
     "sell": 1,
-    "strong_sell": 1,
-    "total_analysts": 3,
-    "recommendation_key": "hold",
-    "recommendation_mean": 3.25
+    "strong_sell": 0,
+    "total_analysts": 4,
+    "recommendation_key": "none",
+    "recommendation_mean": null
   },
   "target_prices": {
     "has_data": true,
-    "current": 2458.0,
+    "current": 1565.0,
     "high": 3730.0,
-    "low": 2800.0,
-    "mean": 3432.5,
-    "median": 3600.0
+    "low": 1900.0,
+    "mean": 2932.5,
+    "median": 3050.0
   },
   "earnings_dates": {
     "has_data": true,
     "next_earnings": null,
     "future_count": 0,
     "past_earnings": [
+      {
+        "date": "2026-11-09",
+        "eps_estimate": 43.94,
+        "eps_actual": -37.33,
+        "surprise_pct": -184.96
+      },
       {
         "date": "2026-02-08",
         "eps_estimate": 51.1,
@@ -52,31 +58,25 @@
         "eps_estimate": 59.4,
         "eps_actual": -17.46,
         "surprise_pct": -129.39
-      },
-      {
-        "date": "2024-08-06",
-        "eps_estimate": 60.5,
-        "eps_actual": 21.12,
-        "surprise_pct": -65.09
       }
     ]
   },
   "shareholders": {
     "has_data": true,
-    "insider_pct": 13.42,
-    "institution_pct": 41.52,
+    "insider_pct": 4.95,
+    "institution_pct": 33.3,
     "major_holders": [
       {
         "label": "",
-        "value": 13.42
+        "value": 4.95
       },
       {
         "label": "",
-        "value": 41.52
+        "value": 33.3
       },
       {
         "label": "",
-        "value": 47.96
+        "value": 35.04
       },
       {
         "label": "",

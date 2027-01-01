@@ -1,6 +1,6 @@
 {
   "success": true,
-  "fetched_at": "2026-10-01T06:21:19.678926",
+  "fetched_at": "2027-01-01T07:15:24.910738",
   "ticker": "7944",
   "ticker_full": "7944.T",
   "company_name": "ROLAND CORPORATION",
@@ -8,27 +8,33 @@
     "has_data": true,
     "period": "2",
     "strong_buy": 1,
-    "buy": 2,
-    "hold": 0,
+    "buy": 1,
+    "hold": 1,
     "sell": 0,
     "strong_sell": 0,
     "total_analysts": 3,
-    "recommendation_key": "buy",
-    "recommendation_mean": 2.0
+    "recommendation_key": "strong_buy",
+    "recommendation_mean": 1.5
   },
   "target_prices": {
     "has_data": true,
-    "current": 3690.0,
-    "high": 5400.0,
-    "low": 4400.0,
-    "mean": 4933.3335,
-    "median": 5000.0
+    "current": 3950.0,
+    "high": 5000.0,
+    "low": 4900.0,
+    "mean": 4950.0,
+    "median": 4950.0
   },
   "earnings_dates": {
     "has_data": true,
     "next_earnings": null,
     "future_count": 0,
     "past_earnings": [
+      {
+        "date": "2026-11-10",
+        "eps_estimate": 56.79,
+        "eps_actual": 143.72,
+        "surprise_pct": 153.07
+      },
       {
         "date": "2026-08-06",
         "eps_estimate": 73.76,
@@ -52,19 +58,13 @@
         "eps_estimate": 23.36,
         "eps_actual": 58.03,
         "surprise_pct": 148.37
-      },
-      {
-        "date": "2025-05-12",
-        "eps_estimate": 28.93,
-        "eps_actual": 67.65,
-        "surprise_pct": 133.82
       }
     ]
   },
   "shareholders": {
     "has_data": true,
     "insider_pct": 45.17,
-    "institution_pct": 54.61,
+    "institution_pct": 51.36,
     "major_holders": [
       {
         "label": "",
@@ -72,15 +72,15 @@
       },
       {
         "label": "",
-        "value": 54.61
+        "value": 51.36
       },
       {
         "label": "",
-        "value": 99.61
+        "value": 93.68
       },
       {
         "label": "",
-        "value": 78.0
+        "value": 83.0
       }
     ],
     "institutional_holders": [],

@@ -1,39 +1,45 @@
 {
   "success": true,
-  "fetched_at": "2026-10-01T06:36:15.719456",
+  "fetched_at": "2027-01-01T07:30:04.053886",
   "ticker": "7564",
   "ticker_full": "7564.T",
   "company_name": "WORKMAN CO LTD",
   "analyst_recommendations": {
     "has_data": true,
-    "period": "3",
-    "strong_buy": 1,
-    "buy": 3,
-    "hold": 4,
+    "period": "2",
+    "strong_buy": 0,
+    "buy": 1,
+    "hold": 6,
     "sell": 1,
     "strong_sell": 1,
-    "total_analysts": 10,
+    "total_analysts": 9,
     "recommendation_key": "hold",
-    "recommendation_mean": 2.6
+    "recommendation_mean": 3.33333
   },
   "target_prices": {
     "has_data": true,
-    "current": 5490.0,
-    "high": 9200.0,
-    "low": 5500.0,
-    "mean": 7096.0,
-    "median": 6600.0
+    "current": 5110.0,
+    "high": 6400.0,
+    "low": 5300.0,
+    "mean": 5783.3335,
+    "median": 5800.0
   },
   "earnings_dates": {
     "has_data": true,
     "next_earnings": {
-      "date": "2026-11-09",
-      "eps_estimate": 50.43,
+      "date": "2027-02-08",
+      "eps_estimate": 85.78,
       "eps_actual": null,
       "surprise_pct": null
     },
     "future_count": 1,
     "past_earnings": [
+      {
+        "date": "2026-11-09",
+        "eps_estimate": 46.75,
+        "eps_actual": 53.99,
+        "surprise_pct": 15.49
+      },
       {
         "date": "2026-08-03",
         "eps_estimate": 87.0,
@@ -57,19 +63,13 @@
         "eps_estimate": 40.27,
         "eps_actual": 41.78,
         "surprise_pct": 3.74
-      },
-      {
-        "date": "2025-08-04",
-        "eps_estimate": 67.31,
-        "eps_actual": 71.28,
-        "surprise_pct": 5.9
       }
     ]
   },
   "shareholders": {
     "has_data": true,
     "insider_pct": 76.32,
-    "institution_pct": 5.96,
+    "institution_pct": 8.13,
     "major_holders": [
       {
         "label": "",
@@ -77,11 +77,11 @@
       },
       {
         "label": "",
-        "value": 5.96
+        "value": 8.13
       },
       {
         "label": "",
-        "value": 25.17
+        "value": 34.33
       },
       {
         "label": "",
@@ -91,84 +91,84 @@
     "institutional_holders": [],
     "mutualfund_holders": [
       {
+        "holder": "Goldman Sachs TRT-Goldman Sachs Intl Small Cap Insights Fd.",
+        "shares": 325000,
+        "date_reported": "2026-10-31",
+        "pct_held": 0.4,
+        "pct_change": 1.0,
+        "value": 1660750000
+      },
+      {
         "holder": "VANGUARD STAR FUNDS-Vanguard Total International Stock Index Fund",
-        "shares": 303880,
-        "date_reported": "2026-04-30",
+        "shares": 299680,
+        "date_reported": "2026-07-31",
         "pct_held": 0.37,
-        "pct_change": 0.0,
-        "value": 1668301200
+        "pct_change": -1.38,
+        "value": 1531364800
       },
       {
         "holder": "VANGUARD TAX-MANAGED FUNDS-Vanguard Developed Markets Index Fund",
-        "shares": 203500,
-        "date_reported": "2026-06-30",
+        "shares": 203000,
+        "date_reported": "2026-09-30",
         "pct_held": 0.25,
-        "pct_change": 2.31,
-        "value": 1117215000
+        "pct_change": -0.25,
+        "value": 1037330000
       },
       {
         "holder": "iShares Trust-iShares Core MSCI EAFE ETF",
         "shares": 151000,
-        "date_reported": "2026-07-31",
+        "date_reported": "2026-10-31",
         "pct_held": 0.18,
         "pct_change": 0.0,
-        "value": 828990000
+        "value": 771610000
       },
       {
-        "holder": "Old Westbury Funds Inc-Old Westbury Small & Mid Cap Strategies Fund",
-        "shares": 75320,
-        "date_reported": "2026-07-31",
-        "pct_held": 0.09,
-        "pct_change": 11.06,
-        "value": 413506800
+        "holder": "DFA INVESTMENT TRUST CO-The Japanese Small Company Series",
+        "shares": 80966,
+        "date_reported": "2026-10-31",
+        "pct_held": 0.1,
+        "pct_change": 3.12,
+        "value": 413736260
       },
       {
         "holder": "iShares Trust-iShares MSCI EAFE Small-Cap ETF",
-        "shares": 63200,
-        "date_reported": "2026-07-31",
+        "shares": 62100,
+        "date_reported": "2026-10-31",
         "pct_held": 0.08,
-        "pct_change": -11.24,
-        "value": 346968000
-      },
-      {
-        "holder": "VANGUARD Intl Eqy. INDEX Fd.S-Vanguard FTSE All-World ex-US Index Fd.",
-        "shares": 46121,
-        "date_reported": "2026-04-30",
-        "pct_held": 0.06,
-        "pct_change": 0.0,
-        "value": 253204290
+        "pct_change": 2.14,
+        "value": 317331000
       },
       {
         "holder": "SCHWAB STRATEGIC TRUST-Schwab International Equity ETF",
-        "shares": 47943,
-        "date_reported": "2026-05-31",
+        "shares": 48847,
+        "date_reported": "2026-08-31",
         "pct_held": 0.06,
-        "pct_change": 2.9,
-        "value": 263207070
+        "pct_change": 1.89,
+        "value": 249608170
       },
       {
-        "holder": "SEI INSTITUTIONAL INVESTMENTS TRUST-SIIT World Equity EX-US Fund",
-        "shares": 45300,
-        "date_reported": "2026-06-30",
+        "holder": "VANGUARD Intl Eqy. INDEX Fd.S-Vanguard FTSE All-World ex-US Index Fd.",
+        "shares": 50621,
+        "date_reported": "2026-10-31",
         "pct_held": 0.06,
-        "pct_change": 0.0,
-        "value": 248697000
+        "pct_change": 4.76,
+        "value": 258673310
+      },
+      {
+        "holder": "Dimensional ETF Trust-Dimensional International Small Cap ETF",
+        "shares": 45200,
+        "date_reported": "2026-10-31",
+        "pct_held": 0.06,
+        "pct_change": 85.25,
+        "value": 230972000
       },
       {
         "holder": "DFA INVESTMENT DIMENSIONS GROUP INC-Intl Core Eqy. 2 PORT.",
-        "shares": 52400,
-        "date_reported": "2026-07-31",
-        "pct_held": 0.06,
-        "pct_change": 0.0,
-        "value": 287676000
-      },
-      {
-        "holder": "-Lazard International Dynamic Equity ETF",
-        "shares": 30000,
-        "date_reported": "2026-06-30",
+        "shares": 30800,
+        "date_reported": "2026-10-31",
         "pct_held": 0.04,
-        "pct_change": -47.83,
-        "value": 164700000
+        "pct_change": -41.22,
+        "value": 157388000
       }
     ]
   }

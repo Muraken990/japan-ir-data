@@ -1,39 +1,45 @@
 {
   "success": true,
-  "fetched_at": "2026-10-01T06:41:23.797271",
+  "fetched_at": "2027-01-01T07:35:11.448694",
   "ticker": "8750",
   "ticker_full": "8750.T",
   "company_name": "DAIICHI LIFE GROUP INC",
   "analyst_recommendations": {
     "has_data": true,
-    "period": "3",
+    "period": "2",
     "strong_buy": 1,
     "buy": 4,
     "hold": 5,
     "sell": 0,
     "strong_sell": 1,
     "total_analysts": 11,
-    "recommendation_key": "none",
-    "recommendation_mean": null
+    "recommendation_key": "buy",
+    "recommendation_mean": 2.4
   },
   "target_prices": {
     "has_data": true,
-    "current": 1827.0,
-    "high": 2200.0,
+    "current": 1833.0,
+    "high": 2300.0,
     "low": 1550.0,
-    "mean": 1996.0,
-    "median": 1995.0
+    "mean": 2020.0,
+    "median": 1970.0
   },
   "earnings_dates": {
     "has_data": true,
     "next_earnings": {
-      "date": "2026-11-13",
-      "eps_estimate": null,
+      "date": "2027-02-12",
+      "eps_estimate": 31.89,
       "eps_actual": null,
       "surprise_pct": null
     },
     "future_count": 1,
     "past_earnings": [
+      {
+        "date": "2026-11-12",
+        "eps_estimate": 34.15,
+        "eps_actual": 34.35,
+        "surprise_pct": 0.59
+      },
       {
         "date": "2026-08-06",
         "eps_estimate": 27.78,
@@ -57,135 +63,121 @@
         "eps_estimate": 17.61,
         "eps_actual": 15.51,
         "surprise_pct": -11.92
-      },
-      {
-        "date": "2023-11-13",
-        "eps_estimate": 17.17,
-        "eps_actual": 22.92,
-        "surprise_pct": 33.42
       }
     ]
   },
   "shareholders": {
     "has_data": true,
-    "insider_pct": 6.27,
-    "institution_pct": 55.07,
+    "insider_pct": 5.57,
+    "institution_pct": 55.52,
     "major_holders": [
       {
         "label": "",
-        "value": 6.27
+        "value": 5.57
       },
       {
         "label": "",
-        "value": 55.07
+        "value": 55.52
       },
       {
         "label": "",
-        "value": 58.75
+        "value": 58.8
       },
       {
         "label": "",
-        "value": 388.0
+        "value": 399.0
       }
     ],
     "institutional_holders": [
-      {
-        "holder": "Paradigm Asset Management Company, LLC",
-        "shares": 9600,
-        "date_reported": "2026-06-30",
-        "pct_held": 0.0,
-        "pct_change": 0.0,
-        "value": 17539200
-      },
       {
         "holder": "Pacer Advisors, Inc.",
         "shares": 28661,
         "date_reported": "2026-06-30",
         "pct_held": 0.0,
         "pct_change": -3.99,
-        "value": 52363647
+        "value": 52535613
       }
     ],
     "mutualfund_holders": [
       {
         "holder": "VANGUARD STAR FUNDS-Vanguard Total International Stock Index Fund",
-        "shares": 50535308,
-        "date_reported": "2026-04-30",
-        "pct_held": 5.11,
-        "pct_change": 0.02,
-        "value": 92328007716
+        "shares": 50743808,
+        "date_reported": "2026-07-31",
+        "pct_held": 5.13,
+        "pct_change": 0.41,
+        "value": 93013400064
       },
       {
         "holder": "VANGUARD TAX-MANAGED FUNDS-Vanguard Developed Markets Index Fund",
-        "shares": 33660400,
-        "date_reported": "2026-06-30",
+        "shares": 33633500,
+        "date_reported": "2026-09-30",
         "pct_held": 3.4,
-        "pct_change": 0.71,
-        "value": 61497550800
+        "pct_change": -0.08,
+        "value": 61650205500
       },
       {
         "holder": "iShares Trust-iShares Core MSCI EAFE ETF",
-        "shares": 25265400,
-        "date_reported": "2026-07-31",
-        "pct_held": 2.55,
-        "pct_change": 0.38,
-        "value": 46159885800
+        "shares": 25960700,
+        "date_reported": "2026-10-31",
+        "pct_held": 2.62,
+        "pct_change": 0.24,
+        "value": 47585963100
       },
       {
         "holder": "iShares, Inc.-iShares MSCI Japan ETF",
-        "shares": 14815400,
-        "date_reported": "2026-08-31",
-        "pct_held": 1.5,
-        "pct_change": 0.38,
-        "value": 27067735800
+        "shares": 15785500,
+        "date_reported": "2026-10-31",
+        "pct_held": 1.59,
+        "pct_change": 3.07,
+        "value": 28934821500
       },
       {
         "holder": "Fidelity Concord Street Trust-Fidelity International Index Fund",
-        "shares": 13377682,
-        "date_reported": "2026-07-31",
-        "pct_held": 1.35,
-        "pct_change": 0.96,
-        "value": 24441025014
-      },
-      {
-        "holder": "iShares Trust-iShares MSCI EAFE ETF",
-        "shares": 12264508,
-        "date_reported": "2026-08-31",
-        "pct_held": 1.24,
-        "pct_change": 1.26,
-        "value": 22407256116
+        "shares": 13693482,
+        "date_reported": "2026-10-31",
+        "pct_held": 1.38,
+        "pct_change": 0.45,
+        "value": 25100152506
       },
       {
         "holder": "J.P. Morgan Exchange-Traded Fund Trust-JPMorgan BetaBuilders Japan ETF",
-        "shares": 11901200,
-        "date_reported": "2026-07-31",
-        "pct_held": 1.2,
-        "pct_change": 1.12,
-        "value": 21743492400
+        "shares": 12440700,
+        "date_reported": "2026-10-31",
+        "pct_held": 1.26,
+        "pct_change": 4.53,
+        "value": 22803803100
+      },
+      {
+        "holder": "iShares Trust-iShares MSCI EAFE ETF",
+        "shares": 12317508,
+        "date_reported": "2026-10-31",
+        "pct_held": 1.24,
+        "pct_change": 0.43,
+        "value": 22577992164
       },
       {
         "holder": "JANUS INVESTMENT FUND-Janus Henderson Overseas Fund",
-        "shares": 10595200,
-        "date_reported": "2026-06-30",
-        "pct_held": 1.07,
-        "pct_change": -1.93,
-        "value": 19357430400
+        "shares": 10426900,
+        "date_reported": "2026-09-30",
+        "pct_held": 1.05,
+        "pct_change": -1.59,
+        "value": 19112507700
       },
       {
         "holder": "iShares Trust-iShares MSCI EAFE Value ETF",
-        "shares": 9651400,
-        "date_reported": "2026-08-31",
+        "shares": 9602500,
+        "date_reported": "2026-10-31",
         "pct_held": 0.97,
-        "pct_change": 7.98,
-        "value": 17633107800
+        "pct_change": -1.06,
+        "value": 17601382500
       },
       {
-        "holder": "Columbia Funds Series Trust-Columbia Overseas Value Fund",
-        "shares": 8000700,
-        "date_reported": "2026-05-31",
-        "pct_held": 0.81,
-        "pct_change": 4.48,
-        "value": 14617278900
+        "holder": "VANGUARD Intl Eqy. INDEX Fd.S-Vanguard FTSE All-World ex-US Index Fd.",
+        "shares": 8263100,
+        "date_reported": "2026-10-31",
+        "pct_held": 0.83,
+        "pct_change": 0.67,
+        "value": 15146262300
       }
     ]
   }

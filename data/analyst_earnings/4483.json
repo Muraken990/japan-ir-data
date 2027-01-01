@@ -1,39 +1,45 @@
 {
   "success": true,
-  "fetched_at": "2026-10-01T06:31:01.006645",
+  "fetched_at": "2027-01-01T07:24:58.377980",
   "ticker": "4483",
   "ticker_full": "4483.T",
   "company_name": "JMDC INC",
   "analyst_recommendations": {
     "has_data": true,
-    "period": "3",
+    "period": "2",
     "strong_buy": 3,
-    "buy": 7,
-    "hold": 1,
+    "buy": 8,
+    "hold": 0,
     "sell": 0,
     "strong_sell": 0,
     "total_analysts": 11,
-    "recommendation_key": "none",
-    "recommendation_mean": null
+    "recommendation_key": "strong_buy",
+    "recommendation_mean": 1.33333
   },
   "target_prices": {
     "has_data": true,
-    "current": 3710.0,
-    "high": 5550.0,
-    "low": 3500.0,
-    "mean": 4392.0,
-    "median": 4250.0
+    "current": 3535.0,
+    "high": 5000.0,
+    "low": 3800.0,
+    "mean": 4385.0,
+    "median": 4400.0
   },
   "earnings_dates": {
     "has_data": true,
     "next_earnings": {
-      "date": "2026-11-05",
-      "eps_estimate": 24.88,
+      "date": "2027-02-04",
+      "eps_estimate": 35.91,
       "eps_actual": null,
       "surprise_pct": null
     },
     "future_count": 1,
     "past_earnings": [
+      {
+        "date": "2026-11-04",
+        "eps_estimate": 27.23,
+        "eps_actual": 27.82,
+        "surprise_pct": 2.15
+      },
       {
         "date": "2026-08-04",
         "eps_estimate": 8.1,
@@ -57,35 +63,29 @@
         "eps_estimate": 24.88,
         "eps_actual": 21.56,
         "surprise_pct": -13.34
-      },
-      {
-        "date": "2025-08-06",
-        "eps_estimate": 12.61,
-        "eps_actual": 14.79,
-        "surprise_pct": 17.31
       }
     ]
   },
   "shareholders": {
     "has_data": true,
-    "insider_pct": 60.35,
-    "institution_pct": 18.13,
+    "insider_pct": 60.34,
+    "institution_pct": 18.84,
     "major_holders": [
       {
         "label": "",
-        "value": 60.35
+        "value": 60.34
       },
       {
         "label": "",
-        "value": 18.13
+        "value": 18.84
       },
       {
         "label": "",
-        "value": 45.73
+        "value": 47.51
       },
       {
         "label": "",
-        "value": 86.0
+        "value": 82.0
       }
     ],
     "institutional_holders": [],

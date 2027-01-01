@@ -1,6 +1,6 @@
 {
   "success": true,
-  "fetched_at": "2026-10-01T06:33:20.951731",
+  "fetched_at": "2027-01-01T07:27:13.896046",
   "ticker": "4666",
   "ticker_full": "4666.T",
   "company_name": "PARK 24 CO LTD",
@@ -13,27 +13,33 @@
     "sell": 0,
     "strong_sell": 0,
     "total_analysts": 5,
-    "recommendation_key": "none",
-    "recommendation_mean": null
+    "recommendation_key": "buy",
+    "recommendation_mean": 1.75
   },
   "target_prices": {
     "has_data": true,
-    "current": 1852.5,
-    "high": 2900.0,
-    "low": 2540.0,
-    "mean": 2768.0,
-    "median": 2800.0
+    "current": 1847.0,
+    "high": 2600.0,
+    "low": 1980.0,
+    "mean": 2330.0,
+    "median": 2370.0
   },
   "earnings_dates": {
     "has_data": true,
     "next_earnings": {
-      "date": "2026-12-15",
-      "eps_estimate": 43.82,
+      "date": "2027-02-26",
+      "eps_estimate": null,
       "eps_actual": null,
       "surprise_pct": null
     },
     "future_count": 1,
     "past_earnings": [
+      {
+        "date": "2026-12-14",
+        "eps_estimate": 9.1,
+        "eps_actual": -13.99,
+        "surprise_pct": -253.71
+      },
       {
         "date": "2026-08-30",
         "eps_estimate": 35.72,
@@ -57,19 +63,13 @@
         "eps_estimate": 23.06,
         "eps_actual": 34.93,
         "surprise_pct": 51.5
-      },
-      {
-        "date": "2025-09-15",
-        "eps_estimate": 31.2,
-        "eps_actual": 29.15,
-        "surprise_pct": -6.57
       }
     ]
   },
   "shareholders": {
     "has_data": true,
     "insider_pct": 22.58,
-    "institution_pct": 45.55,
+    "institution_pct": 40.61,
     "major_holders": [
       {
         "label": "",
@@ -77,98 +77,98 @@
       },
       {
         "label": "",
-        "value": 45.55
+        "value": 40.61
       },
       {
         "label": "",
-        "value": 58.83
+        "value": 52.46
       },
       {
         "label": "",
-        "value": 125.0
+        "value": 120.0
       }
     ],
     "institutional_holders": [],
     "mutualfund_holders": [
       {
         "holder": "MFS Series Trust V-MFS International New Discovery Fund",
-        "shares": 2202300,
-        "date_reported": "2026-06-30",
-        "pct_held": 1.29,
-        "pct_change": 13.74,
-        "value": 4079760750
+        "shares": 2082300,
+        "date_reported": "2026-09-30",
+        "pct_held": 1.22,
+        "pct_change": -5.45,
+        "value": 3846008100
       },
       {
         "holder": "VANGUARD STAR FUNDS-Vanguard Total International Stock Index Fund",
-        "shares": 1858929,
-        "date_reported": "2026-04-30",
+        "shares": 1869229,
+        "date_reported": "2026-07-31",
         "pct_held": 1.09,
-        "pct_change": 0.57,
-        "value": 3443665972
-      },
-      {
-        "holder": "VANGUARD TAX-MANAGED FUNDS-Vanguard Developed Markets Index Fund",
-        "shares": 1280742,
-        "date_reported": "2026-06-30",
-        "pct_held": 0.75,
-        "pct_change": 1.7,
-        "value": 2372574555
+        "pct_change": 0.55,
+        "value": 3452465963
       },
       {
         "holder": "Fidelity Investment Trust-Fidelity Series International Small Cap Fund",
-        "shares": 1192200,
-        "date_reported": "2026-07-31",
-        "pct_held": 0.7,
-        "pct_change": 32.87,
-        "value": 2208550500
+        "shares": 1480000,
+        "date_reported": "2026-10-31",
+        "pct_held": 0.87,
+        "pct_change": -2.83,
+        "value": 2733560000
       },
       {
-        "holder": "T. ROWE PRICE Intl Fd.S, INC.-T. Rowe Price Intl Discovery Fd.",
-        "shares": 1108700,
-        "date_reported": "2026-07-31",
-        "pct_held": 0.65,
-        "pct_change": -2.6,
-        "value": 2053866750
-      },
-      {
-        "holder": "iShares Trust-iShares Core MSCI EAFE ETF",
-        "shares": 985500,
-        "date_reported": "2026-07-31",
-        "pct_held": 0.58,
-        "pct_change": 0.34,
-        "value": 1825638750
+        "holder": "VANGUARD TAX-MANAGED FUNDS-Vanguard Developed Markets Index Fund",
+        "shares": 1282142,
+        "date_reported": "2026-09-30",
+        "pct_held": 0.75,
+        "pct_change": 0.11,
+        "value": 2368116274
       },
       {
         "holder": "Fidelity Investment TRT-Fidelity Intl Small Cap Opportunities Fd.",
-        "shares": 677370,
-        "date_reported": "2026-07-31",
-        "pct_held": 0.4,
-        "pct_change": 35.8,
-        "value": 1254827925
+        "shares": 1003070,
+        "date_reported": "2026-10-31",
+        "pct_held": 0.59,
+        "pct_change": -2.86,
+        "value": 1852670290
+      },
+      {
+        "holder": "iShares Trust-iShares Core MSCI EAFE ETF",
+        "shares": 1001200,
+        "date_reported": "2026-10-31",
+        "pct_held": 0.59,
+        "pct_change": 0.0,
+        "value": 1849216400
+      },
+      {
+        "holder": "American Century ETF Trust-Avantis International Small Cap Value ETF",
+        "shares": 828800,
+        "date_reported": "2026-11-30",
+        "pct_held": 0.48,
+        "pct_change": 42.33,
+        "value": 1530793600
       },
       {
         "holder": "DFA INVESTMENT TRUST CO-The Japanese Small Company Series",
-        "shares": 660672,
-        "date_reported": "2026-07-31",
-        "pct_held": 0.39,
-        "pct_change": 0.0,
-        "value": 1223894880
+        "shares": 702472,
+        "date_reported": "2026-10-31",
+        "pct_held": 0.41,
+        "pct_change": 6.33,
+        "value": 1297465784
       },
       {
         "holder": "iShares Trust-iShares MSCI EAFE Small-Cap ETF",
-        "shares": 465400,
-        "date_reported": "2026-07-31",
-        "pct_held": 0.27,
-        "pct_change": -9.35,
-        "value": 862153500
+        "shares": 494600,
+        "date_reported": "2026-10-31",
+        "pct_held": 0.29,
+        "pct_change": 3.8,
+        "value": 913526200
       },
       {
-        "holder": "JNL Series Trust-JNL Multi-Manager International Small Cap Fund",
-        "shares": 323700,
-        "date_reported": "2026-06-30",
-        "pct_held": 0.19,
-        "pct_change": 1.0,
-        "value": 599654250
+        "holder": "VANGUARD Intl Eqy. INDEX Fd.S-Vanguard FTSE All-World ex-US Index Fd.",
+        "shares": 310689,
+        "date_reported": "2026-10-31",
+        "pct_held": 0.18,
+        "pct_change": 1.94,
+        "value": 573842583
       }
     ]
   }

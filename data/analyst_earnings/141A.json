@@ -1,34 +1,40 @@
 {
   "success": true,
-  "fetched_at": "2026-10-01T06:33:13.190340",
+  "fetched_at": "2027-01-01T07:27:06.251106",
   "ticker": "141A",
   "ticker_full": "141A.T",
   "company_name": "TRIAL HOLDINGS INC",
   "analyst_recommendations": {
     "has_data": true,
-    "period": "3",
-    "strong_buy": 3,
+    "period": "2",
+    "strong_buy": 4,
     "buy": 4,
     "hold": 1,
     "sell": 0,
     "strong_sell": 0,
-    "total_analysts": 8,
-    "recommendation_key": "buy",
-    "recommendation_mean": 1.625
+    "total_analysts": 9,
+    "recommendation_key": "strong_buy",
+    "recommendation_mean": 1.5
   },
   "target_prices": {
     "has_data": true,
-    "current": 3805.0,
-    "high": 5500.0,
-    "low": 3700.0,
-    "mean": 4822.222,
-    "median": 5000.0
+    "current": 3690.0,
+    "high": 6350.0,
+    "low": 4800.0,
+    "mean": 5306.25,
+    "median": 5200.0
   },
   "earnings_dates": {
     "has_data": true,
     "next_earnings": null,
     "future_count": 0,
     "past_earnings": [
+      {
+        "date": "2026-11-11",
+        "eps_estimate": 15.52,
+        "eps_actual": 33.64,
+        "surprise_pct": 116.75
+      },
       {
         "date": "2026-08-12",
         "eps_estimate": -3.74,
@@ -51,24 +57,24 @@
   },
   "shareholders": {
     "has_data": true,
-    "insider_pct": 67.77,
-    "institution_pct": 3.34,
+    "insider_pct": 64.3,
+    "institution_pct": 7.52,
     "major_holders": [
       {
         "label": "",
-        "value": 67.77
+        "value": 64.3
       },
       {
         "label": "",
-        "value": 3.34
+        "value": 7.52
       },
       {
         "label": "",
-        "value": 10.35
+        "value": 21.06
       },
       {
         "label": "",
-        "value": 50.0
+        "value": 60.0
       }
     ],
     "institutional_holders": [],

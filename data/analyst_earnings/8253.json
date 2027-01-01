@@ -1,39 +1,45 @@
 {
   "success": true,
-  "fetched_at": "2026-10-01T06:37:25.838176",
+  "fetched_at": "2027-01-01T07:31:12.361905",
   "ticker": "8253",
   "ticker_full": "8253.T",
   "company_name": "CREDIT SAISON CO",
   "analyst_recommendations": {
     "has_data": true,
-    "period": "3",
-    "strong_buy": 3,
+    "period": "2",
+    "strong_buy": 2,
     "buy": 3,
-    "hold": 2,
+    "hold": 3,
     "sell": 0,
     "strong_sell": 0,
     "total_analysts": 8,
-    "recommendation_key": "none",
-    "recommendation_mean": null
+    "recommendation_key": "buy",
+    "recommendation_mean": 1.85714
   },
   "target_prices": {
     "has_data": true,
-    "current": 4499.0,
-    "high": 5800.0,
+    "current": 4959.0,
+    "high": 6300.0,
     "low": 4600.0,
-    "mean": 5451.25,
-    "median": 5650.0
+    "mean": 5571.4287,
+    "median": 5800.0
   },
   "earnings_dates": {
     "has_data": true,
     "next_earnings": {
-      "date": "2026-11-13",
-      "eps_estimate": 123.35,
+      "date": "2027-02-12",
+      "eps_estimate": 99.78,
       "eps_actual": null,
       "surprise_pct": null
     },
     "future_count": 1,
     "past_earnings": [
+      {
+        "date": "2026-11-12",
+        "eps_estimate": 135.39,
+        "eps_actual": 159.6,
+        "surprise_pct": 17.88
+      },
       {
         "date": "2026-08-12",
         "eps_estimate": 156.61,
@@ -57,118 +63,112 @@
         "eps_estimate": 123.35,
         "eps_actual": 77.81,
         "surprise_pct": -36.92
-      },
-      {
-        "date": "2024-02-13",
-        "eps_estimate": 69.3,
-        "eps_actual": 110.44,
-        "surprise_pct": 59.36
       }
     ]
   },
   "shareholders": {
     "has_data": true,
-    "insider_pct": 7.13,
-    "institution_pct": 54.07,
+    "insider_pct": 3.5,
+    "institution_pct": 58.47,
     "major_holders": [
       {
         "label": "",
-        "value": 7.13
+        "value": 3.5
       },
       {
         "label": "",
-        "value": 54.07
+        "value": 58.47
       },
       {
         "label": "",
-        "value": 58.22
+        "value": 60.6
       },
       {
         "label": "",
-        "value": 148.0
+        "value": 162.0
       }
     ],
     "institutional_holders": [],
     "mutualfund_holders": [
       {
         "holder": "VANGUARD STAR FUNDS-Vanguard Total International Stock Index Fund",
-        "shares": 1661985,
-        "date_reported": "2026-04-30",
-        "pct_held": 1.03,
-        "pct_change": 4.48,
-        "value": 7477270515
-      },
-      {
-        "holder": "VANGUARD TAX-MANAGED FUNDS-Vanguard Developed Markets Index Fund",
-        "shares": 1141353,
-        "date_reported": "2026-06-30",
-        "pct_held": 0.71,
-        "pct_change": 3.28,
-        "value": 5134947147
-      },
-      {
-        "holder": "Victory Portfolios-Victory Trivalent International Small-Cap Fund",
-        "shares": 969000,
-        "date_reported": "2026-06-30",
-        "pct_held": 0.6,
-        "pct_change": 0.0,
-        "value": 4359531000
-      },
-      {
-        "holder": "Goldman Sachs TRT-Goldman Sachs Intl Small Cap Insights Fd.",
-        "shares": 968000,
+        "shares": 1667585,
         "date_reported": "2026-07-31",
-        "pct_held": 0.6,
-        "pct_change": 19.94,
-        "value": 4355032000
-      },
-      {
-        "holder": "iShares Trust-iShares Core MSCI EAFE ETF",
-        "shares": 938100,
-        "date_reported": "2026-07-31",
-        "pct_held": 0.58,
-        "pct_change": 0.35,
-        "value": 4220511900
-      },
-      {
-        "holder": "DFA INVESTMENT DIMENSIONS GROUP INC-Intl Core Eqy. 2 PORT.",
-        "shares": 591900,
-        "date_reported": "2026-07-31",
-        "pct_held": 0.37,
-        "pct_change": 0.0,
-        "value": 2662958100
-      },
-      {
-        "holder": "AB Sustbl Intl THEMATIC Fd. INC-AB Sustbl Intl Thematic Fd., Inc",
-        "shares": 554200,
-        "date_reported": "2026-07-31",
-        "pct_held": 0.34,
-        "pct_change": -2.24,
-        "value": 2493345800
+        "pct_held": 1.04,
+        "pct_change": 0.34,
+        "value": 8269554015
       },
       {
         "holder": "American Century ETF Trust-Avantis International Small Cap Value ETF",
-        "shares": 534800,
-        "date_reported": "2026-08-31",
-        "pct_held": 0.33,
-        "pct_change": -1.55,
-        "value": 2406065200
+        "shares": 1209700,
+        "date_reported": "2026-11-30",
+        "pct_held": 0.75,
+        "pct_change": 5.04,
+        "value": 5998902300
       },
       {
-        "holder": "DFA INVESTMENT TRUST CO-The DFA International Value Series",
-        "shares": 502392,
-        "date_reported": "2026-07-31",
-        "pct_held": 0.31,
+        "holder": "VANGUARD TAX-MANAGED FUNDS-Vanguard Developed Markets Index Fund",
+        "shares": 1143653,
+        "date_reported": "2026-09-30",
+        "pct_held": 0.71,
+        "pct_change": 0.2,
+        "value": 5671375227
+      },
+      {
+        "holder": "Victory Portfolios-Victory Trivalent International Small-Cap Fund",
+        "shares": 1012800,
+        "date_reported": "2026-09-30",
+        "pct_held": 0.63,
+        "pct_change": 4.52,
+        "value": 5022475200
+      },
+      {
+        "holder": "iShares Trust-iShares Core MSCI EAFE ETF",
+        "shares": 953800,
+        "date_reported": "2026-10-31",
+        "pct_held": 0.59,
         "pct_change": 0.0,
-        "value": 2260261608
+        "value": 4729894200
+      },
+      {
+        "holder": "Goldman Sachs TRT-Goldman Sachs Intl Small Cap Insights Fd.",
+        "shares": 752700,
+        "date_reported": "2026-10-31",
+        "pct_held": 0.47,
+        "pct_change": -22.24,
+        "value": 3732639300
       },
       {
         "holder": "iShares Trust-iShares MSCI EAFE Small-Cap ETF",
-        "shares": 439200,
-        "date_reported": "2026-07-31",
+        "shares": 433000,
+        "date_reported": "2026-10-31",
         "pct_held": 0.27,
-        "pct_change": -9.18,
-        "value": 1975960800
+        "pct_change": 1.83,
+        "value": 2147247000
+      },
+      {
+        "holder": "Fidelity Salem Street TRT-Fidelity SAI Intl Value Index Fd.",
+        "shares": 424300,
+        "date_reported": "2026-10-31",
+        "pct_held": 0.26,
+        "pct_change": -4.54,
+        "value": 2104103700
+      },
+      {
+        "holder": "American Century ETF Trust-Avantis International Equity ETF",
+        "shares": 416600,
+        "date_reported": "2026-11-30",
+        "pct_held": 0.26,
+        "pct_change": 0.0,
+        "value": 2065919400
+      },
+      {
+        "holder": "JPMorgan Trust I-JPMorgan Developed International Value Fund",
+        "shares": 338600,
+        "date_reported": "2026-10-31",
+        "pct_held": 0.21,
+        "pct_change": 0.0,
+        "value": 1679117400
       }
     ]
   }

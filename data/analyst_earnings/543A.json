@@ -1,34 +1,45 @@
 {
   "success": true,
-  "fetched_at": "2026-10-01T05:25:52.142648",
+  "fetched_at": "2027-01-01T06:19:22.638891",
   "ticker": "543A",
   "ticker_full": "543A.T",
   "company_name": "ARCHION CORPORATION",
   "analyst_recommendations": {
     "has_data": true,
-    "period": "3",
+    "period": "2",
     "strong_buy": 0,
     "buy": 2,
-    "hold": 3,
-    "sell": 1,
+    "hold": 7,
+    "sell": 0,
     "strong_sell": 0,
-    "total_analysts": 6,
-    "recommendation_key": "buy",
-    "recommendation_mean": 2.42857
+    "total_analysts": 9,
+    "recommendation_key": "hold",
+    "recommendation_mean": 2.55556
   },
   "target_prices": {
     "has_data": true,
-    "current": 288.0,
+    "current": 299.0,
     "high": 420.0,
-    "low": 260.0,
-    "mean": 328.57144,
+    "low": 290.0,
+    "mean": 324.44443,
     "median": 300.0
   },
   "earnings_dates": {
     "has_data": true,
-    "next_earnings": null,
-    "future_count": 0,
+    "next_earnings": {
+      "date": "2027-02-09",
+      "eps_estimate": 25.75,
+      "eps_actual": null,
+      "surprise_pct": null
+    },
+    "future_count": 1,
     "past_earnings": [
+      {
+        "date": "2026-11-10",
+        "eps_estimate": 5.78,
+        "eps_actual": 6.89,
+        "surprise_pct": 19.2
+      },
       {
         "date": "2026-08-12",
         "eps_estimate": 13.6,
@@ -52,19 +63,13 @@
         "eps_estimate": 10.19,
         "eps_actual": 15.59,
         "surprise_pct": 53.01
-      },
-      {
-        "date": "2025-07-30",
-        "eps_estimate": 8.47,
-        "eps_actual": 23.61,
-        "surprise_pct": 178.71
       }
     ]
   },
   "shareholders": {
     "has_data": true,
     "insider_pct": 50.01,
-    "institution_pct": 8.48,
+    "institution_pct": 16.19,
     "major_holders": [
       {
         "label": "",
@@ -72,15 +77,15 @@
       },
       {
         "label": "",
-        "value": 8.48
+        "value": 16.19
       },
       {
         "label": "",
-        "value": 16.97
+        "value": 32.39
       },
       {
         "label": "",
-        "value": 82.0
+        "value": 113.0
       }
     ],
     "institutional_holders": [],
@@ -91,7 +96,7 @@
         "date_reported": "2026-04-30",
         "pct_held": 0.18,
         "pct_change": 10.39,
-        "value": 1324541376
+        "value": 1375131498
       },
       {
         "holder": "VANGUARD STAR FUNDS-Vanguard Total International Stock Index Fund",
@@ -99,7 +104,7 @@
         "date_reported": "2026-04-30",
         "pct_held": 0.16,
         "pct_change": -0.61,
-        "value": 1162533888
+        "value": 1206936224
       },
       {
         "holder": "VANGUARD TAX-MANAGED FUNDS-Vanguard Developed Markets Index Fund",
@@ -107,7 +112,7 @@
         "date_reported": "2026-03-31",
         "pct_held": 0.1,
         "pct_change": -0.24,
-        "value": 762626016
+        "value": 791754093
       },
       {
         "holder": "iShares Trust-iShares Core MSCI EAFE ETF",
@@ -115,7 +120,7 @@
         "date_reported": "2026-05-31",
         "pct_held": 0.1,
         "pct_change": -69.58,
-        "value": 723686400
+        "value": 751327200
       },
       {
         "holder": "iShares Trust-iShares Core MSCI Total International Stock ETF",
@@ -123,7 +128,7 @@
         "date_reported": "2026-04-30",
         "pct_held": 0.06,
         "pct_change": 2.29,
-        "value": 441792000
+        "value": 458666000
       },
       {
         "holder": "JNL Series Trust-JNL Multi-Manager International Small Cap Fund",
@@ -131,7 +136,7 @@
         "date_reported": "2026-03-31",
         "pct_held": 0.06,
         "pct_change": 1.0,
-        "value": 425088000
+        "value": 441324000
       },
       {
         "holder": "SCHWAB STRATEGIC TRT-Schwab Fd.amental Intl Small Eqy. ETF",
@@ -139,7 +144,7 @@
         "date_reported": "2026-02-28",
         "pct_held": 0.05,
         "pct_change": 43.22,
-        "value": 373322592
+        "value": 387581441
       },
       {
         "holder": "DFA INVESTMENT DIMENSIONS GROUP INC-Intl Core Eqy. 2 PORT.",
@@ -147,7 +152,7 @@
         "date_reported": "2026-04-30",
         "pct_held": 0.05,
         "pct_change": 9.06,
-        "value": 366505632
+        "value": 380504111
       },
       {
         "holder": "Dimensional ETF Trust-Dimensional International Small Cap ETF",
@@ -155,7 +160,7 @@
         "date_reported": "2026-04-30",
         "pct_held": 0.05,
         "pct_change": 6.62,
-        "value": 361123200
+        "value": 374916100
       },
       {
         "holder": "iShares Trust-iShares MSCI EAFE Small-Cap ETF",
@@ -163,7 +168,7 @@
         "date_reported": "2026-05-31",
         "pct_held": 0.05,
         "pct_change": -70.52,
-        "value": 391104000
+        "value": 406042000
       }
     ]
   }

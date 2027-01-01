@@ -1,16 +1,16 @@
 {
   "success": true,
-  "fetched_at": "2026-10-01T06:16:10.731769",
+  "fetched_at": "2027-01-01T07:10:21.718672",
   "ticker": "5949",
   "ticker_full": "5949.T",
   "company_name": "UNIPRES CORP",
   "analyst_recommendations": {
     "has_data": true,
-    "period": "2",
+    "period": "1",
     "strong_buy": 0,
     "buy": 0,
-    "hold": 1,
-    "sell": 1,
+    "hold": 0,
+    "sell": 2,
     "strong_sell": 0,
     "total_analysts": 2,
     "recommendation_key": "none",
@@ -18,17 +18,23 @@
   },
   "target_prices": {
     "has_data": true,
-    "current": 1301.0,
-    "high": 1000.0,
-    "low": 1000.0,
-    "mean": 1000.0,
-    "median": 1000.0
+    "current": 1292.0,
+    "high": 980.0,
+    "low": 970.0,
+    "mean": 975.0,
+    "median": 975.0
   },
   "earnings_dates": {
     "has_data": true,
     "next_earnings": null,
     "future_count": 0,
     "past_earnings": [
+      {
+        "date": "2026-11-11",
+        "eps_estimate": 4.62,
+        "eps_actual": -17.06,
+        "surprise_pct": -469.26
+      },
       {
         "date": "2026-02-11",
         "eps_estimate": -38.39,
@@ -52,35 +58,29 @@
         "eps_estimate": -402.45,
         "eps_actual": -475.06,
         "surprise_pct": -18.04
-      },
-      {
-        "date": "2025-02-12",
-        "eps_estimate": 17.03,
-        "eps_actual": -19.59,
-        "surprise_pct": -215.03
       }
     ]
   },
   "shareholders": {
     "has_data": true,
-    "insider_pct": 27.3,
-    "institution_pct": 20.0,
+    "insider_pct": 27.28,
+    "institution_pct": 19.2,
     "major_holders": [
       {
         "label": "",
-        "value": 27.3
+        "value": 27.28
       },
       {
         "label": "",
-        "value": 20.0
+        "value": 19.2
       },
       {
         "label": "",
-        "value": 27.51
+        "value": 26.4
       },
       {
         "label": "",
-        "value": 46.0
+        "value": 47.0
       }
     ],
     "institutional_holders": [],

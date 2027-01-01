@@ -1,24 +1,23 @@
 {
   "success": true,
-  "fetched_at": "2026-10-01T05:51:09.765386",
+  "fetched_at": "2027-01-01T06:45:22.178456",
   "ticker": "441A",
   "ticker_full": "441A.T",
   "company_name": "NE INC",
   "analyst_recommendations": {
     "has_data": true,
-    "period": "0",
-    "strong_buy": 0,
-    "buy": 0,
-    "hold": 0,
-    "sell": 0,
-    "strong_sell": 0,
-    "total_analysts": 0,
     "recommendation_key": "none",
-    "recommendation_mean": null
+    "recommendation_mean": null,
+    "total_analysts": null,
+    "strong_buy": null,
+    "buy": null,
+    "hold": null,
+    "sell": null,
+    "strong_sell": null
   },
   "target_prices": {
     "has_data": true,
-    "current": 268.0,
+    "current": 233.0,
     "high": null,
     "low": null,
     "mean": null,
@@ -29,27 +28,60 @@
   },
   "shareholders": {
     "has_data": true,
-    "insider_pct": 51.11,
-    "institution_pct": 21.6,
+    "insider_pct": 51.1,
+    "institution_pct": 16.46,
     "major_holders": [
       {
         "label": "",
-        "value": 51.11
+        "value": 51.1
       },
       {
         "label": "",
-        "value": 21.6
+        "value": 16.46
       },
       {
         "label": "",
-        "value": 44.19
+        "value": 33.66
       },
       {
         "label": "",
-        "value": 26.0
+        "value": 28.0
       }
     ],
     "institutional_holders": [],
-    "mutualfund_holders": []
+    "mutualfund_holders": [
+      {
+        "holder": "Fidelity Puritan Trust-Fidelity Low-Priced Stock Fund",
+        "shares": 1176448,
+        "date_reported": "2026-07-31",
+        "pct_held": 3.55,
+        "pct_change": 0.0,
+        "value": 274112384
+      },
+      {
+        "holder": "Fidelity Puritan Trust-Fidelity Low-Priced Stock K6 Fund",
+        "shares": 198892,
+        "date_reported": "2026-07-31",
+        "pct_held": 0.6,
+        "pct_change": 0.0,
+        "value": 46341836
+      },
+      {
+        "holder": "AMG Funds III-AMG GW&K International Small Cap Fund",
+        "shares": 183016,
+        "date_reported": "2026-05-31",
+        "pct_held": 0.55,
+        "pct_change": 2.12,
+        "value": 42642728
+      },
+      {
+        "holder": "iShares Trust-iShares International Small-Cap Equity Factor ETF",
+        "shares": 58200,
+        "date_reported": "2026-08-31",
+        "pct_held": 0.18,
+        "pct_change": 0.0,
+        "value": 13560600
+      }
+    ]
   }
 }

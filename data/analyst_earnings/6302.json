@@ -1,6 +1,6 @@
 {
   "success": true,
-  "fetched_at": "2026-10-01T06:35:28.066882",
+  "fetched_at": "2027-01-01T07:29:16.632058",
   "ticker": "6302",
   "ticker_full": "6302.T",
   "company_name": "SUMITOMO HEAVY INDUSTRIES",
@@ -9,31 +9,37 @@
     "period": "2",
     "strong_buy": 0,
     "buy": 1,
-    "hold": 3,
+    "hold": 2,
     "sell": 0,
     "strong_sell": 0,
-    "total_analysts": 4,
-    "recommendation_key": "none",
-    "recommendation_mean": null
+    "total_analysts": 3,
+    "recommendation_key": "hold",
+    "recommendation_mean": 3.0
   },
   "target_prices": {
     "has_data": true,
-    "current": 6127.0,
-    "high": 7100.0,
+    "current": 5711.0,
+    "high": 6000.0,
     "low": 6000.0,
-    "mean": 6533.3335,
-    "median": 6500.0
+    "mean": 6000.0,
+    "median": 6000.0
   },
   "earnings_dates": {
     "has_data": true,
     "next_earnings": {
-      "date": "2026-10-30",
-      "eps_estimate": 76.5,
+      "date": "2027-02-09",
+      "eps_estimate": 98.2,
       "eps_actual": null,
       "surprise_pct": null
     },
     "future_count": 1,
     "past_earnings": [
+      {
+        "date": "2026-10-29",
+        "eps_estimate": 76.5,
+        "eps_actual": 55.01,
+        "surprise_pct": -28.09
+      },
       {
         "date": "2026-08-03",
         "eps_estimate": 66.6,
@@ -57,19 +63,13 @@
         "eps_estimate": 54.9,
         "eps_actual": 62.41,
         "surprise_pct": 13.68
-      },
-      {
-        "date": "2025-02-14",
-        "eps_estimate": 111.3,
-        "eps_actual": -136.69,
-        "surprise_pct": -222.81
       }
     ]
   },
   "shareholders": {
     "has_data": true,
     "insider_pct": 6.65,
-    "institution_pct": 56.05,
+    "institution_pct": 55.06,
     "major_holders": [
       {
         "label": "",
@@ -77,15 +77,15 @@
       },
       {
         "label": "",
-        "value": 56.05
+        "value": 55.06
       },
       {
         "label": "",
-        "value": 60.04
+        "value": 58.98
       },
       {
         "label": "",
-        "value": 166.0
+        "value": 181.0
       }
     ],
     "institutional_holders": [],

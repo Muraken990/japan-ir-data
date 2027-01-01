@@ -1,39 +1,45 @@
 {
   "success": true,
-  "fetched_at": "2026-10-01T06:39:21.131700",
+  "fetched_at": "2027-01-01T07:33:11.540072",
   "ticker": "6586",
   "ticker_full": "6586.T",
   "company_name": "MAKITA CORP",
   "analyst_recommendations": {
     "has_data": true,
-    "period": "3",
-    "strong_buy": 2,
-    "buy": 6,
-    "hold": 4,
+    "period": "2",
+    "strong_buy": 3,
+    "buy": 4,
+    "hold": 5,
     "sell": 1,
     "strong_sell": 0,
     "total_analysts": 13,
-    "recommendation_key": "buy",
-    "recommendation_mean": 2.30769
+    "recommendation_key": "hold",
+    "recommendation_mean": 2.58333
   },
   "target_prices": {
     "has_data": true,
-    "current": 5364.0,
-    "high": 8100.0,
-    "low": 5300.0,
-    "mean": 6464.615,
-    "median": 6350.0
+    "current": 5323.0,
+    "high": 7200.0,
+    "low": 5000.0,
+    "mean": 6109.091,
+    "median": 5900.0
   },
   "earnings_dates": {
     "has_data": true,
     "next_earnings": {
-      "date": "2026-10-30",
-      "eps_estimate": 81.5,
+      "date": "2027-01-29",
+      "eps_estimate": 73.84,
       "eps_actual": null,
       "surprise_pct": null
     },
     "future_count": 1,
     "past_earnings": [
+      {
+        "date": "2026-10-29",
+        "eps_estimate": 81.5,
+        "eps_actual": 97.23,
+        "surprise_pct": 19.3
+      },
       {
         "date": "2026-07-29",
         "eps_estimate": 79.8,
@@ -57,35 +63,29 @@
         "eps_estimate": 68.84,
         "eps_actual": 73.73,
         "surprise_pct": 7.1
-      },
-      {
-        "date": "2025-07-30",
-        "eps_estimate": 52.67,
-        "eps_actual": 72.07,
-        "surprise_pct": 36.84
       }
     ]
   },
   "shareholders": {
     "has_data": true,
-    "insider_pct": 7.88,
-    "institution_pct": 44.35,
+    "insider_pct": 8.0,
+    "institution_pct": 44.61,
     "major_holders": [
       {
         "label": "",
-        "value": 7.88
+        "value": 8.0
       },
       {
         "label": "",
-        "value": 44.35
+        "value": 44.61
       },
       {
         "label": "",
-        "value": 48.15
+        "value": 48.49
       },
       {
         "label": "",
-        "value": 287.0
+        "value": 292.0
       }
     ],
     "institutional_holders": [
@@ -95,89 +95,89 @@
         "date_reported": "2026-03-31",
         "pct_held": 0.0,
         "pct_change": 0.0,
-        "value": 32178
+        "value": 31938
       }
     ],
     "mutualfund_holders": [
       {
         "holder": "VANGUARD STAR FUNDS-Vanguard Total International Stock Index Fund",
-        "shares": 3546035,
-        "date_reported": "2026-04-30",
-        "pct_held": 1.27,
-        "pct_change": -0.4,
-        "value": 19017385705
+        "shares": 3510635,
+        "date_reported": "2026-07-31",
+        "pct_held": 1.25,
+        "pct_change": -1.0,
+        "value": 18687110105
       },
       {
         "holder": "VANGUARD TAX-MANAGED FUNDS-Vanguard Developed Markets Index Fund",
-        "shares": 2302637,
-        "date_reported": "2026-06-30",
+        "shares": 2295037,
+        "date_reported": "2026-09-30",
         "pct_held": 0.82,
-        "pct_change": -2.01,
-        "value": 12349042231
+        "pct_change": -0.33,
+        "value": 12216481951
       },
       {
         "holder": "iShares Trust-iShares Core MSCI EAFE ETF",
-        "shares": 1614600,
-        "date_reported": "2026-07-31",
-        "pct_held": 0.58,
-        "pct_change": 0.41,
-        "value": 8659099800
-      },
-      {
-        "holder": "Fidelity Covington Trust-Fidelity Enhanced International ETF",
-        "shares": 1341559,
-        "date_reported": "2026-08-31",
-        "pct_held": 0.48,
-        "pct_change": 2.19,
-        "value": 7194780917
-      },
-      {
-        "holder": "Datum One Series Trust-BRANDES INTERNATIONAL EQUITY FUND",
-        "shares": 993000,
-        "date_reported": "2026-06-30",
-        "pct_held": 0.35,
+        "shares": 1646000,
+        "date_reported": "2026-10-31",
+        "pct_held": 0.59,
         "pct_change": 0.0,
-        "value": 5325459000
+        "value": 8761658000
+      },
+      {
+        "holder": "Fidelity Commonwealth Trust II-Fidelity Enhanced International ETF",
+        "shares": 1263681,
+        "date_reported": "2026-10-31",
+        "pct_held": 0.45,
+        "pct_change": -0.68,
+        "value": 6726573963
       },
       {
         "holder": "iShares, Inc.-iShares MSCI Japan ETF",
-        "shares": 938200,
-        "date_reported": "2026-08-31",
-        "pct_held": 0.34,
-        "pct_change": 0.39,
-        "value": 5031566600
+        "shares": 1001300,
+        "date_reported": "2026-10-31",
+        "pct_held": 0.36,
+        "pct_change": 3.03,
+        "value": 5329919900
+      },
+      {
+        "holder": "Brandes Investment Trust-BRANDES INTERNATIONAL EQUITY FUND",
+        "shares": 993000,
+        "date_reported": "2026-09-30",
+        "pct_held": 0.35,
+        "pct_change": 0.0,
+        "value": 5285739000
       },
       {
         "holder": "Fidelity Concord Street Trust-Fidelity International Index Fund",
-        "shares": 843777,
-        "date_reported": "2026-07-31",
-        "pct_held": 0.3,
-        "pct_change": 0.97,
-        "value": 4525176051
+        "shares": 863077,
+        "date_reported": "2026-10-31",
+        "pct_held": 0.31,
+        "pct_change": 0.4,
+        "value": 4594158871
       },
       {
         "holder": "iShares Trust-iShares MSCI EAFE ETF",
-        "shares": 776200,
-        "date_reported": "2026-08-31",
+        "shares": 779700,
+        "date_reported": "2026-10-31",
         "pct_held": 0.28,
-        "pct_change": 0.0,
-        "value": 4162760600
+        "pct_change": 0.45,
+        "value": 4150343100
       },
       {
         "holder": "J.P. Morgan Exchange-Traded Fund Trust-JPMorgan BetaBuilders Japan ETF",
-        "shares": 750100,
-        "date_reported": "2026-07-31",
-        "pct_held": 0.27,
-        "pct_change": -4.7,
-        "value": 4022786300
+        "shares": 785200,
+        "date_reported": "2026-10-31",
+        "pct_held": 0.28,
+        "pct_change": 4.68,
+        "value": 4179619600
       },
       {
         "holder": "iShares Trust-iShares MSCI EAFE Value ETF",
-        "shares": 613900,
-        "date_reported": "2026-08-31",
+        "shares": 606900,
+        "date_reported": "2026-10-31",
         "pct_held": 0.22,
-        "pct_change": 8.67,
-        "value": 3292345700
+        "pct_change": -1.14,
+        "value": 3230528700
       }
     ]
   }

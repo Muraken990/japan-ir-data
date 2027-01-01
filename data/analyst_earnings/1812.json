@@ -1,39 +1,45 @@
 {
   "success": true,
-  "fetched_at": "2026-10-01T06:40:23.002844",
+  "fetched_at": "2027-01-01T07:34:11.422116",
   "ticker": "1812",
   "ticker_full": "1812.T",
   "company_name": "KAJIMA CORP",
   "analyst_recommendations": {
     "has_data": true,
-    "period": "2",
-    "strong_buy": 2,
-    "buy": 5,
+    "period": "3",
+    "strong_buy": 3,
+    "buy": 4,
     "hold": 0,
     "sell": 0,
     "strong_sell": 0,
     "total_analysts": 7,
-    "recommendation_key": "none",
-    "recommendation_mean": null
+    "recommendation_key": "strong_buy",
+    "recommendation_mean": 1.5
   },
   "target_prices": {
     "has_data": true,
-    "current": 4912.0,
-    "high": 9200.0,
-    "low": 5400.0,
-    "mean": 7007.143,
-    "median": 7000.0
+    "current": 5072.0,
+    "high": 8400.0,
+    "low": 5900.0,
+    "mean": 6693.75,
+    "median": 6550.0
   },
   "earnings_dates": {
     "has_data": true,
     "next_earnings": {
-      "date": "2026-11-11",
-      "eps_estimate": 63.88,
+      "date": "2027-02-09",
+      "eps_estimate": 73.36,
       "eps_actual": null,
       "surprise_pct": null
     },
     "future_count": 1,
     "past_earnings": [
+      {
+        "date": "2026-11-10",
+        "eps_estimate": 89.01,
+        "eps_actual": 87.76,
+        "surprise_pct": -1.4
+      },
       {
         "date": "2026-08-04",
         "eps_estimate": 84.88,
@@ -57,35 +63,29 @@
         "eps_estimate": 63.88,
         "eps_actual": 108.83,
         "surprise_pct": 70.37
-      },
-      {
-        "date": "2025-08-05",
-        "eps_estimate": 52.29,
-        "eps_actual": 56.46,
-        "surprise_pct": 7.97
       }
     ]
   },
   "shareholders": {
     "has_data": true,
-    "insider_pct": 12.32,
-    "institution_pct": 43.53,
+    "insider_pct": 11.11,
+    "institution_pct": 41.79,
     "major_holders": [
       {
         "label": "",
-        "value": 12.32
+        "value": 11.11
       },
       {
         "label": "",
-        "value": 43.53
+        "value": 41.79
       },
       {
         "label": "",
-        "value": 49.65
+        "value": 47.02
       },
       {
         "label": "",
-        "value": 328.0
+        "value": 312.0
       }
     ],
     "institutional_holders": [
@@ -95,89 +95,89 @@
         "date_reported": "2026-06-30",
         "pct_held": 0.0,
         "pct_change": -4.73,
-        "value": 16926752
+        "value": 17478112
       }
     ],
     "mutualfund_holders": [
       {
         "holder": "VANGUARD STAR FUNDS-Vanguard Total International Stock Index Fund",
-        "shares": 6064104,
-        "date_reported": "2026-04-30",
-        "pct_held": 1.25,
-        "pct_change": -0.48,
-        "value": 29786878848
+        "shares": 6124204,
+        "date_reported": "2026-07-31",
+        "pct_held": 1.27,
+        "pct_change": 0.99,
+        "value": 31061962688
       },
       {
         "holder": "VANGUARD TAX-MANAGED FUNDS-Vanguard Developed Markets Index Fund",
-        "shares": 4072569,
-        "date_reported": "2026-06-30",
-        "pct_held": 0.84,
-        "pct_change": 1.55,
-        "value": 20004458928
+        "shares": 4004969,
+        "date_reported": "2026-09-30",
+        "pct_held": 0.83,
+        "pct_change": -1.66,
+        "value": 20313202768
       },
       {
         "holder": "iShares Trust-iShares Core MSCI EAFE ETF",
-        "shares": 3023900,
-        "date_reported": "2026-07-31",
+        "shares": 3054800,
+        "date_reported": "2026-10-31",
         "pct_held": 0.63,
-        "pct_change": 0.33,
-        "value": 14853396800
+        "pct_change": 0.0,
+        "value": 15493945600
       },
       {
         "holder": "iShares, Inc.-iShares MSCI Japan ETF",
-        "shares": 1698800,
-        "date_reported": "2026-08-31",
-        "pct_held": 0.35,
-        "pct_change": 0.39,
-        "value": 8344505600
+        "shares": 1809900,
+        "date_reported": "2026-10-31",
+        "pct_held": 0.37,
+        "pct_change": 3.07,
+        "value": 9179812800
+      },
+      {
+        "holder": "Fidelity Concord Street Trust-Fidelity International Index Fund",
+        "shares": 1576573,
+        "date_reported": "2026-10-31",
+        "pct_held": 0.33,
+        "pct_change": 0.38,
+        "value": 7996378256
       },
       {
         "holder": "J.P. Morgan Exchange-Traded Fund Trust-JPMorgan BetaBuilders Japan ETF",
-        "shares": 1486300,
-        "date_reported": "2026-07-31",
-        "pct_held": 0.31,
-        "pct_change": 2.43,
-        "value": 7300705600
+        "shares": 1555200,
+        "date_reported": "2026-10-31",
+        "pct_held": 0.32,
+        "pct_change": 4.64,
+        "value": 7887974400
       },
       {
         "holder": "iShares Trust-iShares MSCI EAFE ETF",
-        "shares": 1463600,
-        "date_reported": "2026-08-31",
+        "shares": 1470600,
+        "date_reported": "2026-10-31",
         "pct_held": 0.3,
-        "pct_change": 0.0,
-        "value": 7189203200
+        "pct_change": 0.48,
+        "value": 7458883200
       },
       {
-        "holder": "Perpetual Americas Funds Trust-JOHCM International Select Fund",
-        "shares": 1302867,
-        "date_reported": "2026-06-30",
+        "holder": "Fidelity Salem Street TRT-Fidelity SAI Intl Value Index Fd.",
+        "shares": 1282900,
+        "date_reported": "2026-10-31",
         "pct_held": 0.27,
-        "pct_change": 0.0,
-        "value": 6399682704
+        "pct_change": 1.0,
+        "value": 6506868800
       },
       {
-        "holder": "AQR Funds-AQR Long-Short Equity Fund",
-        "shares": 1027000,
-        "date_reported": "2026-06-30",
-        "pct_held": 0.21,
-        "pct_change": 1.91,
-        "value": 5044624000
+        "holder": "J.P. Morgan Exch-Trd Fd. TRT-JPMorgan Intl Research Enhanced Eqy. ETF",
+        "shares": 1309900,
+        "date_reported": "2026-10-31",
+        "pct_held": 0.27,
+        "pct_change": 1.41,
+        "value": 6643812800
       },
       {
         "holder": "VANGUARD Intl Eqy. INDEX Fd.S-Vanguard FTSE All-World ex-US Index Fd.",
-        "shares": 959487,
-        "date_reported": "2026-04-30",
+        "shares": 982987,
+        "date_reported": "2026-10-31",
         "pct_held": 0.2,
-        "pct_change": 4.07,
-        "value": 4713000144
-      },
-      {
-        "holder": "SCHWAB STRATEGIC TRUST-Schwab International Equity ETF",
-        "shares": 935611,
-        "date_reported": "2026-05-31",
-        "pct_held": 0.19,
-        "pct_change": 7.1,
-        "value": 4595721232
+        "pct_change": -1.28,
+        "value": 4985710064
       }
     ]
   }

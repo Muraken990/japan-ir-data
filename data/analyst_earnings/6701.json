@@ -1,39 +1,45 @@
 {
   "success": true,
-  "fetched_at": "2026-10-01T06:41:25.510293",
+  "fetched_at": "2027-01-01T07:35:13.010539",
   "ticker": "6701",
   "ticker_full": "6701.T",
   "company_name": "NEC CORP",
   "analyst_recommendations": {
     "has_data": true,
-    "period": "3",
+    "period": "2",
     "strong_buy": 4,
     "buy": 8,
-    "hold": 0,
+    "hold": 1,
     "sell": 0,
     "strong_sell": 0,
-    "total_analysts": 12,
-    "recommendation_key": "strong_buy",
-    "recommendation_mean": 1.46154
+    "total_analysts": 13,
+    "recommendation_key": "buy",
+    "recommendation_mean": 1.69231
   },
   "target_prices": {
     "has_data": true,
-    "current": 4800.0,
+    "current": 6198.0,
     "high": 8000.0,
-    "low": 5150.0,
-    "mean": 6273.077,
+    "low": 4150.0,
+    "mean": 6280.769,
     "median": 6000.0
   },
   "earnings_dates": {
     "has_data": true,
     "next_earnings": {
-      "date": "2026-10-28",
-      "eps_estimate": 42.97,
+      "date": "2027-01-28",
+      "eps_estimate": 53.93,
       "eps_actual": null,
       "surprise_pct": null
     },
     "future_count": 1,
     "past_earnings": [
+      {
+        "date": "2026-10-28",
+        "eps_estimate": 42.97,
+        "eps_actual": 50.31,
+        "surprise_pct": 17.09
+      },
       {
         "date": "2026-07-29",
         "eps_estimate": 18.74,
@@ -57,19 +63,13 @@
         "eps_estimate": 33.35,
         "eps_actual": 40.16,
         "surprise_pct": 20.41
-      },
-      {
-        "date": "2025-07-29",
-        "eps_estimate": 5.59,
-        "eps_actual": 14.49,
-        "surprise_pct": 159.41
       }
     ]
   },
   "shareholders": {
     "has_data": true,
     "insider_pct": 4.96,
-    "institution_pct": 55.27,
+    "institution_pct": 58.33,
     "major_holders": [
       {
         "label": "",
@@ -77,15 +77,15 @@
       },
       {
         "label": "",
-        "value": 55.27
+        "value": 58.33
       },
       {
         "label": "",
-        "value": 58.16
+        "value": 61.38
       },
       {
         "label": "",
-        "value": 436.0
+        "value": 438.0
       }
     ],
     "institutional_holders": [],

@@ -1,39 +1,45 @@
 {
   "success": true,
-  "fetched_at": "2026-10-01T06:34:20.844683",
+  "fetched_at": "2027-01-01T07:28:11.856052",
   "ticker": "8366",
   "ticker_full": "8366.T",
   "company_name": "SHIGA BANK",
   "analyst_recommendations": {
     "has_data": true,
-    "period": "2",
+    "period": "0",
     "strong_buy": 0,
     "buy": 0,
-    "hold": 1,
+    "hold": 2,
     "sell": 0,
-    "strong_sell": 1,
+    "strong_sell": 0,
     "total_analysts": 2,
-    "recommendation_key": "hold",
-    "recommendation_mean": 3.0
+    "recommendation_key": "none",
+    "recommendation_mean": null
   },
   "target_prices": {
     "has_data": true,
-    "current": 3045.0,
+    "current": 1821.0,
     "high": 3250.0,
-    "low": 1224.0,
-    "mean": 2237.0,
-    "median": 2237.0
+    "low": 3250.0,
+    "mean": 3250.0,
+    "median": 3250.0
   },
   "earnings_dates": {
     "has_data": true,
     "next_earnings": {
-      "date": "2026-11-13",
-      "eps_estimate": 32.81,
+      "date": "2027-01-28",
+      "eps_estimate": 38.0,
       "eps_actual": null,
       "surprise_pct": null
     },
     "future_count": 1,
     "past_earnings": [
+      {
+        "date": "2026-11-12",
+        "eps_estimate": 32.81,
+        "eps_actual": 22.89,
+        "surprise_pct": -30.23
+      },
       {
         "date": "2026-07-29",
         "eps_estimate": 37.81,
@@ -57,35 +63,29 @@
         "eps_estimate": 4.26,
         "eps_actual": 9.9,
         "surprise_pct": 132.56
-      },
-      {
-        "date": "2012-05-13",
-        "eps_estimate": 4.11,
-        "eps_actual": 11.08,
-        "surprise_pct": 169.32
       }
     ]
   },
   "shareholders": {
     "has_data": true,
-    "insider_pct": 10.51,
-    "institution_pct": 35.91,
+    "insider_pct": 11.17,
+    "institution_pct": 40.1,
     "major_holders": [
       {
         "label": "",
-        "value": 10.51
+        "value": 11.17
       },
       {
         "label": "",
-        "value": 35.91
+        "value": 40.1
       },
       {
         "label": "",
-        "value": 40.13
+        "value": 45.15
       },
       {
         "label": "",
-        "value": 84.0
+        "value": 94.0
       }
     ],
     "institutional_holders": [],
@@ -96,7 +96,7 @@
         "date_reported": "2024-07-31",
         "pct_held": 1.07,
         "pct_change": -12.04,
-        "value": 1733006940
+        "value": 1036389372
       },
       {
         "holder": "Vanguard Tax Managed Fund-Vanguard Developed Markets Index Fund",
@@ -104,7 +104,7 @@
         "date_reported": "2024-06-30",
         "pct_held": 0.66,
         "pct_change": -6.7,
-        "value": 1073091495
+        "value": 641740431
       },
       {
         "holder": "DFA International Small Cap Value Portfolio",
@@ -112,7 +112,7 @@
         "date_reported": "2024-07-31",
         "pct_held": 0.53,
         "pct_change": 0.97,
-        "value": 856863000
+        "value": 512429400
       },
       {
         "holder": "DFA Japanese Small Company Series",
@@ -120,7 +120,7 @@
         "date_reported": "2024-07-31",
         "pct_held": 0.48,
         "pct_change": 0.0,
-        "value": 777997500
+        "value": 465265500
       },
       {
         "holder": "iShares Core MSCI EAFE ETF",
@@ -128,7 +128,7 @@
         "date_reported": "2024-09-30",
         "pct_held": 0.41,
         "pct_change": 0.0,
-        "value": 668986500
+        "value": 400073700
       },
       {
         "holder": "DFA International Core Equity Portfolio",
@@ -136,7 +136,7 @@
         "date_reported": "2024-07-31",
         "pct_held": 0.37,
         "pct_change": -1.11,
-        "value": 594493620
+        "value": 355524756
       },
       {
         "holder": "Vanguard Intl Equity Index Fds-FTSE All World ex U.S.Small Cap Index",
@@ -144,7 +144,7 @@
         "date_reported": "2024-07-31",
         "pct_held": 0.27,
         "pct_change": -4.28,
-        "value": 429040500
+        "value": 256578900
       },
       {
         "holder": "Nationwide International Small Cap Fd",
@@ -152,7 +152,7 @@
         "date_reported": "2024-07-31",
         "pct_held": 0.25,
         "pct_change": -17.16,
-        "value": 401331000
+        "value": 240007800
       },
       {
         "holder": "Vanguard Whitehall Funds-International Explorer Fund",
@@ -160,7 +160,7 @@
         "date_reported": "2024-07-31",
         "pct_held": 0.21,
         "pct_change": -15.81,
-        "value": 340431000
+        "value": 203587800
       },
       {
         "holder": "iShares MSCI EAFE Small Cap ETF",
@@ -168,7 +168,7 @@
         "date_reported": "2024-09-30",
         "pct_held": 0.21,
         "pct_change": 2.06,
-        "value": 331905000
+        "value": 198489000
       }
     ]
   }

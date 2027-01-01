@@ -1,39 +1,45 @@
 {
   "success": true,
-  "fetched_at": "2026-10-01T06:38:24.055273",
+  "fetched_at": "2027-01-01T07:32:15.556398",
   "ticker": "6920",
   "ticker_full": "6920.T",
   "company_name": "LASERTEC CORP",
   "analyst_recommendations": {
     "has_data": true,
-    "period": "3",
-    "strong_buy": 0,
-    "buy": 7,
-    "hold": 7,
+    "period": "2",
+    "strong_buy": 1,
+    "buy": 8,
+    "hold": 6,
     "sell": 2,
     "strong_sell": 0,
-    "total_analysts": 16,
+    "total_analysts": 17,
     "recommendation_key": "buy",
-    "recommendation_mean": 2.23529
+    "recommendation_mean": 2.0
   },
   "target_prices": {
     "has_data": true,
-    "current": 45830.0,
-    "high": 70000.0,
-    "low": 25000.0,
-    "mean": 48650.0,
-    "median": 48900.0
+    "current": 37700.0,
+    "high": 57000.0,
+    "low": 34000.0,
+    "mean": 48964.285,
+    "median": 51000.0
   },
   "earnings_dates": {
     "has_data": true,
     "next_earnings": {
-      "date": "2026-10-30",
-      "eps_estimate": 229.91,
+      "date": "2027-01-29",
+      "eps_estimate": 332.07,
       "eps_actual": null,
       "surprise_pct": null
     },
     "future_count": 1,
     "past_earnings": [
+      {
+        "date": "2026-10-29",
+        "eps_estimate": 229.84,
+        "eps_actual": 119.72,
+        "surprise_pct": -47.91
+      },
       {
         "date": "2026-08-05",
         "eps_estimate": 277.56,
@@ -57,135 +63,121 @@
         "eps_estimate": 160.2,
         "eps_actual": 211.46,
         "surprise_pct": 32.0
-      },
-      {
-        "date": "2025-08-06",
-        "eps_estimate": 250.49,
-        "eps_actual": 354.34,
-        "surprise_pct": 41.46
       }
     ]
   },
   "shareholders": {
     "has_data": true,
-    "insider_pct": 12.0,
-    "institution_pct": 57.65,
+    "insider_pct": 9.04,
+    "institution_pct": 56.28,
     "major_holders": [
       {
         "label": "",
-        "value": 12.0
+        "value": 9.04
       },
       {
         "label": "",
-        "value": 57.65
+        "value": 56.28
       },
       {
         "label": "",
-        "value": 65.51
+        "value": 61.87
       },
       {
         "label": "",
-        "value": 369.0
+        "value": 384.0
       }
     ],
     "institutional_holders": [
       {
         "holder": "Stanley-Laman Group, Ltd.",
-        "shares": 400,
-        "date_reported": "2026-06-30",
+        "shares": 1900,
+        "date_reported": "2026-09-30",
         "pct_held": 0.0,
-        "pct_change": 0.0,
-        "value": 18332000
-      },
-      {
-        "holder": "Pacer Advisors, Inc.",
-        "shares": 1062,
-        "date_reported": "2026-06-30",
-        "pct_held": 0.0,
-        "pct_change": -10.0,
-        "value": 48671460
+        "pct_change": 3.75,
+        "value": 71630000
       }
     ],
     "mutualfund_holders": [
       {
         "holder": "VANGUARD WORLD FUND-Vanguard International Growth Fund",
-        "shares": 1261400,
-        "date_reported": "2026-05-31",
-        "pct_held": 1.34,
-        "pct_change": 3.77,
-        "value": 57809962000
+        "shares": 1195000,
+        "date_reported": "2026-08-31",
+        "pct_held": 1.27,
+        "pct_change": -5.26,
+        "value": 45051500000
       },
       {
         "holder": "VANGUARD STAR FUNDS-Vanguard Total International Stock Index Fund",
-        "shares": 1132217,
-        "date_reported": "2026-04-30",
-        "pct_held": 1.2,
-        "pct_change": 0.14,
-        "value": 51889505110
+        "shares": 1124317,
+        "date_reported": "2026-07-31",
+        "pct_held": 1.19,
+        "pct_change": -0.7,
+        "value": 42386750900
       },
       {
         "holder": "Fidelity Investment Trust-Fidelity Series International Growth Fund",
-        "shares": 1073900,
-        "date_reported": "2026-07-31",
-        "pct_held": 1.14,
-        "pct_change": 7.73,
-        "value": 49216837000
-      },
-      {
-        "holder": "HARDING LOEVNER Fd.S INC-Harding Loevner Intl Eqy. PORT.",
-        "shares": 837900,
-        "date_reported": "2026-07-31",
-        "pct_held": 0.89,
-        "pct_change": -1.56,
-        "value": 38400957000
+        "shares": 844110,
+        "date_reported": "2026-10-31",
+        "pct_held": 0.9,
+        "pct_change": -34.53,
+        "value": 31822947000
       },
       {
         "holder": "VANGUARD TAX-MANAGED FUNDS-Vanguard Developed Markets Index Fund",
-        "shares": 751161,
-        "date_reported": "2026-06-30",
+        "shares": 750561,
+        "date_reported": "2026-09-30",
         "pct_held": 0.8,
-        "pct_change": 0.35,
-        "value": 34425708630
+        "pct_change": -0.08,
+        "value": 28296149700
       },
       {
         "holder": "iShares Trust-iShares Core MSCI EAFE ETF",
-        "shares": 578500,
-        "date_reported": "2026-07-31",
-        "pct_held": 0.61,
-        "pct_change": 0.57,
-        "value": 26512655000
+        "shares": 597600,
+        "date_reported": "2026-10-31",
+        "pct_held": 0.63,
+        "pct_change": 0.0,
+        "value": 22529520000
       },
       {
-        "holder": "Fidelity Rutland Square TRT II-Strategic Advisers Fidelity Intl Fd.",
-        "shares": 430721,
-        "date_reported": "2026-07-31",
-        "pct_held": 0.46,
-        "pct_change": 3.72,
-        "value": 19739943430
+        "holder": "HARDING LOEVNER Fd.S INC-Harding Loevner Intl Eqy. PORT.",
+        "shares": 482600,
+        "date_reported": "2026-10-31",
+        "pct_held": 0.51,
+        "pct_change": -42.4,
+        "value": 18194020000
       },
       {
         "holder": "Legg Mason Global Asset Mgmt TRT-ClearBridge Intl Growth Fd.",
         "shares": 419575,
-        "date_reported": "2026-07-31",
+        "date_reported": "2026-10-31",
         "pct_held": 0.45,
-        "pct_change": 32.21,
-        "value": 19229122250
-      },
-      {
-        "holder": "Fidelity Investment Trust-Fidelity International Growth Fund",
-        "shares": 398700,
-        "date_reported": "2026-07-31",
-        "pct_held": 0.42,
-        "pct_change": -20.45,
-        "value": 18272421000
+        "pct_change": 0.0,
+        "value": 15817977500
       },
       {
         "holder": "iShares, Inc.-iShares MSCI Japan ETF",
-        "shares": 335200,
-        "date_reported": "2026-08-31",
-        "pct_held": 0.36,
-        "pct_change": 0.36,
-        "value": 15362216000
+        "shares": 355400,
+        "date_reported": "2026-10-31",
+        "pct_held": 0.38,
+        "pct_change": 2.84,
+        "value": 13398580000
+      },
+      {
+        "holder": "Fidelity Concord Street Trust-Fidelity International Index Fund",
+        "shares": 309362,
+        "date_reported": "2026-10-31",
+        "pct_held": 0.33,
+        "pct_change": 0.39,
+        "value": 11662947400
+      },
+      {
+        "holder": "Fidelity Investment Trust-Fidelity International Growth Fund",
+        "shares": 303650,
+        "date_reported": "2026-10-31",
+        "pct_held": 0.32,
+        "pct_change": -33.8,
+        "value": 11447605000
       }
     ]
   }

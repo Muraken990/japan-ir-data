@@ -1,6 +1,6 @@
 {
   "success": true,
-  "fetched_at": "2026-10-01T06:21:16.420293",
+  "fetched_at": "2027-01-01T07:15:22.422817",
   "ticker": "4552",
   "ticker_full": "4552.T",
   "company_name": "JCR PHARMACEUTICAL CO",
@@ -8,32 +8,38 @@
     "has_data": true,
     "period": "2",
     "strong_buy": 0,
-    "buy": 1,
-    "hold": 5,
+    "buy": 2,
+    "hold": 4,
     "sell": 0,
     "strong_sell": 0,
     "total_analysts": 6,
-    "recommendation_key": "none",
-    "recommendation_mean": null
+    "recommendation_key": "hold",
+    "recommendation_mean": 2.6
   },
   "target_prices": {
     "has_data": true,
-    "current": 504.0,
-    "high": 900.0,
+    "current": 560.0,
+    "high": 1200.0,
     "low": 500.0,
-    "mean": 621.6667,
-    "median": 550.0
+    "mean": 668.0,
+    "median": 540.0
   },
   "earnings_dates": {
     "has_data": true,
     "next_earnings": {
-      "date": "2026-10-29",
-      "eps_estimate": 18.67,
+      "date": "2027-01-27",
+      "eps_estimate": -1.07,
       "eps_actual": null,
       "surprise_pct": null
     },
     "future_count": 1,
     "past_earnings": [
+      {
+        "date": "2026-10-28",
+        "eps_estimate": 0.17,
+        "eps_actual": -16.03,
+        "surprise_pct": -9529.41
+      },
       {
         "date": "2026-07-29",
         "eps_estimate": -11.27,
@@ -57,35 +63,29 @@
         "eps_estimate": 4.36,
         "eps_actual": -4.48,
         "surprise_pct": -202.76
-      },
-      {
-        "date": "2025-05-13",
-        "eps_estimate": -31.54,
-        "eps_actual": -33.8,
-        "surprise_pct": -7.17
       }
     ]
   },
   "shareholders": {
     "has_data": true,
-    "insider_pct": 36.97,
-    "institution_pct": 13.74,
+    "insider_pct": 37.16,
+    "institution_pct": 12.93,
     "major_holders": [
       {
         "label": "",
-        "value": 36.97
+        "value": 37.16
       },
       {
         "label": "",
-        "value": 13.74
+        "value": 12.93
       },
       {
         "label": "",
-        "value": 21.8
+        "value": 20.58
       },
       {
         "label": "",
-        "value": 36.0
+        "value": 37.0
       }
     ],
     "institutional_holders": [
@@ -95,89 +95,89 @@
         "date_reported": "2022-09-30",
         "pct_held": 0.01,
         "pct_change": 1.0,
-        "value": 5494104
+        "value": 6104560
       }
     ],
     "mutualfund_holders": [
       {
         "holder": "VANGUARD STAR FUNDS-Vanguard Total International Stock Index Fund",
         "shares": 1066475,
-        "date_reported": "2026-04-30",
+        "date_reported": "2026-07-31",
         "pct_held": 0.82,
-        "pct_change": 5.62,
-        "value": 537503400
+        "pct_change": 0.0,
+        "value": 597226000
       },
       {
         "holder": "VANGUARD TAX-MANAGED FUNDS-Vanguard Developed Markets Index Fund",
         "shares": 715249,
-        "date_reported": "2026-06-30",
+        "date_reported": "2026-09-30",
         "pct_held": 0.55,
         "pct_change": 0.0,
-        "value": 360485496
+        "value": 400539440
       },
       {
         "holder": "VANGUARD Intl Eqy. INDEX Fd.S-Vanguard FTSE All-World ex-US Small-Cap ",
         "shares": 303500,
-        "date_reported": "2026-04-30",
+        "date_reported": "2026-07-31",
         "pct_held": 0.23,
-        "pct_change": 11.38,
-        "value": 152964000
-      },
-      {
-        "holder": "SCHWAB STRATEGIC TRUST-Schwab International Small-Cap Equity ETF",
-        "shares": 163644,
-        "date_reported": "2026-05-31",
-        "pct_held": 0.13,
-        "pct_change": 4.76,
-        "value": 82476576
+        "pct_change": 0.0,
+        "value": 169960000
       },
       {
         "holder": "DFA INVESTMENT TRUST CO-The Japanese Small Company Series",
-        "shares": 142600,
-        "date_reported": "2026-07-31",
-        "pct_held": 0.11,
-        "pct_change": 1.0,
-        "value": 71870400
+        "shares": 195700,
+        "date_reported": "2026-10-31",
+        "pct_held": 0.15,
+        "pct_change": 37.24,
+        "value": 109592000
       },
       {
-        "holder": "VANGUARD Intl Eqy. INDEX Fd.S-Vanguard Pacific Stock Index Fd.",
-        "shares": 91432,
-        "date_reported": "2026-04-30",
+        "holder": "SCHWAB STRATEGIC TRUST-Schwab International Small-Cap Equity ETF",
+        "shares": 166308,
+        "date_reported": "2026-08-31",
+        "pct_held": 0.13,
+        "pct_change": 1.63,
+        "value": 93132480
+      },
+      {
+        "holder": "WisdomTree Trust-WisdomTree International SmallCap Dividend Fund",
+        "shares": 97900,
+        "date_reported": "2026-11-30",
+        "pct_held": 0.08,
+        "pct_change": -4.3,
+        "value": 54824000
+      },
+      {
+        "holder": "Dimensional ETF Trust-Dimensional International Small Cap ETF",
+        "shares": 88700,
+        "date_reported": "2026-10-31",
         "pct_held": 0.07,
-        "pct_change": -5.09,
-        "value": 46081728
+        "pct_change": 82.89,
+        "value": 49672000
       },
       {
-        "holder": "VANGUARD Intl Eqy. INDEX Fd.S-Vanguard Total World Stock ETF",
-        "shares": 62900,
-        "date_reported": "2026-04-30",
-        "pct_held": 0.05,
-        "pct_change": 0.0,
-        "value": 31701600
+        "holder": "Dimensional ETF Trust-Dimensional International Core Equity 2 ETF",
+        "shares": 84700,
+        "date_reported": "2026-10-31",
+        "pct_held": 0.07,
+        "pct_change": 23.29,
+        "value": 47432000
       },
       {
         "holder": "WisdomTree Trust-WisdomTree Japan SmallCap Dividend Fund",
-        "shares": 69100,
-        "date_reported": "2026-08-31",
+        "shares": 79800,
+        "date_reported": "2026-11-30",
+        "pct_held": 0.06,
+        "pct_change": -2.68,
+        "value": 44688000
+      },
+      {
+        "holder": "VANGUARD Intl Eqy. INDEX Fd.S-Vanguard Pacific Stock Index Fd.",
+        "shares": 66232,
+        "date_reported": "2026-10-31",
         "pct_held": 0.05,
-        "pct_change": 6.97,
-        "value": 34826400
-      },
-      {
-        "holder": "SPDR INDEX SHARES Fd.S-State Street SPDR S&P Intl Small Cap ETF",
-        "shares": 39000,
-        "date_reported": "2026-06-30",
-        "pct_held": 0.03,
-        "pct_change": 1.56,
-        "value": 19656000
-      },
-      {
-        "holder": "Dimensional ETF Trust-Dimensional International Core Equity Market ETF",
-        "shares": 36900,
-        "date_reported": "2026-07-31",
-        "pct_held": 0.03,
-        "pct_change": 1.0,
-        "value": 18597600
+        "pct_change": -25.94,
+        "value": 37089920
       }
     ]
   }

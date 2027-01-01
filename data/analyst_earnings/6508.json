@@ -1,6 +1,6 @@
 {
   "success": true,
-  "fetched_at": "2026-10-01T06:31:01.877198",
+  "fetched_at": "2027-01-01T07:24:59.075029",
   "ticker": "6508",
   "ticker_full": "6508.T",
   "company_name": "MEIDENSHA CORP",
@@ -13,27 +13,33 @@
     "sell": 0,
     "strong_sell": 0,
     "total_analysts": 6,
-    "recommendation_key": "none",
-    "recommendation_mean": null
+    "recommendation_key": "buy",
+    "recommendation_mean": 2.0
   },
   "target_prices": {
     "has_data": true,
-    "current": 11860.0,
+    "current": 8675.0,
     "high": 14000.0,
     "low": 11000.0,
-    "mean": 12820.0,
-    "median": 13000.0
+    "mean": 12775.0,
+    "median": 13050.0
   },
   "earnings_dates": {
     "has_data": true,
     "next_earnings": {
-      "date": "2026-10-30",
-      "eps_estimate": 45.48,
+      "date": "2027-01-28",
+      "eps_estimate": 69.9,
       "eps_actual": null,
       "surprise_pct": null
     },
     "future_count": 1,
     "past_earnings": [
+      {
+        "date": "2026-10-29",
+        "eps_estimate": 79.64,
+        "eps_actual": 78.5,
+        "surprise_pct": -1.43
+      },
       {
         "date": "2026-07-30",
         "eps_estimate": 38.29,
@@ -57,19 +63,13 @@
         "eps_estimate": 45.48,
         "eps_actual": 34.42,
         "surprise_pct": -24.32
-      },
-      {
-        "date": "2025-05-12",
-        "eps_estimate": 175.26,
-        "eps_actual": 276.76,
-        "surprise_pct": 57.91
       }
     ]
   },
   "shareholders": {
     "has_data": true,
     "insider_pct": 14.5,
-    "institution_pct": 50.73,
+    "institution_pct": 42.28,
     "major_holders": [
       {
         "label": "",
@@ -77,15 +77,15 @@
       },
       {
         "label": "",
-        "value": 50.73
+        "value": 42.28
       },
       {
         "label": "",
-        "value": 59.33
+        "value": 49.45
       },
       {
         "label": "",
-        "value": 120.0
+        "value": 127.0
       }
     ],
     "institutional_holders": [],

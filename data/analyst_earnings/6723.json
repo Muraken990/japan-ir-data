@@ -1,39 +1,45 @@
 {
   "success": true,
-  "fetched_at": "2026-10-01T06:41:19.854915",
+  "fetched_at": "2027-01-01T07:35:07.738479",
   "ticker": "6723",
   "ticker_full": "6723.T",
   "company_name": "RENESAS ELECTRONICS CORP",
   "analyst_recommendations": {
     "has_data": true,
-    "period": "3",
-    "strong_buy": 3,
+    "period": "2",
+    "strong_buy": 4,
     "buy": 6,
     "hold": 3,
     "sell": 0,
-    "strong_sell": 1,
+    "strong_sell": 0,
     "total_analysts": 13,
     "recommendation_key": "buy",
-    "recommendation_mean": 1.76923
+    "recommendation_mean": 1.75
   },
   "target_prices": {
     "has_data": true,
-    "current": 3607.0,
-    "high": 6800.0,
+    "current": 2522.5,
+    "high": 7000.0,
     "low": 2350.0,
-    "mean": 5188.4614,
-    "median": 5500.0
+    "mean": 4612.5,
+    "median": 4850.0
   },
   "earnings_dates": {
     "has_data": true,
     "next_earnings": {
-      "date": "2026-10-28",
-      "eps_estimate": 68.24,
+      "date": "2027-02-03",
+      "eps_estimate": 74.44,
       "eps_actual": null,
       "surprise_pct": null
     },
     "future_count": 1,
     "past_earnings": [
+      {
+        "date": "2026-10-28",
+        "eps_estimate": 49.06,
+        "eps_actual": 204.02,
+        "surprise_pct": 315.86
+      },
       {
         "date": "2026-07-31",
         "eps_estimate": 57.45,
@@ -57,19 +63,13 @@
         "eps_estimate": 45.26,
         "eps_actual": 48.18,
         "surprise_pct": 6.44
-      },
-      {
-        "date": "2025-07-24",
-        "eps_estimate": 41.12,
-        "eps_actual": 43.12,
-        "surprise_pct": 4.86
       }
     ]
   },
   "shareholders": {
     "has_data": true,
     "insider_pct": 5.24,
-    "institution_pct": 52.78,
+    "institution_pct": 57.47,
     "major_holders": [
       {
         "label": "",
@@ -77,115 +77,107 @@
       },
       {
         "label": "",
-        "value": 52.78
+        "value": 57.47
       },
       {
         "label": "",
-        "value": 55.69
+        "value": 60.65
       },
       {
         "label": "",
-        "value": 442.0
+        "value": 463.0
       }
     ],
     "institutional_holders": [
-      {
-        "holder": "Paradigm Asset Management Company, LLC",
-        "shares": 102000,
-        "date_reported": "2026-06-30",
-        "pct_held": 0.01,
-        "pct_change": 0.0,
-        "value": 367914000
-      },
       {
         "holder": "Pacer Advisors, Inc.",
         "shares": 56099,
         "date_reported": "2026-06-30",
         "pct_held": 0.0,
         "pct_change": 60.56,
-        "value": 202349093
+        "value": 141509727
       }
     ],
     "mutualfund_holders": [
       {
-        "holder": "CAUSEWAY CAPITAL MANAGEMENT TRUST-CAUSEWAY INTERNATIONAL VALUE FUND",
-        "shares": 24082400,
-        "date_reported": "2026-06-30",
-        "pct_held": 1.23,
-        "pct_change": -42.72,
-        "value": 86865216800
+        "holder": "VANGUARD STAR FUNDS-Vanguard Total International Stock Index Fund",
+        "shares": 24251506,
+        "date_reported": "2026-07-31",
+        "pct_held": 1.24,
+        "pct_change": 2.21,
+        "value": 61174423885
       },
       {
-        "holder": "VANGUARD STAR FUNDS-Vanguard Total International Stock Index Fund",
-        "shares": 23728006,
-        "date_reported": "2026-04-30",
-        "pct_held": 1.21,
-        "pct_change": -0.1,
-        "value": 85586917642
+        "holder": "CAUSEWAY CAPITAL MANAGEMENT TRUST-CAUSEWAY INTERNATIONAL VALUE FUND",
+        "shares": 24082300,
+        "date_reported": "2026-09-30",
+        "pct_held": 1.23,
+        "pct_change": 0.0,
+        "value": 60747601750
       },
       {
         "holder": "VANGUARD TAX-MANAGED FUNDS-Vanguard Developed Markets Index Fund",
-        "shares": 16080787,
-        "date_reported": "2026-06-30",
+        "shares": 16061887,
+        "date_reported": "2026-09-30",
         "pct_held": 0.82,
-        "pct_change": 2.48,
-        "value": 58003398709
+        "pct_change": -0.12,
+        "value": 40516109957
       },
       {
         "holder": "iShares Trust-iShares Core MSCI EAFE ETF",
-        "shares": 12798700,
-        "date_reported": "2026-07-31",
-        "pct_held": 0.65,
-        "pct_change": 0.51,
-        "value": 46164910900
+        "shares": 13154600,
+        "date_reported": "2026-10-31",
+        "pct_held": 0.67,
+        "pct_change": 0.0,
+        "value": 33182478500
       },
       {
-        "holder": "Fidelity Rutland Square TRT II-Strategic Advisers Fidelity Intl Fd.",
-        "shares": 12582860,
-        "date_reported": "2026-07-31",
-        "pct_held": 0.64,
-        "pct_change": 53.58,
-        "value": 45386376020
+        "holder": "TR PRICE-Price (T.Rowe) International Value Equity Trust",
+        "shares": 10955000,
+        "date_reported": "2026-09-30",
+        "pct_held": 0.56,
+        "pct_change": -5.24,
+        "value": 27633987500
       },
       {
-        "holder": "-Price (T.Rowe) International Value Equity Trust",
-        "shares": 11560200,
-        "date_reported": "2026-06-30",
-        "pct_held": 0.59,
-        "pct_change": -22.32,
-        "value": 41697641400
-      },
-      {
-        "holder": "-Price (T.Rowe) International Growth Equity Trust",
-        "shares": 10785900,
-        "date_reported": "2026-06-30",
-        "pct_held": 0.55,
-        "pct_change": -40.97,
-        "value": 38904741300
+        "holder": "TR PRICE-Price (T.Rowe) International Growth Equity Trust",
+        "shares": 9533000,
+        "date_reported": "2026-09-30",
+        "pct_held": 0.49,
+        "pct_change": -11.62,
+        "value": 24046992500
       },
       {
         "holder": "T. ROWE PRICE Intl Fd.S, INC.-T. Rowe Price Intl Value Eqy. Fd.",
-        "shares": 9061500,
-        "date_reported": "2026-07-31",
-        "pct_held": 0.46,
-        "pct_change": -3.36,
-        "value": 32684830500
+        "shares": 8903800,
+        "date_reported": "2026-10-31",
+        "pct_held": 0.45,
+        "pct_change": -0.07,
+        "value": 22459835500
       },
       {
-        "holder": "Fidelity Investment Trust-Fidelity Series Overseas Fund",
-        "shares": 8400800,
-        "date_reported": "2026-07-31",
-        "pct_held": 0.43,
-        "pct_change": 8.62,
-        "value": 30301685600
+        "holder": "Fidelity Rutland Square TRT II-Strategic Advisers Fidelity Intl Fd.",
+        "shares": 8078032,
+        "date_reported": "2026-10-31",
+        "pct_held": 0.41,
+        "pct_change": -32.55,
+        "value": 20376835720
+      },
+      {
+        "holder": "iShares, Inc.-iShares MSCI Japan ETF",
+        "shares": 7935200,
+        "date_reported": "2026-10-31",
+        "pct_held": 0.41,
+        "pct_change": 3.05,
+        "value": 20016542000
       },
       {
         "holder": "T. ROWE PRICE Intl Fd.S, INC.-T. Rowe Price Intl Stock Fd.",
-        "shares": 8347100,
-        "date_reported": "2026-07-31",
-        "pct_held": 0.43,
-        "pct_change": -4.31,
-        "value": 30107989700
+        "shares": 7600300,
+        "date_reported": "2026-10-31",
+        "pct_held": 0.39,
+        "pct_change": -0.06,
+        "value": 19171756750
       }
     ]
   }

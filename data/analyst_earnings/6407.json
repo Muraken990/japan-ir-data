@@ -1,39 +1,45 @@
 {
   "success": true,
-  "fetched_at": "2026-10-01T06:28:50.071192",
+  "fetched_at": "2027-01-01T07:22:50.205025",
   "ticker": "6407",
   "ticker_full": "6407.T",
   "company_name": "CKD CORP",
   "analyst_recommendations": {
     "has_data": true,
     "period": "2",
-    "strong_buy": 1,
+    "strong_buy": 2,
     "buy": 5,
     "hold": 3,
     "sell": 0,
     "strong_sell": 1,
-    "total_analysts": 10,
-    "recommendation_key": "none",
-    "recommendation_mean": null
+    "total_analysts": 11,
+    "recommendation_key": "buy",
+    "recommendation_mean": 2.1
   },
   "target_prices": {
     "has_data": true,
-    "current": 5640.0,
+    "current": 4309.0,
     "high": 10000.0,
-    "low": 5500.0,
-    "mean": 7678.8887,
-    "median": 7940.0
+    "low": 4300.0,
+    "mean": 6893.0,
+    "median": 6690.0
   },
   "earnings_dates": {
     "has_data": true,
     "next_earnings": {
-      "date": "2026-11-13",
-      "eps_estimate": 74.07,
+      "date": "2027-02-12",
+      "eps_estimate": 118.71,
       "eps_actual": null,
       "surprise_pct": null
     },
     "future_count": 1,
     "past_earnings": [
+      {
+        "date": "2026-11-12",
+        "eps_estimate": 74.07,
+        "eps_actual": 110.42,
+        "surprise_pct": 49.08
+      },
       {
         "date": "2026-08-10",
         "eps_estimate": 66.01,
@@ -57,118 +63,112 @@
         "eps_estimate": 43.64,
         "eps_actual": 43.39,
         "surprise_pct": -0.58
-      },
-      {
-        "date": "2025-08-07",
-        "eps_estimate": 41.82,
-        "eps_actual": 37.09,
-        "surprise_pct": -11.31
       }
     ]
   },
   "shareholders": {
     "has_data": true,
-    "insider_pct": 12.9,
-    "institution_pct": 44.12,
+    "insider_pct": 12.71,
+    "institution_pct": 39.88,
     "major_holders": [
       {
         "label": "",
-        "value": 12.9
+        "value": 12.71
       },
       {
         "label": "",
-        "value": 44.12
+        "value": 39.88
       },
       {
         "label": "",
-        "value": 50.65
+        "value": 45.68
       },
       {
         "label": "",
-        "value": 99.0
+        "value": 111.0
       }
     ],
     "institutional_holders": [],
     "mutualfund_holders": [
       {
         "holder": "VANGUARD STAR FUNDS-Vanguard Total International Stock Index Fund",
-        "shares": 832916,
-        "date_reported": "2026-04-30",
-        "pct_held": 1.23,
-        "pct_change": 1.35,
-        "value": 4697646240
-      },
-      {
-        "holder": "Victory Portfolios-Victory Trivalent International Small-Cap Fund",
-        "shares": 597000,
-        "date_reported": "2026-06-30",
-        "pct_held": 0.88,
-        "pct_change": 1.0,
-        "value": 3367080000
+        "shares": 843216,
+        "date_reported": "2026-07-31",
+        "pct_held": 1.24,
+        "pct_change": 1.24,
+        "value": 3633417744
       },
       {
         "holder": "VANGUARD TAX-MANAGED FUNDS-Vanguard Developed Markets Index Fund",
-        "shares": 570052,
-        "date_reported": "2026-06-30",
+        "shares": 570952,
+        "date_reported": "2026-09-30",
         "pct_held": 0.84,
-        "pct_change": 2.81,
-        "value": 3215093280
+        "pct_change": 0.16,
+        "value": 2460232168
+      },
+      {
+        "holder": "Victory Portfolios-Victory Trivalent International Small-Cap Fund",
+        "shares": 509300,
+        "date_reported": "2026-09-30",
+        "pct_held": 0.75,
+        "pct_change": -14.69,
+        "value": 2194573700
       },
       {
         "holder": "iShares Trust-iShares Core MSCI EAFE ETF",
-        "shares": 469200,
-        "date_reported": "2026-07-31",
-        "pct_held": 0.69,
+        "shares": 441900,
+        "date_reported": "2026-10-31",
+        "pct_held": 0.65,
         "pct_change": 0.0,
-        "value": 2646288000
-      },
-      {
-        "holder": "American Century ETF Trust-Avantis International Small Cap Value ETF",
-        "shares": 428100,
-        "date_reported": "2026-08-31",
-        "pct_held": 0.63,
-        "pct_change": -2.88,
-        "value": 2414484000
+        "value": 1904147100
       },
       {
         "holder": "TRANSAMERICA FUNDS-Transamerica International Small Cap Value",
-        "shares": 381300,
-        "date_reported": "2026-07-31",
-        "pct_held": 0.56,
-        "pct_change": 0.0,
-        "value": 2150532000
+        "shares": 343200,
+        "date_reported": "2026-10-31",
+        "pct_held": 0.51,
+        "pct_change": -9.99,
+        "value": 1478848800
       },
       {
         "holder": "DFA INVESTMENT TRUST CO-The Japanese Small Company Series",
-        "shares": 231000,
-        "date_reported": "2026-07-31",
+        "shares": 228500,
+        "date_reported": "2026-10-31",
         "pct_held": 0.34,
-        "pct_change": 22.74,
-        "value": 1302840000
+        "pct_change": -1.08,
+        "value": 984606500
+      },
+      {
+        "holder": "American Century ETF Trust-Avantis International Small Cap Value ETF",
+        "shares": 232400,
+        "date_reported": "2026-11-30",
+        "pct_held": 0.34,
+        "pct_change": -13.06,
+        "value": 1001411600
       },
       {
         "holder": "VANGUARD Intl Eqy. INDEX Fd.S-Vanguard FTSE All-World ex-US Small-Cap ",
-        "shares": 214800,
-        "date_reported": "2026-04-30",
-        "pct_held": 0.32,
-        "pct_change": 2.78,
-        "value": 1211472000
+        "shares": 221100,
+        "date_reported": "2026-07-31",
+        "pct_held": 0.33,
+        "pct_change": 2.93,
+        "value": 952719900
       },
       {
         "holder": "Artisan Partners Funds Inc.-Artisan International Small-Mid Fund",
         "shares": 204564,
-        "date_reported": "2026-06-30",
+        "date_reported": "2026-09-30",
         "pct_held": 0.3,
-        "pct_change": -71.5,
-        "value": 1153740960
+        "pct_change": 0.0,
+        "value": 881466276
       },
       {
         "holder": "iShares Trust-iShares MSCI EAFE Small-Cap ETF",
-        "shares": 193100,
-        "date_reported": "2026-07-31",
-        "pct_held": 0.28,
-        "pct_change": -7.65,
-        "value": 1089084000
+        "shares": 185500,
+        "date_reported": "2026-10-31",
+        "pct_held": 0.27,
+        "pct_change": 1.42,
+        "value": 799319500
       }
     ]
   }

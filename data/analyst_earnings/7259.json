@@ -1,39 +1,45 @@
 {
   "success": true,
-  "fetched_at": "2026-10-01T06:40:22.022032",
+  "fetched_at": "2027-01-01T07:34:10.692436",
   "ticker": "7259",
   "ticker_full": "7259.T",
   "company_name": "AISIN CORPORATION",
   "analyst_recommendations": {
     "has_data": true,
-    "period": "3",
+    "period": "2",
     "strong_buy": 1,
-    "buy": 6,
-    "hold": 7,
+    "buy": 5,
+    "hold": 9,
     "sell": 0,
     "strong_sell": 0,
-    "total_analysts": 14,
-    "recommendation_key": "none",
-    "recommendation_mean": null
+    "total_analysts": 15,
+    "recommendation_key": "buy",
+    "recommendation_mean": 2.28571
   },
   "target_prices": {
     "has_data": true,
-    "current": 2190.0,
-    "high": 3600.0,
-    "low": 2200.0,
-    "mean": 2650.0,
-    "median": 2700.0
+    "current": 2466.5,
+    "high": 2900.0,
+    "low": 2000.0,
+    "mean": 2519.2856,
+    "median": 2635.0
   },
   "earnings_dates": {
     "has_data": true,
     "next_earnings": {
-      "date": "2026-10-29",
-      "eps_estimate": 44.05,
+      "date": "2027-02-02",
+      "eps_estimate": 43.09,
       "eps_actual": null,
       "surprise_pct": null
     },
     "future_count": 1,
     "past_earnings": [
+      {
+        "date": "2026-10-28",
+        "eps_estimate": 44.05,
+        "eps_actual": 25.75,
+        "surprise_pct": -41.55
+      },
       {
         "date": "2026-07-30",
         "eps_estimate": 43.16,
@@ -57,35 +63,29 @@
         "eps_estimate": 26.96,
         "eps_actual": 40.88,
         "surprise_pct": 51.63
-      },
-      {
-        "date": "2025-07-31",
-        "eps_estimate": 37.78,
-        "eps_actual": 52.31,
-        "surprise_pct": 38.44
       }
     ]
   },
   "shareholders": {
     "has_data": true,
-    "insider_pct": 30.1,
-    "institution_pct": 26.99,
+    "insider_pct": 30.11,
+    "institution_pct": 28.53,
     "major_holders": [
       {
         "label": "",
-        "value": 30.1
+        "value": 30.11
       },
       {
         "label": "",
-        "value": 26.99
+        "value": 28.53
       },
       {
         "label": "",
-        "value": 38.61
+        "value": 40.82
       },
       {
         "label": "",
-        "value": 296.0
+        "value": 289.0
       }
     ],
     "institutional_holders": [
@@ -95,57 +95,73 @@
         "date_reported": "2026-06-30",
         "pct_held": 0.0,
         "pct_change": 1.26,
-        "value": 58197060
+        "value": 65544771
       }
     ],
     "mutualfund_holders": [
       {
         "holder": "VANGUARD STAR FUNDS-Vanguard Total International Stock Index Fund",
-        "shares": 7235636,
-        "date_reported": "2026-04-30",
-        "pct_held": 1.0,
-        "pct_change": -1.88,
-        "value": 15846042840
+        "shares": 7137836,
+        "date_reported": "2026-07-31",
+        "pct_held": 0.98,
+        "pct_change": -1.35,
+        "value": 17605472494
       },
       {
         "holder": "VANGUARD TAX-MANAGED FUNDS-Vanguard Developed Markets Index Fund",
-        "shares": 4727941,
-        "date_reported": "2026-06-30",
-        "pct_held": 0.65,
-        "pct_change": -0.95,
-        "value": 10354190790
+        "shares": 4564241,
+        "date_reported": "2026-09-30",
+        "pct_held": 0.63,
+        "pct_change": -3.46,
+        "value": 11257700426
       },
       {
         "holder": "iShares Trust-iShares Core MSCI EAFE ETF",
-        "shares": 3458200,
-        "date_reported": "2026-07-31",
+        "shares": 3521000,
+        "date_reported": "2026-10-31",
         "pct_held": 0.48,
-        "pct_change": 0.38,
-        "value": 7573458000
+        "pct_change": 0.0,
+        "value": 8684546500
       },
       {
         "holder": "Dimensional ETF Trust-Dimensional International Value ETF",
-        "shares": 2482800,
-        "date_reported": "2026-07-31",
-        "pct_held": 0.34,
-        "pct_change": 10.18,
-        "value": 5437332000
-      },
-      {
-        "holder": "Fidelity Covington Trust-Fidelity Enhanced International ETF",
-        "shares": 2058024,
-        "date_reported": "2026-08-31",
-        "pct_held": 0.28,
-        "pct_change": 7.56,
-        "value": 4507072560
+        "shares": 2625000,
+        "date_reported": "2026-10-31",
+        "pct_held": 0.36,
+        "pct_change": 5.73,
+        "value": 6474562500
       },
       {
         "holder": "iShares, Inc.-iShares MSCI Japan ETF",
-        "shares": 1954600,
-        "date_reported": "2026-08-31",
+        "shares": 2096000,
+        "date_reported": "2026-10-31",
+        "pct_held": 0.29,
+        "pct_change": 3.38,
+        "value": 5169784000
+      },
+      {
+        "holder": "DFA INVESTMENT TRUST CO-The DFA International Value Series",
+        "shares": 1940202,
+        "date_reported": "2026-10-31",
         "pct_held": 0.27,
-        "pct_change": 0.43,
-        "value": 4280574000
+        "pct_change": 4.86,
+        "value": 4785508233
+      },
+      {
+        "holder": "J.P. Morgan Exchange-Traded Fund Trust-JPMorgan BetaBuilders Japan ETF",
+        "shares": 1865300,
+        "date_reported": "2026-10-31",
+        "pct_held": 0.26,
+        "pct_change": 4.76,
+        "value": 4600762450
+      },
+      {
+        "holder": "Fidelity Concord Street Trust-Fidelity International Index Fund",
+        "shares": 1804074,
+        "date_reported": "2026-10-31",
+        "pct_held": 0.25,
+        "pct_change": 0.37,
+        "value": 4449748521
       },
       {
         "holder": "Old Westbury Funds Inc-Old Westbury Large Cap Strategies Fund",
@@ -153,31 +169,15 @@
         "date_reported": "2026-07-31",
         "pct_held": 0.25,
         "pct_change": -10.41,
-        "value": 4013886750
+        "value": 4520662862
       },
       {
-        "holder": "DFA INVESTMENT TRUST CO-The DFA International Value Series",
-        "shares": 1850200,
-        "date_reported": "2026-07-31",
-        "pct_held": 0.25,
-        "pct_change": 0.0,
-        "value": 4051938000
-      },
-      {
-        "holder": "J.P. Morgan Exchange-Traded Fund Trust-JPMorgan BetaBuilders Japan ETF",
-        "shares": 1780600,
-        "date_reported": "2026-07-31",
-        "pct_held": 0.25,
-        "pct_change": 2.94,
-        "value": 3899514000
-      },
-      {
-        "holder": "Fidelity Concord Street Trust-Fidelity International Index Fund",
-        "shares": 1768874,
-        "date_reported": "2026-07-31",
+        "holder": "iShares Trust-iShares MSCI EAFE ETF",
+        "shares": 1716900,
+        "date_reported": "2026-10-31",
         "pct_held": 0.24,
-        "pct_change": 0.83,
-        "value": 3873834060
+        "pct_change": 0.47,
+        "value": 4234733850
       }
     ]
   }

@@ -1,39 +1,45 @@
 {
   "success": true,
-  "fetched_at": "2026-10-01T06:33:13.358369",
+  "fetched_at": "2027-01-01T07:27:06.842992",
   "ticker": "6432",
   "ticker_full": "6432.T",
   "company_name": "TAKEUCHI MFG CO",
   "analyst_recommendations": {
     "has_data": true,
-    "period": "3",
+    "period": "2",
     "strong_buy": 1,
     "buy": 1,
-    "hold": 0,
-    "sell": 2,
+    "hold": 1,
+    "sell": 0,
     "strong_sell": 0,
-    "total_analysts": 4,
-    "recommendation_key": "none",
-    "recommendation_mean": null
+    "total_analysts": 3,
+    "recommendation_key": "strong_buy",
+    "recommendation_mean": 1.5
   },
   "target_prices": {
     "has_data": true,
-    "current": 7300.0,
-    "high": 10600.0,
-    "low": 7300.0,
-    "mean": 8466.667,
-    "median": 7500.0
+    "current": 7330.0,
+    "high": 10100.0,
+    "low": 8900.0,
+    "mean": 9500.0,
+    "median": 9500.0
   },
   "earnings_dates": {
     "has_data": true,
     "next_earnings": {
-      "date": "2026-10-13",
-      "eps_estimate": 197.8,
+      "date": "2027-01-13",
+      "eps_estimate": 195.87,
       "eps_actual": null,
       "surprise_pct": null
     },
     "future_count": 1,
     "past_earnings": [
+      {
+        "date": "2026-10-13",
+        "eps_estimate": 197.8,
+        "eps_actual": 231.56,
+        "surprise_pct": 17.07
+      },
       {
         "date": "2026-07-10",
         "eps_estimate": 173.13,
@@ -57,118 +63,112 @@
         "eps_estimate": 182.24,
         "eps_actual": 208.59,
         "surprise_pct": 14.46
-      },
-      {
-        "date": "2025-07-09",
-        "eps_estimate": 131.45,
-        "eps_actual": 160.54,
-        "surprise_pct": 22.13
       }
     ]
   },
   "shareholders": {
     "has_data": true,
-    "insider_pct": 22.79,
-    "institution_pct": 38.77,
+    "insider_pct": 22.43,
+    "institution_pct": 38.2,
     "major_holders": [
       {
         "label": "",
-        "value": 22.79
+        "value": 22.43
       },
       {
         "label": "",
-        "value": 38.77
+        "value": 38.2
       },
       {
         "label": "",
-        "value": 50.22
+        "value": 49.24
       },
       {
         "label": "",
-        "value": 107.0
+        "value": 113.0
       }
     ],
     "institutional_holders": [],
     "mutualfund_holders": [
       {
-        "holder": "VANGUARD STAR FUNDS-Vanguard Total International Stock Index Fund",
-        "shares": 478774,
-        "date_reported": "2026-04-30",
-        "pct_held": 0.98,
-        "pct_change": -2.5,
-        "value": 3495050200
-      },
-      {
         "holder": "Fidelity Central Investment PORT.s LLC-Fidelity Intl Eqy. Central Fd.",
         "shares": 473000,
-        "date_reported": "2026-06-30",
+        "date_reported": "2026-09-30",
         "pct_held": 0.97,
-        "pct_change": -1.99,
-        "value": 3452900000
+        "pct_change": 0.0,
+        "value": 3467090000
+      },
+      {
+        "holder": "VANGUARD STAR FUNDS-Vanguard Total International Stock Index Fund",
+        "shares": 469674,
+        "date_reported": "2026-07-31",
+        "pct_held": 0.96,
+        "pct_change": -1.9,
+        "value": 3442710420
       },
       {
         "holder": "Fidelity Puritan Trust-Fidelity Low-Priced Stock Fund",
-        "shares": 423008,
-        "date_reported": "2026-07-31",
+        "shares": 422755,
+        "date_reported": "2026-10-31",
         "pct_held": 0.86,
         "pct_change": 0.0,
-        "value": 3087958400
-      },
-      {
-        "holder": "T. ROWE PRICE Intl Fd.S, INC.-T. Rowe Price Intl Discovery Fd.",
-        "shares": 331300,
-        "date_reported": "2026-07-31",
-        "pct_held": 0.68,
-        "pct_change": -2.62,
-        "value": 2418490000
+        "value": 3098794150
       },
       {
         "holder": "VANGUARD TAX-MANAGED FUNDS-Vanguard Developed Markets Index Fund",
-        "shares": 311998,
-        "date_reported": "2026-06-30",
-        "pct_held": 0.64,
-        "pct_change": 1.56,
-        "value": 2277585400
+        "shares": 310298,
+        "date_reported": "2026-09-30",
+        "pct_held": 0.63,
+        "pct_change": -0.54,
+        "value": 2274484340
+      },
+      {
+        "holder": "T. ROWE PRICE Intl Fd.S, INC.-T. Rowe Price Intl Discovery Fd.",
+        "shares": 300200,
+        "date_reported": "2026-10-31",
+        "pct_held": 0.61,
+        "pct_change": -6.77,
+        "value": 2200466000
       },
       {
         "holder": "iShares Trust-iShares Core MSCI EAFE ETF",
         "shares": 236900,
-        "date_reported": "2026-07-31",
+        "date_reported": "2026-10-31",
         "pct_held": 0.48,
         "pct_change": 0.0,
-        "value": 1729370000
+        "value": 1736477000
       },
       {
         "holder": "DFA INVESTMENT TRUST CO-The Japanese Small Company Series",
         "shares": 199600,
-        "date_reported": "2026-07-31",
+        "date_reported": "2026-10-31",
         "pct_held": 0.41,
         "pct_change": 0.0,
-        "value": 1457080000
+        "value": 1463068000
+      },
+      {
+        "holder": "Fidelity Investment Trust-Fidelity Japan Smaller Companies Fund",
+        "shares": 178500,
+        "date_reported": "2026-10-31",
+        "pct_held": 0.36,
+        "pct_change": 5.93,
+        "value": 1308405000
       },
       {
         "holder": "DFA INVESTMENT DIMENSIONS GROUP INC-Intl Core Eqy. 2 PORT.",
         "shares": 173000,
-        "date_reported": "2026-07-31",
+        "date_reported": "2026-10-31",
         "pct_held": 0.35,
         "pct_change": 0.0,
-        "value": 1262900000
+        "value": 1268090000
       },
       {
-        "holder": "Fidelity Investment Trust-Fidelity Japan Smaller Companies Fund",
-        "shares": 158500,
+        "holder": "VANGUARD Intl Eqy. INDEX Fd.S-Vanguard FTSE All-World ex-US Small-Cap ",
+        "shares": 121400,
         "date_reported": "2026-07-31",
-        "pct_held": 0.32,
-        "pct_change": 12.25,
-        "value": 1157050000
-      },
-      {
-        "holder": "WisdomTree Trust-WisdomTree Japan Hedged Equity Fund",
-        "shares": 127000,
-        "date_reported": "2026-08-31",
-        "pct_held": 0.26,
-        "pct_change": -8.57,
-        "value": 927100000
+        "pct_held": 0.25,
+        "pct_change": 3.58,
+        "value": 889862000
       }
     ]
   }

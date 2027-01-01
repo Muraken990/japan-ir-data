@@ -1,39 +1,45 @@
 {
   "success": true,
-  "fetched_at": "2026-10-01T06:42:24.734121",
+  "fetched_at": "2027-01-01T07:36:12.092201",
   "ticker": "8058",
   "ticker_full": "8058.T",
   "company_name": "MITSUBISHI CORP",
   "analyst_recommendations": {
     "has_data": true,
-    "period": "2",
+    "period": "3",
     "strong_buy": 1,
-    "buy": 5,
-    "hold": 7,
+    "buy": 4,
+    "hold": 8,
     "sell": 0,
-    "strong_sell": 1,
-    "total_analysts": 14,
-    "recommendation_key": "none",
-    "recommendation_mean": null
+    "strong_sell": 0,
+    "total_analysts": 13,
+    "recommendation_key": "buy",
+    "recommendation_mean": 2.36364
   },
   "target_prices": {
     "has_data": true,
-    "current": 4717.0,
-    "high": 7000.0,
+    "current": 5283.0,
+    "high": 7900.0,
     "low": 3280.74,
-    "mean": 5310.826,
-    "median": 5190.0
+    "mean": 5389.158,
+    "median": 5300.0
   },
   "earnings_dates": {
     "has_data": true,
     "next_earnings": {
-      "date": "2026-11-03",
-      "eps_estimate": 42.29,
+      "date": "2027-02-04",
+      "eps_estimate": 57.47,
       "eps_actual": null,
       "surprise_pct": null
     },
     "future_count": 1,
     "past_earnings": [
+      {
+        "date": "2026-11-03",
+        "eps_estimate": 55.79,
+        "eps_actual": 87.68,
+        "surprise_pct": 57.16
+      },
       {
         "date": "2026-08-03",
         "eps_estimate": 78.56,
@@ -57,159 +63,137 @@
         "eps_estimate": 42.29,
         "eps_actual": 40.28,
         "surprise_pct": -4.75
-      },
-      {
-        "date": "2025-08-04",
-        "eps_estimate": 51.65,
-        "eps_actual": 51.59,
-        "surprise_pct": -0.12
       }
     ]
   },
   "shareholders": {
     "has_data": true,
-    "insider_pct": 12.25,
-    "institution_pct": 34.36,
+    "insider_pct": 11.83,
+    "institution_pct": 35.18,
     "major_holders": [
       {
         "label": "",
-        "value": 12.25
+        "value": 11.83
       },
       {
         "label": "",
-        "value": 34.36
+        "value": 35.18
       },
       {
         "label": "",
-        "value": 39.16
+        "value": 39.9
       },
       {
         "label": "",
-        "value": 378.0
+        "value": 397.0
       }
     ],
     "institutional_holders": [
       {
-        "holder": "McIlrath & Eck, LLC",
-        "shares": 1086,
-        "date_reported": "2026-03-31",
-        "pct_held": 0.0,
-        "pct_change": 1.0,
-        "value": 5122662
-      },
-      {
         "holder": "Paradigm Asset Management Company, LLC",
-        "shares": 5400,
-        "date_reported": "2026-06-30",
+        "shares": 35000,
+        "date_reported": "2026-09-30",
         "pct_held": 0.0,
-        "pct_change": 0.0,
-        "value": 25471800
-      },
-      {
-        "holder": "Pacer Advisors, Inc.",
-        "shares": 28502,
-        "date_reported": "2026-06-30",
-        "pct_held": 0.0,
-        "pct_change": -10.82,
-        "value": 134443934
+        "pct_change": 5.48,
+        "value": 184905000
       },
       {
         "holder": "Calydon Capital",
         "shares": 24900,
-        "date_reported": "2026-06-30",
+        "date_reported": "2026-09-30",
         "pct_held": 0.0,
         "pct_change": 0.0,
-        "value": 117453300
+        "value": 131546700
       },
       {
         "holder": "Ancora Advisors, LLC",
         "shares": 2463,
-        "date_reported": "2026-06-30",
+        "date_reported": "2026-09-30",
         "pct_held": 0.0,
         "pct_change": 0.0,
-        "value": 11617971
+        "value": 13012029
       }
     ],
     "mutualfund_holders": [
       {
         "holder": "VANGUARD STAR FUNDS-Vanguard Total International Stock Index Fund",
-        "shares": 47995534,
-        "date_reported": "2026-04-30",
-        "pct_held": 1.29,
-        "pct_change": 0.09,
-        "value": 226394933878
+        "shares": 46611934,
+        "date_reported": "2026-07-31",
+        "pct_held": 1.26,
+        "pct_change": -2.88,
+        "value": 246250847322
       },
       {
         "holder": "VANGUARD TAX-MANAGED FUNDS-Vanguard Developed Markets Index Fund",
-        "shares": 30956054,
-        "date_reported": "2026-06-30",
+        "shares": 30921454,
+        "date_reported": "2026-09-30",
         "pct_held": 0.83,
-        "pct_change": -2.46,
-        "value": 146019706718
+        "pct_change": -0.11,
+        "value": 163358041482
       },
       {
         "holder": "iShares Trust-iShares Core MSCI EAFE ETF",
-        "shares": 22392500,
-        "date_reported": "2026-07-31",
-        "pct_held": 0.6,
-        "pct_change": 0.35,
-        "value": 105625422500
+        "shares": 23286400,
+        "date_reported": "2026-10-31",
+        "pct_held": 0.63,
+        "pct_change": 0.24,
+        "value": 123022051200
       },
       {
         "holder": "Capital Income Builder",
         "shares": 18841100,
-        "date_reported": "2026-07-31",
+        "date_reported": "2026-10-31",
         "pct_held": 0.51,
-        "pct_change": 1.0,
-        "value": 88873468700
+        "pct_change": 0.0,
+        "value": 99537531300
       },
       {
         "holder": "iShares, Inc.-iShares MSCI Japan ETF",
-        "shares": 13159100,
-        "date_reported": "2026-08-31",
-        "pct_held": 0.35,
-        "pct_change": 1.52,
-        "value": 62071474700
+        "shares": 14007500,
+        "date_reported": "2026-10-31",
+        "pct_held": 0.38,
+        "pct_change": 3.03,
+        "value": 74001622500
       },
       {
         "holder": "J.P. Morgan Exchange-Traded Fund Trust-JPMorgan BetaBuilders Japan ETF",
-        "shares": 12185300,
-        "date_reported": "2026-07-31",
+        "shares": 12649800,
+        "date_reported": "2026-10-31",
+        "pct_held": 0.34,
+        "pct_change": 3.81,
+        "value": 66828893400
+      },
+      {
+        "holder": "Fidelity Concord Street Trust-Fidelity International Index Fund",
+        "shares": 12174236,
+        "date_reported": "2026-10-31",
         "pct_held": 0.33,
-        "pct_change": 3.4,
-        "value": 57478060100
+        "pct_change": 0.4,
+        "value": 64316488788
       },
       {
         "holder": "iShares Trust-iShares MSCI EAFE ETF",
-        "shares": 10909100,
-        "date_reported": "2026-08-31",
-        "pct_held": 0.29,
-        "pct_change": 2.45,
-        "value": 51458224700
+        "shares": 10980900,
+        "date_reported": "2026-10-31",
+        "pct_held": 0.3,
+        "pct_change": 0.66,
+        "value": 58012094700
       },
       {
         "holder": "Fidelity Salem Street TRT-Fidelity SAI Intl Value Index Fd.",
-        "shares": 9757700,
-        "date_reported": "2026-07-31",
-        "pct_held": 0.26,
-        "pct_change": 1.0,
-        "value": 46027070900
+        "shares": 10853200,
+        "date_reported": "2026-10-31",
+        "pct_held": 0.29,
+        "pct_change": 11.13,
+        "value": 57337455600
       },
       {
         "holder": "iShares Trust-iShares MSCI EAFE Value ETF",
-        "shares": 8616100,
-        "date_reported": "2026-08-31",
+        "shares": 8543100,
+        "date_reported": "2026-10-31",
         "pct_held": 0.23,
-        "pct_change": 10.14,
-        "value": 40642143700
-      },
-      {
-        "holder": "VANGUARD Intl Eqy. INDEX Fd.S-Vanguard FTSE All-World ex-US Index Fd.",
-        "shares": 7570316,
-        "date_reported": "2026-04-30",
-        "pct_held": 0.2,
-        "pct_change": 4.04,
-        "value": 35709180572
+        "pct_change": -1.04,
+        "value": 45133197300
       }
     ]
   }

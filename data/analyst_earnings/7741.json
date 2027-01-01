@@ -1,39 +1,45 @@
 {
   "success": true,
-  "fetched_at": "2026-10-01T06:41:27.139317",
+  "fetched_at": "2027-01-01T07:35:14.235130",
   "ticker": "7741",
   "ticker_full": "7741.T",
   "company_name": "HOYA CORP",
   "analyst_recommendations": {
     "has_data": true,
-    "period": "3",
+    "period": "2",
     "strong_buy": 4,
-    "buy": 10,
+    "buy": 11,
     "hold": 2,
     "sell": 0,
     "strong_sell": 0,
-    "total_analysts": 16,
+    "total_analysts": 17,
     "recommendation_key": "strong_buy",
     "recommendation_mean": 1.5
   },
   "target_prices": {
     "has_data": true,
-    "current": 24300.0,
-    "high": 36000.0,
-    "low": 23100.0,
-    "mean": 30200.0,
-    "median": 30000.0
+    "current": 24800.0,
+    "high": 40000.0,
+    "low": 24000.0,
+    "mean": 31462.5,
+    "median": 31000.0
   },
   "earnings_dates": {
     "has_data": true,
     "next_earnings": {
-      "date": "2026-10-30",
-      "eps_estimate": 195.76,
+      "date": "2027-02-01",
+      "eps_estimate": 216.84,
       "eps_actual": null,
       "surprise_pct": null
     },
     "future_count": 1,
     "past_earnings": [
+      {
+        "date": "2026-10-30",
+        "eps_estimate": 204.58,
+        "eps_actual": 211.85,
+        "surprise_pct": 3.55
+      },
       {
         "date": "2026-07-30",
         "eps_estimate": 180.97,
@@ -57,135 +63,121 @@
         "eps_estimate": 159.25,
         "eps_actual": 161.96,
         "surprise_pct": 1.7
-      },
-      {
-        "date": "2025-08-01",
-        "eps_estimate": 152.19,
-        "eps_actual": 151.24,
-        "surprise_pct": -0.62
       }
     ]
   },
   "shareholders": {
     "has_data": true,
-    "insider_pct": 0.0,
-    "institution_pct": 59.73,
+    "insider_pct": 1.28,
+    "institution_pct": 60.36,
     "major_holders": [
       {
         "label": "",
-        "value": 0.0
+        "value": 1.28
       },
       {
         "label": "",
-        "value": 59.73
+        "value": 60.36
       },
       {
         "label": "",
-        "value": 59.73
+        "value": 61.15
       },
       {
         "label": "",
-        "value": 549.0
+        "value": 551.0
       }
     ],
     "institutional_holders": [
       {
         "holder": "Paradigm Asset Management Company, LLC",
-        "shares": 10000,
-        "date_reported": "2026-06-30",
+        "shares": 16000,
+        "date_reported": "2026-09-30",
         "pct_held": 0.0,
-        "pct_change": 0.0,
-        "value": 243000000
-      },
-      {
-        "holder": "Pacer Advisors, Inc.",
-        "shares": 2712,
-        "date_reported": "2026-06-30",
-        "pct_held": 0.0,
-        "pct_change": -5.77,
-        "value": 65901600
+        "pct_change": 60.0,
+        "value": 396800000
       }
     ],
     "mutualfund_holders": [
       {
         "holder": "VANGUARD STAR FUNDS-Vanguard Total International Stock Index Fund",
-        "shares": 4869935,
-        "date_reported": "2026-04-30",
-        "pct_held": 1.45,
-        "pct_change": -1.39,
-        "value": 118339420500
+        "shares": 4957235,
+        "date_reported": "2026-07-31",
+        "pct_held": 1.48,
+        "pct_change": 1.79,
+        "value": 122939428000
       },
       {
         "holder": "VANGUARD TAX-MANAGED FUNDS-Vanguard Developed Markets Index Fund",
-        "shares": 3284128,
-        "date_reported": "2026-06-30",
+        "shares": 3280728,
+        "date_reported": "2026-09-30",
         "pct_held": 0.98,
-        "pct_change": 2.02,
-        "value": 79804310400
+        "pct_change": -0.1,
+        "value": 81362054400
       },
       {
         "holder": "iShares Trust-iShares Core MSCI EAFE ETF",
-        "shares": 2506200,
-        "date_reported": "2026-07-31",
-        "pct_held": 0.75,
-        "pct_change": 0.53,
-        "value": 60900660000
+        "shares": 2553300,
+        "date_reported": "2026-10-31",
+        "pct_held": 0.76,
+        "pct_change": 0.0,
+        "value": 63321840000
       },
       {
         "holder": "Fidelity Investment Trust-Fidelity Series Overseas Fund",
-        "shares": 2148960,
-        "date_reported": "2026-07-31",
-        "pct_held": 0.64,
-        "pct_change": 5.52,
-        "value": 52219728000
+        "shares": 2313660,
+        "date_reported": "2026-10-31",
+        "pct_held": 0.69,
+        "pct_change": 3.98,
+        "value": 57378768000
       },
       {
         "holder": "MFS Series Trust XVII-MFS International Equity Fund",
-        "shares": 1571700,
-        "date_reported": "2026-06-30",
-        "pct_held": 0.47,
-        "pct_change": 75.53,
-        "value": 38192310000
-      },
-      {
-        "holder": "iShares, Inc.-iShares MSCI Japan ETF",
-        "shares": 1439400,
-        "date_reported": "2026-08-31",
-        "pct_held": 0.43,
-        "pct_change": -0.87,
-        "value": 34977420000
+        "shares": 1988300,
+        "date_reported": "2026-09-30",
+        "pct_held": 0.59,
+        "pct_change": 26.51,
+        "value": 49309840000
       },
       {
         "holder": "Fidelity Rutland Square TRT II-Strategic Advisers Fidelity Intl Fd.",
-        "shares": 1400907,
-        "date_reported": "2026-07-31",
-        "pct_held": 0.42,
-        "pct_change": 68.28,
-        "value": 34042040100
+        "shares": 1921107,
+        "date_reported": "2026-10-31",
+        "pct_held": 0.57,
+        "pct_change": 11.84,
+        "value": 47643453600
       },
       {
         "holder": "Fidelity Investment Trust-Fidelity Series International Growth Fund",
-        "shares": 1332100,
-        "date_reported": "2026-07-31",
-        "pct_held": 0.4,
-        "pct_change": -0.27,
-        "value": 32370030000
+        "shares": 1595100,
+        "date_reported": "2026-10-31",
+        "pct_held": 0.48,
+        "pct_change": 5.71,
+        "value": 39558480000
+      },
+      {
+        "holder": "iShares, Inc.-iShares MSCI Japan ETF",
+        "shares": 1530300,
+        "date_reported": "2026-10-31",
+        "pct_held": 0.46,
+        "pct_change": 2.97,
+        "value": 37951440000
       },
       {
         "holder": "Fidelity Concord Street Trust-Fidelity International Index Fund",
-        "shares": 1315407,
-        "date_reported": "2026-07-31",
-        "pct_held": 0.39,
-        "pct_change": 1.02,
-        "value": 31964390100
+        "shares": 1331607,
+        "date_reported": "2026-10-31",
+        "pct_held": 0.4,
+        "pct_change": 0.39,
+        "value": 33023853600
       },
       {
-        "holder": "VANGUARD WORLD FUND-Vanguard International Growth Fund",
-        "shares": 1257100,
-        "date_reported": "2026-05-31",
-        "pct_held": 0.38,
-        "pct_change": -0.69,
-        "value": 30547530000
+        "holder": "iShares Trust-iShares MSCI EAFE ETF",
+        "shares": 1201400,
+        "date_reported": "2026-10-31",
+        "pct_held": 0.36,
+        "pct_change": 0.42,
+        "value": 29794720000
       }
     ]
   }

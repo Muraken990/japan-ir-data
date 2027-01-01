@@ -1,39 +1,45 @@
 {
   "success": true,
-  "fetched_at": "2026-10-01T06:25:35.562855",
+  "fetched_at": "2027-01-01T07:19:37.324391",
   "ticker": "6523",
   "ticker_full": "6523.T",
   "company_name": "PHC HLDGS CORP",
   "analyst_recommendations": {
     "has_data": true,
-    "period": "2",
+    "period": "3",
     "strong_buy": 1,
     "buy": 1,
     "hold": 4,
     "sell": 0,
-    "strong_sell": 1,
-    "total_analysts": 7,
+    "strong_sell": 0,
+    "total_analysts": 6,
     "recommendation_key": "buy",
-    "recommendation_mean": 2.5
+    "recommendation_mean": 2.14286
   },
   "target_prices": {
     "has_data": true,
-    "current": 1685.0,
-    "high": 3000.0,
-    "low": 1000.0,
-    "mean": 1591.6666,
+    "current": 1240.0,
+    "high": 2300.0,
+    "low": 1250.0,
+    "mean": 1550.0,
     "median": 1425.0
   },
   "earnings_dates": {
     "has_data": true,
     "next_earnings": {
-      "date": "2026-11-11",
-      "eps_estimate": 45.88,
+      "date": "2027-02-10",
+      "eps_estimate": 13.5,
       "eps_actual": null,
       "surprise_pct": null
     },
     "future_count": 1,
     "past_earnings": [
+      {
+        "date": "2026-11-11",
+        "eps_estimate": 45.22,
+        "eps_actual": 54.88,
+        "surprise_pct": 21.36
+      },
       {
         "date": "2026-08-05",
         "eps_estimate": 21.97,
@@ -57,118 +63,112 @@
         "eps_estimate": 45.88,
         "eps_actual": 14.13,
         "surprise_pct": -69.2
-      },
-      {
-        "date": "2025-08-06",
-        "eps_estimate": 3.95,
-        "eps_actual": -18.55,
-        "surprise_pct": -569.62
       }
     ]
   },
   "shareholders": {
     "has_data": true,
-    "insider_pct": 64.83,
-    "institution_pct": 7.89,
+    "insider_pct": 50.69,
+    "institution_pct": 9.31,
     "major_holders": [
       {
         "label": "",
-        "value": 64.83
+        "value": 50.69
       },
       {
         "label": "",
-        "value": 7.89
+        "value": 9.31
       },
       {
         "label": "",
-        "value": 22.43
+        "value": 18.89
       },
       {
         "label": "",
-        "value": 62.0
+        "value": 73.0
       }
     ],
     "institutional_holders": [],
     "mutualfund_holders": [
       {
         "holder": "College Retirement Equities Fd.-College Retirement Equities Fd. - Tota",
-        "shares": 549599,
-        "date_reported": "2026-06-30",
-        "pct_held": 0.43,
-        "pct_change": 25.55,
-        "value": 926074315
+        "shares": 948893,
+        "date_reported": "2026-09-30",
+        "pct_held": 0.75,
+        "pct_change": 72.65,
+        "value": 1176627320
+      },
+      {
+        "holder": "TIAA-CREF Funds-Nuveen Quant International Small Cap Equity Fund",
+        "shares": 528300,
+        "date_reported": "2026-10-31",
+        "pct_held": 0.41,
+        "pct_change": 1.0,
+        "value": 655092000
       },
       {
         "holder": "VANGUARD STAR FUNDS-Vanguard Total International Stock Index Fund",
         "shares": 406289,
-        "date_reported": "2026-04-30",
+        "date_reported": "2026-07-31",
         "pct_held": 0.32,
         "pct_change": 0.0,
-        "value": 684596965
+        "value": 503798360
+      },
+      {
+        "holder": "Goldman Sachs TRT-Goldman Sachs Intl Small Cap Insights Fd.",
+        "shares": 399900,
+        "date_reported": "2026-10-31",
+        "pct_held": 0.31,
+        "pct_change": 1.0,
+        "value": 495876000
       },
       {
         "holder": "WisdomTree Trust-WisdomTree Japan Hedged Equity Fund",
-        "shares": 348400,
-        "date_reported": "2026-08-31",
+        "shares": 340800,
+        "date_reported": "2026-11-30",
         "pct_held": 0.27,
-        "pct_change": -1.02,
-        "value": 587054000
+        "pct_change": -0.09,
+        "value": 422592000
       },
       {
         "holder": "VANGUARD TAX-MANAGED FUNDS-Vanguard Developed Markets Index Fund",
-        "shares": 334198,
-        "date_reported": "2026-06-30",
+        "shares": 330398,
+        "date_reported": "2026-09-30",
         "pct_held": 0.26,
-        "pct_change": 28.44,
-        "value": 563123630
-      },
-      {
-        "holder": "TIAA-CREF Funds-Nuveen Quant International Small Cap Equity Fund",
-        "shares": 263500,
-        "date_reported": "2026-07-31",
-        "pct_held": 0.21,
-        "pct_change": 1.0,
-        "value": 443997500
+        "pct_change": -1.14,
+        "value": 409693520
       },
       {
         "holder": "Dimensional ETF Trust-Dimensional International Small Cap Value ETF",
-        "shares": 219200,
-        "date_reported": "2026-07-31",
-        "pct_held": 0.17,
-        "pct_change": 46.23,
-        "value": 369352000
+        "shares": 289400,
+        "date_reported": "2026-10-31",
+        "pct_held": 0.23,
+        "pct_change": 32.03,
+        "value": 358856000
+      },
+      {
+        "holder": "DFA INVESTMENT TRUST CO-The Japanese Small Company Series",
+        "shares": 159496,
+        "date_reported": "2026-10-31",
+        "pct_held": 0.13,
+        "pct_change": 20.83,
+        "value": 197775040
+      },
+      {
+        "holder": "JNL Series Trust-JNL Multi-Manager International Small Cap Fund",
+        "shares": 141600,
+        "date_reported": "2026-09-30",
+        "pct_held": 0.11,
+        "pct_change": 1.0,
+        "value": 175584000
       },
       {
         "holder": "iShares Trust-iShares Core MSCI EAFE ETF",
         "shares": 131700,
-        "date_reported": "2026-07-31",
+        "date_reported": "2026-10-31",
         "pct_held": 0.1,
         "pct_change": 0.0,
-        "value": 221914500
-      },
-      {
-        "holder": "DFA INVESTMENT TRUST CO-The Japanese Small Company Series",
-        "shares": 131996,
-        "date_reported": "2026-07-31",
-        "pct_held": 0.1,
-        "pct_change": -11.71,
-        "value": 222413260
-      },
-      {
-        "holder": "iShares Trust-iShares MSCI EAFE Small-Cap ETF",
-        "shares": 117700,
-        "date_reported": "2026-07-31",
-        "pct_held": 0.09,
-        "pct_change": 0.0,
-        "value": 198324500
-      },
-      {
-        "holder": "VANGUARD Intl Eqy. INDEX Fd.S-Vanguard FTSE All-World ex-US Small-Cap ",
-        "shares": 99900,
-        "date_reported": "2026-04-30",
-        "pct_held": 0.08,
-        "pct_change": 0.0,
-        "value": 168331500
+        "value": 163308000
       }
     ]
   }

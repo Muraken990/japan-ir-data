@@ -1,39 +1,45 @@
 {
   "success": true,
-  "fetched_at": "2026-10-01T06:34:18.417115",
+  "fetched_at": "2027-01-01T07:28:09.736621",
   "ticker": "3110",
   "ticker_full": "3110.T",
   "company_name": "NITTO BOSEKI CO",
   "analyst_recommendations": {
     "has_data": true,
-    "period": "2",
+    "period": "3",
     "strong_buy": 2,
     "buy": 5,
     "hold": 3,
     "sell": 0,
     "strong_sell": 0,
     "total_analysts": 10,
-    "recommendation_key": "buy",
-    "recommendation_mean": 1.8
+    "recommendation_key": "none",
+    "recommendation_mean": null
   },
   "target_prices": {
     "has_data": true,
-    "current": 3330.0,
+    "current": 2399.5,
     "high": 5500.0,
-    "low": 3300.0,
-    "mean": 4532.222,
-    "median": 4600.0
+    "low": 2500.0,
+    "mean": 3977.7778,
+    "median": 3700.0
   },
   "earnings_dates": {
     "has_data": true,
     "next_earnings": {
-      "date": "2026-11-05",
-      "eps_estimate": null,
+      "date": "2027-02-04",
+      "eps_estimate": 152.29,
       "eps_actual": null,
       "surprise_pct": null
     },
     "future_count": 1,
     "past_earnings": [
+      {
+        "date": "2026-11-04",
+        "eps_estimate": 30.54,
+        "eps_actual": -89.73,
+        "surprise_pct": -393.81
+      },
       {
         "date": "2026-05-12",
         "eps_estimate": 20.19,
@@ -57,19 +63,13 @@
         "eps_estimate": 13.95,
         "eps_actual": 22.03,
         "surprise_pct": 57.88
-      },
-      {
-        "date": "2024-10-31",
-        "eps_estimate": 17.03,
-        "eps_actual": 11.86,
-        "surprise_pct": -30.32
       }
     ]
   },
   "shareholders": {
     "has_data": true,
     "insider_pct": 14.91,
-    "institution_pct": 50.62,
+    "institution_pct": 46.29,
     "major_holders": [
       {
         "label": "",
@@ -77,98 +77,98 @@
       },
       {
         "label": "",
-        "value": 50.62
+        "value": 46.29
       },
       {
         "label": "",
-        "value": 59.49
+        "value": 54.41
       },
       {
         "label": "",
-        "value": 125.0
+        "value": 140.0
       }
     ],
     "institutional_holders": [],
     "mutualfund_holders": [
       {
         "holder": "VANGUARD STAR FUNDS-Vanguard Total International Stock Index Fund",
-        "shares": 2197830,
-        "date_reported": "2026-04-30",
-        "pct_held": 1.17,
-        "pct_change": 4.05,
-        "value": 7318773900
-      },
-      {
-        "holder": "Fidelity Investment Trust-Fidelity International Small Cap Fund",
-        "shares": 1451000,
+        "shares": 2123830,
         "date_reported": "2026-07-31",
-        "pct_held": 0.77,
-        "pct_change": 0.0,
-        "value": 4831830000
+        "pct_held": 1.13,
+        "pct_change": -3.37,
+        "value": 5096130085
       },
       {
         "holder": "VANGUARD TAX-MANAGED FUNDS-Vanguard Developed Markets Index Fund",
-        "shares": 1414115,
-        "date_reported": "2026-06-30",
+        "shares": 1416315,
+        "date_reported": "2026-09-30",
         "pct_held": 0.75,
-        "pct_change": -3.05,
-        "value": 4709002950
+        "pct_change": 0.16,
+        "value": 3398447842
       },
       {
         "holder": "iShares Trust-iShares Core MSCI EAFE ETF",
-        "shares": 892800,
-        "date_reported": "2026-07-31",
-        "pct_held": 0.47,
-        "pct_change": 0.37,
-        "value": 2973024000
+        "shares": 931700,
+        "date_reported": "2026-10-31",
+        "pct_held": 0.49,
+        "pct_change": 0.0,
+        "value": 2235614150
       },
       {
         "holder": "Victory Portfolios-Victory Trivalent International Small-Cap Fund",
-        "shares": 762500,
-        "date_reported": "2026-06-30",
-        "pct_held": 0.4,
-        "pct_change": -53.05,
-        "value": 2539125000
+        "shares": 736000,
+        "date_reported": "2026-09-30",
+        "pct_held": 0.39,
+        "pct_change": -3.48,
+        "value": 1766032000
       },
       {
         "holder": "VANGUARD Intl Eqy. INDEX Fd.S-Vanguard FTSE All-World ex-US Small-Cap ",
-        "shares": 561055,
-        "date_reported": "2026-04-30",
-        "pct_held": 0.3,
-        "pct_change": 5.35,
-        "value": 1868313150
+        "shares": 548555,
+        "date_reported": "2026-07-31",
+        "pct_held": 0.29,
+        "pct_change": -2.23,
+        "value": 1316257722
+      },
+      {
+        "holder": "Krane Shares TRT-KraneShares Artificial Intelligence and Technology Pu",
+        "shares": 469900,
+        "date_reported": "2026-09-30",
+        "pct_held": 0.25,
+        "pct_change": 1.33,
+        "value": 1127525050
       },
       {
         "holder": "iShares Trust-iShares MSCI EAFE Small-Cap ETF",
-        "shares": 449900,
-        "date_reported": "2026-07-31",
+        "shares": 445400,
+        "date_reported": "2026-10-31",
         "pct_held": 0.24,
-        "pct_change": -9.64,
-        "value": 1498167000
+        "pct_change": 3.08,
+        "value": 1068737300
       },
       {
-        "holder": "Goldman Sachs TRT-Goldman Sachs Intl Small Cap Insights Fd.",
-        "shares": 405500,
-        "date_reported": "2026-07-31",
+        "holder": "DFA INVESTMENT TRUST CO-The Japanese Small Company Series",
+        "shares": 388000,
+        "date_reported": "2026-10-31",
         "pct_held": 0.21,
+        "pct_change": 2.77,
+        "value": 931006000
+      },
+      {
+        "holder": "VANGUARD Intl Eqy. INDEX Fd.S-Vanguard FTSE All-World ex-US Index Fd.",
+        "shares": 344800,
+        "date_reported": "2026-10-31",
+        "pct_held": 0.18,
         "pct_change": 1.0,
-        "value": 1350315000
+        "value": 827347600
       },
       {
-        "holder": "THORNBURG INVESTMENT TRUST-Thornburg International Growth Fund",
-        "shares": 360500,
-        "date_reported": "2026-06-30",
-        "pct_held": 0.19,
-        "pct_change": 49.28,
-        "value": 1200465000
-      },
-      {
-        "holder": "SCHWAB STRATEGIC TRUST-Schwab International Small-Cap Equity ETF",
-        "shares": 315530,
-        "date_reported": "2026-05-31",
+        "holder": "Fidelity Investment Trust-Fidelity Japan Fund",
+        "shares": 314500,
+        "date_reported": "2026-10-31",
         "pct_held": 0.17,
-        "pct_change": 1.45,
-        "value": 1050714900
+        "pct_change": 0.0,
+        "value": 754642750
       }
     ]
   }

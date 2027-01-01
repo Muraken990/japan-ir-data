@@ -1,39 +1,45 @@
 {
   "success": true,
-  "fetched_at": "2026-10-01T06:41:21.366232",
+  "fetched_at": "2027-01-01T07:35:09.077811",
   "ticker": "4689",
   "ticker_full": "4689.T",
   "company_name": "LY CORPORATION",
   "analyst_recommendations": {
     "has_data": true,
     "period": "2",
-    "strong_buy": 5,
-    "buy": 6,
+    "strong_buy": 6,
+    "buy": 5,
     "hold": 2,
     "sell": 0,
     "strong_sell": 0,
     "total_analysts": 13,
-    "recommendation_key": "none",
-    "recommendation_mean": null
+    "recommendation_key": "buy",
+    "recommendation_mean": 1.9
   },
   "target_prices": {
     "has_data": true,
-    "current": 504.4,
+    "current": 528.5,
     "high": 750.0,
-    "low": 470.0,
-    "mean": 591.3077,
-    "median": 585.0
+    "low": 480.0,
+    "mean": 615.7273,
+    "median": 600.0
   },
   "earnings_dates": {
     "has_data": true,
     "next_earnings": {
-      "date": "2026-11-05",
-      "eps_estimate": 5.95,
+      "date": "2027-02-04",
+      "eps_estimate": 6.58,
       "eps_actual": null,
       "surprise_pct": null
     },
     "future_count": 1,
     "past_earnings": [
+      {
+        "date": "2026-11-04",
+        "eps_estimate": 6.88,
+        "eps_actual": 5.07,
+        "surprise_pct": -26.29
+      },
       {
         "date": "2026-08-03",
         "eps_estimate": 5.63,
@@ -57,35 +63,29 @@
         "eps_estimate": 5.95,
         "eps_actual": 12.93,
         "surprise_pct": 117.47
-      },
-      {
-        "date": "2025-08-04",
-        "eps_estimate": 5.2,
-        "eps_actual": 6.84,
-        "surprise_pct": 31.54
       }
     ]
   },
   "shareholders": {
     "has_data": true,
-    "insider_pct": 62.31,
-    "institution_pct": 20.17,
+    "insider_pct": 62.29,
+    "institution_pct": 16.24,
     "major_holders": [
       {
         "label": "",
-        "value": 62.31
+        "value": 62.29
       },
       {
         "label": "",
-        "value": 20.17
+        "value": 16.24
       },
       {
         "label": "",
-        "value": 53.51
+        "value": 43.07
       },
       {
         "label": "",
-        "value": 294.0
+        "value": 308.0
       }
     ],
     "institutional_holders": [],
